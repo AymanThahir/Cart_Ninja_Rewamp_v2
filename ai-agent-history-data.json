@@ -318,5 +318,27 @@
       "status": "applied",
       "timestamp": "2026-06-08T10:24:22.379Z"
     }
+  ],
+  "dev-store.myshopify.com": [
+    {
+      "id": "9f70e5c8-6c07-4636-a263-626fca2b179b",
+      "prompt": "",
+      "summary": "AI command",
+      "response": {
+        "summary": "AI command",
+        "actions": [
+          "enableDrawer"
+        ],
+        "settings": {}
+      },
+      "appliedActions": [
+        {
+          "action": "enableDrawer",
+          "impact": "Keeps shoppers on-page and reduces checkout drop-off — drawer carts typically lift conversion by 5–10%."
+        }
+      ],
+      "status": "applied",
+      "timestamp": "2026-06-19T05:35:21.771Z"
+    }
   ]
 }

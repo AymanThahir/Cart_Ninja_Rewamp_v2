@@ -4,6 +4,7 @@ import {
     Page, Card, BlockStack, InlineStack, Text, Button, Box, Badge, Divider, Banner, ButtonGroup
 } from "@shopify/polaris";
 import { authenticate } from "../shopify.server";
+import { FeatureHero } from "../components/feature/FeatureHero";
 
 export async function loader({ request }) {
     const { admin } = await authenticate.admin(request);
@@ -50,7 +51,7 @@ export async function action({ request }) {
     `;
 
     const variables = {
-        name: "Cart Ninja Pro",
+        name: "Brix Pro",
         lineItems: [
             {
                 plan: {
@@ -117,7 +118,13 @@ export default function SubscribePage() {
     }, [actionData]);
 
     return (
-        <Page title="Upgrade to Cart Ninja Pro" subtitle="Unlock all features with a 14-day free trial">
+        <Page fullWidth>
+            <FeatureHero
+                feature="plans"
+                pill="Brix Pro"
+                title="Unlock everything with Pro"
+                subtitle="Unlimited templates, AI recommendations, advanced analytics and priority support — free for 14 days."
+            />
             {actionData?.error && (
                 <Box paddingBlockEnd="400">
                     <Banner tone="critical">{actionData.error}</Banner>
@@ -129,7 +136,7 @@ export default function SubscribePage() {
                     <Card padding="600">
                         <BlockStack gap="400">
                             <InlineStack align="space-between" blockAlign="center">
-                                <Text variant="headingLg" fontWeight="bold">Cart Ninja Pro</Text>
+                                <Text variant="headingLg" fontWeight="bold">Brix Pro</Text>
                                 <Badge tone="success">14-day free trial</Badge>
                             </InlineStack>
 

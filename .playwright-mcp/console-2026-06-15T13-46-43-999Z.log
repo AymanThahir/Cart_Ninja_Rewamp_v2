@@ -1,0 +1,3185 @@
+[     201ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:21606
+[     241ms] [ERROR] Warning: Text content did not match. Server: "%s" Client: "%s"%s 
+        .template-page-wrapper {
+            background-color: #ffffff;
+            min-height: 100vh;
+        }
+        .template-content {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .header-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 20px 24px;
+        }
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+        .header-subtitle {
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #6B7280;
+            margin: 0 0 6px 0;
+        }
+        .tpl-dashboard-stats {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            margin-top: 6px;
+        }
+        .tpl-stat {
+            font-size: 12px;
+            font-weight: 600;
+            color: #6B7280;
+        }
+        .tpl-stat + .tpl-stat::before {
+            content: &#x27;·&#x27;;
+            margin-right: 12px;
+            color: #D1D5DB;
+        }
+        .header-controls {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+        .search-container {
+            position: relative;
+        }
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 14px;
+            height: 14px;
+            color: #6B7280;
+        }
+        .search-input {
+            padding: 10px 16px 10px 36px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            width: 240px;
+            outline: none;
+            transition: all 0.2s;
+            color: #111827;
+        }
+        .search-input::placeholder {
+            color: #9CA3AF;
+        }
+        .search-input:focus {
+            border-color: #111827;
+            background: #fff;
+        }
+        .filter-btn {
+            padding: 10px 16px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            font-weight: 600;
+            color: #374151;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+        .filter-btn:hover {
+            background: #E5E7EB;
+        }
+        .create-btn {
+            padding: 10px 20px;
+            border-radius: 6px;
+            background: #111827;
+            color: #fff;
+            border: none;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+        .create-btn:hover {
+            background: #000000;
+            transform: translateY(-1px);
+        }
+        .section-label {
+            font-size: 13px;
+            font-weight: 800;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+        .featured-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .featured-header .section-label {
+            margin-bottom: 0;
+        }
+        .nav-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #fff;
+            border: 1px solid #E5E7EB;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #4B5563;
+            transition: all 0.2s;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .nav-arrow.left-arrow {
+            left: -22px;
+        }
+        .nav-arrow.right-arrow {
+            right: -22px;
+        }
+        .nav-arrow:hover {
+            background: #F9FAFB;
+            color: #111827;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+        .featured-slider-container {
+            position: relative;
+            margin-bottom: 32px;
+        }
+        .featured-grid {
+            display: flex;
+            gap: 24px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            padding-bottom: 16px;
+            scrollbar-width: none;
+        }
+        .featured-grid::-webkit-scrollbar {
+            display: none;
+        }
+        .featured-card {
+            flex: 0 0 calc(33.333% - 16px);
+            min-width: 300px;
+            max-width: 340px;
+            scroll-snap-align: start;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.04);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .featured-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+        .featured-img-wrapper {
+            position: relative;
+            height: 220px;
+            width: 100%;
+            background: #F3F4F6;
+        }
+        .featured-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+        .card-badge.active { background: #059669; }
+        .card-badge.inactive { background: #6B7280; }
+        .featured-content {
+            padding: 16px;
+        }
+        .featured-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px 0;
+        }
+        .featured-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 12px 0;
+            line-height: 1.6;
+            min-height: 40px;
+        }
+        .featured-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .stat-text {
+            font-size: 13px;
+            font-weight: 600;
+            color: #6B7280;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .edit-small-btn {
+            padding: 8px 20px;
+            background: #F3F4F6;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .edit-small-btn:hover { background: #E5E7EB; }
+        
+        .library-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 20px 20px 20px 20px;
+            border-radius: 12px;
+        }
+        .library-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .library-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.3px;
+        }
+        .library-icons {
+            display: flex;
+            gap: 16px;
+            color: #6B7280;
+        }
+        .library-icon-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: color 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .library-icon-btn:hover { color: #111827; }
+        .library-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 12px;
+        }
+        .library-table th {
+            text-align: left;
+            font-size: 13px;
+            font-weight: 800;
+            color: #4B5563;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 0 24px 4px;
+            border: none;
+        }
+        .library-table td {
+            background: #fff;
+            padding: 12px 20px;
+            vertical-align: middle;
+        }
+        .library-table tr {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+        .library-table tr:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+        }
+        .library-table tr td:first-child {
+            border-top-left-radius: 12px;
+            border-bottom-left-radius: 12px;
+        }
+        .library-table tr td:last-child {
+            border-top-right-radius: 12px;
+            border-bottom-right-radius: 12px;
+        }
+        .template-name-wrap {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .template-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background: #F3F4F6;
+            object-fit: cover;
+        }
+        .template-name-text {
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+        }
+        .date-text {
+            font-size: 13px;
+            color: #4B5563;
+            font-weight: 500;
+        }
+        .discount-text {
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .discount-active { color: #111827; }
+        .discount-none { color: #111827; }
+        .status-pill {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .status-pill.active {
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+        }
+        .status-pill.inactive {
+            background: #f3f4f6;
+            color: #6b7280;
+            border: 1px solid #e5e7eb;
+        }
+        .status-pill.draft {
+            background: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fde68a;
+        }
+        .actions-flex {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .action-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+        }
+        .action-btn.edit:hover { color: #111827; }
+        .action-btn.view:hover { color: #111827; }
+        .action-btn.more:hover { color: #111827; }
+        
+        .pagination-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+            padding: 0 4px;
+        }
+        .pagination-info {
+            font-size: 13px;
+            color: #6B7280;
+            font-weight: 500;
+        }
+        .pagination-controls {
+            display: flex;
+            gap: 8px;
+        }
+        .page-btn {
+            padding: 8px 16px;
+            background: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+        .page-btn:hover { background: #F9FAFB; }
+        .page-btn.active {
+            background: #111827;
+            color: #fff;
+        }
+        .page-btn.active:hover { background: #000000; }
+        
+        /* Section Headers */
+        .tpl-section-label {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .tpl-section-label .tpl-view-all {
+            font-size: 13px;
+            color: #111827;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .tpl-section-label .tpl-view-all:hover {
+            opacity: 0.7;
+        }
+
+        .tpl-empty-state {
+            text-align: center;
+            padding: 48px 20px;
+        }
+        .tpl-empty-icon {
+            margin: 0 auto 16px;
+            display: block;
+            color: #D1D5DB;
+            width: 56px;
+            height: 56px;
+        }
+        .tpl-empty-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px;
+        }
+        .tpl-empty-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 24px;
+        }
+
+        /* Loading Bar */
+        .global-loading-bar {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 3px;
+          background: #111827;
+          z-index: 9999;
+          transform: scaleX(0);
+          transform-origin: left;
+          transition: transform 0.2s ease;
+        }
+        .global-loading-bar.loading {
+          transform: scaleX(1);
+          animation: loadingBar 2s infinite linear;
+        }
+        @keyframes loadingBar {
+          0% { transform: scaleX(0); }
+          50% { transform: scaleX(0.7); }
+          100% { transform: scaleX(1); }
+        }
+
+        .mobile-fab {
+            display: none;
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #111827;
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+            align-items: center;
+            justify-content: center;
+            z-index: 99;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .template-page-wrapper {
+                padding: 16px;
+            }
+            .header-section {
+                flex-direction: column;
+                gap: 16px;
+                margin-bottom: 32px;
+            }
+            .header-title {
+                font-size: 15px;
+            }
+            .header-controls {
+                width: 100%;
+            }
+            .search-container, .search-input {
+                width: 100%;
+            }
+            .create-btn {
+                display: none;
+            }
+            .mobile-fab {
+                display: flex;
+            }
+            
+            .featured-grid {
+                margin-bottom: 40px;
+                gap: 12px;
+            }
+            .featured-card {
+                min-width: 260px;
+            }
+            .featured-img-wrapper {
+                height: 160px;
+                border-radius: 12px 12px 0 0;
+            }
+            .nav-arrow { display: none; }
+            
+            .library-table {
+                display: block;
+            }
+            .library-table thead {
+                display: none;
+            }
+            .library-table tbody {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                padding-bottom: 80px;
+            }
+            .library-table tr {
+                display: grid;
+                grid-template-areas: 
+                   &quot;avatar title    title   actions&quot;
+                   &quot;avatar discount status  actions&quot;;
+                grid-template-columns: 48px max-content minmax(0, 1fr) auto;
+                gap: 4px 10px;
+                align-items: center;
+                padding: 16px;
+                background: #fff;
+                border-radius: 12px;
+                border: 1px solid rgba(0,0,0,0.04);
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .library-table td, .template-name-wrap {
+                display: contents;
+            }
+            .template-avatar {
+                grid-area: avatar;
+                width: 48px;
+                height: 48px;
+                border-radius: 8px;
+            }
+            .template-name-text {
+                grid-area: title;
+                align-self: end;
+                font-size: 13px;
+                font-weight: 700;
+                color: #111827;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .library-table td:nth-child(2) { display: none; }
+            .library-table td:nth-child(3) {
+                grid-area: discount;
+                align-self: start;
+                white-space: nowrap;
+            }
+            .library-table td:nth-child(4) {
+                grid-area: status;
+                align-self: start;
+                display: flex;
+                align-items: center;
+                white-space: nowrap;
+                min-width: 0;
+            }
+            .library-table td:nth-child(4)::before {
+                content: &quot;•&quot;;
+                margin-right: 6px;
+                font-size: 13px;
+                color: #D1D5DB;
+            }
+            .library-table td:nth-child(5) {
+                grid-area: actions;
+                justify-self: end;
+                display: flex;
+            }
+            .library-table .discount-text {
+                font-size: 13px;
+                padding: 2px 6px;
+                margin: 0;
+                background: #f3f4f6;
+                color: #111827;
+                border-radius: 4px;
+                font-weight: 600;
+                display: inline-block;
+            }
+            .library-table .discount-text.discount-none {
+                background: #F3F4F6;
+                color: #4B5563;
+            }
+            .library-table .status-pill, 
+            .library-table .status-pill.active,
+            .library-table .status-pill.inactive {
+                font-size: 13px;
+                padding: 0;
+                margin: 0;
+                background: transparent;
+                color: #6B7280;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+            .actions-flex { justify-content: flex-end; gap: 0; }
+            .action-btn.edit, .action-btn.view { display: none; }
+        }
+        
+       
+        .template-page-wrapper {
+            background-color: #ffffff;
+            min-height: 100vh;
+        }
+        .template-content {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .header-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 20px 24px;
+        }
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+        .header-subtitle {
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #6B7280;
+            margin: 0 0 6px 0;
+        }
+        .tpl-dashboard-stats {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            margin-top: 6px;
+        }
+        .tpl-stat {
+            font-size: 12px;
+            font-weight: 600;
+            color: #6B7280;
+        }
+        .tpl-stat + .tpl-stat::before {
+            content: '·';
+            margin-right: 12px;
+            color: #D1D5DB;
+        }
+        .header-controls {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+        .search-container {
+            position: relative;
+        }
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 14px;
+            height: 14px;
+            color: #6B7280;
+        }
+        .search-input {
+            padding: 10px 16px 10px 36px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            width: 240px;
+            outline: none;
+            transition: all 0.2s;
+            color: #111827;
+        }
+        .search-input::placeholder {
+            color: #9CA3AF;
+        }
+        .search-input:focus {
+            border-color: #111827;
+            background: #fff;
+        }
+        .filter-btn {
+            padding: 10px 16px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            font-weight: 600;
+            color: #374151;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+        .filter-btn:hover {
+            background: #E5E7EB;
+        }
+        .create-btn {
+            padding: 10px 20px;
+            border-radius: 6px;
+            background: #111827;
+            color: #fff;
+            border: none;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+        .create-btn:hover {
+            background: #000000;
+            transform: translateY(-1px);
+        }
+        .section-label {
+            font-size: 13px;
+            font-weight: 800;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+        .featured-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .featured-header .section-label {
+            margin-bottom: 0;
+        }
+        .nav-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #fff;
+            border: 1px solid #E5E7EB;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #4B5563;
+            transition: all 0.2s;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .nav-arrow.left-arrow {
+            left: -22px;
+        }
+        .nav-arrow.right-arrow {
+            right: -22px;
+        }
+        .nav-arrow:hover {
+            background: #F9FAFB;
+            color: #111827;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+        .featured-slider-container {
+            position: relative;
+            margin-bottom: 32px;
+        }
+        .featured-grid {
+            display: flex;
+            gap: 24px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            padding-bottom: 16px;
+            scrollbar-width: none;
+        }
+        .featured-grid::-webkit-scrollbar {
+            display: none;
+        }
+        .featured-card {
+            flex: 0 0 calc(33.333% - 16px);
+            min-width: 300px;
+            max-width: 340px;
+            scroll-snap-align: start;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.04);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .featured-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+        .featured-img-wrapper {
+            position: relative;
+            height: 220px;
+            width: 100%;
+            background: #F3F4F6;
+        }
+        .featured-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+        .card-badge.active { background: #059669; }
+        .card-badge.inactive { background: #6B7280; }
+        .featured-content {
+            padding: 16px;
+        }
+        .featured-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px 0;
+        }
+        .featured-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 12px 0;
+            line-height: 1.6;
+            min-height: 40px;
+        }
+        .featured-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .stat-text {
+            font-size: 13px;
+            font-weight: 600;
+            color: #6B7280;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .edit-small-btn {
+            padding: 8px 20px;
+            background: #F3F4F6;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .edit-small-btn:hover { background: #E5E7EB; }
+        
+        .library-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 20px 20px 20px 20px;
+            border-radius: 12px;
+        }
+        .library-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .library-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.3px;
+        }
+        .library-icons {
+            display: flex;
+            gap: 16px;
+            color: #6B7280;
+        }
+        .library-icon-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: color 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .library-icon-btn:hover { color: #111827; }
+        .library-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 12px;
+        }
+        .library-table th {
+            text-align: left;
+            font-size: 13px;
+            font-weight: 800;
+            color: #4B5563;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 0 24px 4px;
+            border: none;
+        }
+        .library-table td {
+            background: #fff;
+            padding: 12px 20px;
+            vertical-align: middle;
+        }
+        .library-table tr {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+        .library-table tr:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+        }
+        .library-table tr td:first-child {
+            border-top-left-radius: 12px;
+            border-bottom-left-radius: 12px;
+        }
+        .library-table tr td:last-child {
+            border-top-right-radius: 12px;
+            border-bottom-right-radius: 12px;
+        }
+        .template-name-wrap {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .template-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background: #F3F4F6;
+            object-fit: cover;
+        }
+        .template-name-text {
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+        }
+        .date-text {
+            font-size: 13px;
+            color: #4B5563;
+            font-weight: 500;
+        }
+        .discount-text {
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .discount-active { color: #111827; }
+        .discount-none { color: #111827; }
+        .status-pill {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .status-pill.active {
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+        }
+        .status-pill.inactive {
+            background: #f3f4f6;
+            color: #6b7280;
+            border: 1px solid #e5e7eb;
+        }
+        .status-pill.draft {
+            background: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fde68a;
+        }
+        .actions-flex {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .action-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+        }
+        .action-btn.edit:hover { color: #111827; }
+        .action-btn.view:hover { color: #111827; }
+        .action-btn.more:hover { color: #111827; }
+        
+        .pagination-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+            padding: 0 4px;
+        }
+        .pagination-info {
+            font-size: 13px;
+            color: #6B7280;
+            font-weight: 500;
+        }
+        .pagination-controls {
+            display: flex;
+            gap: 8px;
+        }
+        .page-btn {
+            padding: 8px 16px;
+            background: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+        .page-btn:hover { background: #F9FAFB; }
+        .page-btn.active {
+            background: #111827;
+            color: #fff;
+        }
+        .page-btn.active:hover { background: #000000; }
+        
+        /* Section Headers */
+        .tpl-section-label {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .tpl-section-label .tpl-view-all {
+            font-size: 13px;
+            color: #111827;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .tpl-section-label .tpl-view-all:hover {
+            opacity: 0.7;
+        }
+
+        .tpl-empty-state {
+            text-align: center;
+            padding: 48px 20px;
+        }
+        .tpl-empty-icon {
+            margin: 0 auto 16px;
+            display: block;
+            color: #D1D5DB;
+            width: 56px;
+            height: 56px;
+        }
+        .tpl-empty-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px;
+        }
+        .tpl-empty-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 24px;
+        }
+
+        /* Loading Bar */
+        .global-loading-bar {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 3px;
+          background: #111827;
+          z-index: 9999;
+          transform: scaleX(0);
+          transform-origin: left;
+          transition: transform 0.2s ease;
+        }
+        .global-loading-bar.loading {
+          transform: scaleX(1);
+          animation: loadingBar 2s infinite linear;
+        }
+        @keyframes loadingBar {
+          0% { transform: scaleX(0); }
+          50% { transform: scaleX(0.7); }
+          100% { transform: scaleX(1); }
+        }
+
+        .mobile-fab {
+            display: none;
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #111827;
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+            align-items: center;
+            justify-content: center;
+            z-index: 99;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .template-page-wrapper {
+                padding: 16px;
+            }
+            .header-section {
+                flex-direction: column;
+                gap: 16px;
+                margin-bottom: 32px;
+            }
+            .header-title {
+                font-size: 15px;
+            }
+            .header-controls {
+                width: 100%;
+            }
+            .search-container, .search-input {
+                width: 100%;
+            }
+            .create-btn {
+                display: none;
+            }
+            .mobile-fab {
+                display: flex;
+            }
+            
+            .featured-grid {
+                margin-bottom: 40px;
+                gap: 12px;
+            }
+            .featured-card {
+                min-width: 260px;
+            }
+            .featured-img-wrapper {
+                height: 160px;
+                border-radius: 12px 12px 0 0;
+            }
+            .nav-arrow { display: none; }
+            
+            .library-table {
+                display: block;
+            }
+            .library-table thead {
+                display: none;
+            }
+            .library-table tbody {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                padding-bottom: 80px;
+            }
+            .library-table tr {
+                display: grid;
+                grid-template-areas: 
+                   "avatar title    title   actions"
+                   "avatar discount status  actions";
+                grid-template-columns: 48px max-content minmax(0, 1fr) auto;
+                gap: 4px 10px;
+                align-items: center;
+                padding: 16px;
+                background: #fff;
+                border-radius: 12px;
+                border: 1px solid rgba(0,0,0,0.04);
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .library-table td, .template-name-wrap {
+                display: contents;
+            }
+            .template-avatar {
+                grid-area: avatar;
+                width: 48px;
+                height: 48px;
+                border-radius: 8px;
+            }
+            .template-name-text {
+                grid-area: title;
+                align-self: end;
+                font-size: 13px;
+                font-weight: 700;
+                color: #111827;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .library-table td:nth-child(2) { display: none; }
+            .library-table td:nth-child(3) {
+                grid-area: discount;
+                align-self: start;
+                white-space: nowrap;
+            }
+            .library-table td:nth-child(4) {
+                grid-area: status;
+                align-self: start;
+                display: flex;
+                align-items: center;
+                white-space: nowrap;
+                min-width: 0;
+            }
+            .library-table td:nth-child(4)::before {
+                content: "•";
+                margin-right: 6px;
+                font-size: 13px;
+                color: #D1D5DB;
+            }
+            .library-table td:nth-child(5) {
+                grid-area: actions;
+                justify-self: end;
+                display: flex;
+            }
+            .library-table .discount-text {
+                font-size: 13px;
+                padding: 2px 6px;
+                margin: 0;
+                background: #f3f4f6;
+                color: #111827;
+                border-radius: 4px;
+                font-weight: 600;
+                display: inline-block;
+            }
+            .library-table .discount-text.discount-none {
+                background: #F3F4F6;
+                color: #4B5563;
+            }
+            .library-table .status-pill, 
+            .library-table .status-pill.active,
+            .library-table .status-pill.inactive {
+                font-size: 13px;
+                padding: 0;
+                margin: 0;
+                background: transparent;
+                color: #6B7280;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+            .actions-flex { justify-content: flex-end; gap: 0; }
+            .action-btn.edit, .action-btn.view { display: none; }
+        }
+        
+       
+    at style
+    at div
+    at div
+    at div
+    at Page (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:27014:13)
+    at TemplatesPage (http://localhost:3000/app/routes/app.bundles.templates.jsx:57:19)
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://localhost:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://localhost:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://localhost:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://localhost:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46) @ http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[     258ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     259ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     260ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     260ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     260ms] [ERROR] Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document @ http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[     290ms] Error: Text content does not match server-rendered HTML.
+    at checkForUnmatchedText (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7442:19)
+    at diffHydratedProperties (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7892:21)
+    at hydrateInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:8656:18)
+    at prepareToHydrateHostInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9555:31)
+    at completeWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:16332:23)
+    at completeUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19275:24)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19257:13)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+[     290ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     290ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     290ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     290ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     291ms] Error: There was an error while hydrating. Because the error happened outside of a Suspense boundary, the entire root will switch to client rendering.
+    at updateHostRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14806:65)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15979:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18732:30)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+    at flushWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:174:22)
+[ 2069167ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3000/@vite/client:963
+[ 2069851ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:21606
+[ 2069944ms] [ERROR] Warning: Text content did not match. Server: "%s" Client: "%s"%s 
+        .template-page-wrapper {
+            background-color: #ffffff;
+            min-height: 100vh;
+        }
+        .template-content {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .header-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 20px 24px;
+        }
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+        .header-subtitle {
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #6B7280;
+            margin: 0 0 6px 0;
+        }
+        .tpl-dashboard-stats {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            margin-top: 6px;
+        }
+        .tpl-stat {
+            font-size: 12px;
+            font-weight: 600;
+            color: #6B7280;
+        }
+        .tpl-stat + .tpl-stat::before {
+            content: &#x27;·&#x27;;
+            margin-right: 12px;
+            color: #D1D5DB;
+        }
+        .header-controls {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+        .search-container {
+            position: relative;
+        }
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 14px;
+            height: 14px;
+            color: #6B7280;
+        }
+        .search-input {
+            padding: 10px 16px 10px 36px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            width: 240px;
+            outline: none;
+            transition: all 0.2s;
+            color: #111827;
+        }
+        .search-input::placeholder {
+            color: #9CA3AF;
+        }
+        .search-input:focus {
+            border-color: #111827;
+            background: #fff;
+        }
+        .filter-btn {
+            padding: 10px 16px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            font-weight: 600;
+            color: #374151;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+        .filter-btn:hover {
+            background: #E5E7EB;
+        }
+        .create-btn {
+            padding: 10px 20px;
+            border-radius: 6px;
+            background: #111827;
+            color: #fff;
+            border: none;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+        .create-btn:hover {
+            background: #000000;
+            transform: translateY(-1px);
+        }
+        .section-label {
+            font-size: 13px;
+            font-weight: 800;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+        .featured-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .featured-header .section-label {
+            margin-bottom: 0;
+        }
+        .nav-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #fff;
+            border: 1px solid #E5E7EB;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #4B5563;
+            transition: all 0.2s;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .nav-arrow.left-arrow {
+            left: -22px;
+        }
+        .nav-arrow.right-arrow {
+            right: -22px;
+        }
+        .nav-arrow:hover {
+            background: #F9FAFB;
+            color: #111827;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+        .featured-slider-container {
+            position: relative;
+            margin-bottom: 32px;
+        }
+        .featured-grid {
+            display: flex;
+            gap: 24px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            padding-bottom: 16px;
+            scrollbar-width: none;
+        }
+        .featured-grid::-webkit-scrollbar {
+            display: none;
+        }
+        .featured-card {
+            flex: 0 0 calc(33.333% - 16px);
+            min-width: 300px;
+            max-width: 340px;
+            scroll-snap-align: start;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.04);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .featured-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+        .featured-img-wrapper {
+            position: relative;
+            height: 220px;
+            width: 100%;
+            background: #F3F4F6;
+        }
+        .featured-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+        .card-badge.active { background: #059669; }
+        .card-badge.inactive { background: #6B7280; }
+        .featured-content {
+            padding: 16px;
+        }
+        .featured-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px 0;
+        }
+        .featured-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 12px 0;
+            line-height: 1.6;
+            min-height: 40px;
+        }
+        .featured-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .stat-text {
+            font-size: 13px;
+            font-weight: 600;
+            color: #6B7280;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .edit-small-btn {
+            padding: 8px 20px;
+            background: #F3F4F6;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .edit-small-btn:hover { background: #E5E7EB; }
+        
+        .library-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 20px 20px 20px 20px;
+            border-radius: 12px;
+        }
+        .library-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .library-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.3px;
+        }
+        .library-icons {
+            display: flex;
+            gap: 16px;
+            color: #6B7280;
+        }
+        .library-icon-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: color 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .library-icon-btn:hover { color: #111827; }
+        .library-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 12px;
+        }
+        .library-table th {
+            text-align: left;
+            font-size: 13px;
+            font-weight: 800;
+            color: #4B5563;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 0 24px 4px;
+            border: none;
+        }
+        .library-table td {
+            background: #fff;
+            padding: 12px 20px;
+            vertical-align: middle;
+        }
+        .library-table tr {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+        .library-table tr:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+        }
+        .library-table tr td:first-child {
+            border-top-left-radius: 12px;
+            border-bottom-left-radius: 12px;
+        }
+        .library-table tr td:last-child {
+            border-top-right-radius: 12px;
+            border-bottom-right-radius: 12px;
+        }
+        .template-name-wrap {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .template-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background: #F3F4F6;
+            object-fit: cover;
+        }
+        .template-name-text {
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+        }
+        .date-text {
+            font-size: 13px;
+            color: #4B5563;
+            font-weight: 500;
+        }
+        .discount-text {
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .discount-active { color: #111827; }
+        .discount-none { color: #111827; }
+        .status-pill {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .status-pill.active {
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+        }
+        .status-pill.inactive {
+            background: #f3f4f6;
+            color: #6b7280;
+            border: 1px solid #e5e7eb;
+        }
+        .status-pill.draft {
+            background: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fde68a;
+        }
+        .actions-flex {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .action-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+        }
+        .action-btn.edit:hover { color: #111827; }
+        .action-btn.view:hover { color: #111827; }
+        .action-btn.more:hover { color: #111827; }
+        
+        .pagination-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+            padding: 0 4px;
+        }
+        .pagination-info {
+            font-size: 13px;
+            color: #6B7280;
+            font-weight: 500;
+        }
+        .pagination-controls {
+            display: flex;
+            gap: 8px;
+        }
+        .page-btn {
+            padding: 8px 16px;
+            background: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+        .page-btn:hover { background: #F9FAFB; }
+        .page-btn.active {
+            background: #111827;
+            color: #fff;
+        }
+        .page-btn.active:hover { background: #000000; }
+        
+        /* Section Headers */
+        .tpl-section-label {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .tpl-section-label .tpl-view-all {
+            font-size: 13px;
+            color: #111827;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .tpl-section-label .tpl-view-all:hover {
+            opacity: 0.7;
+        }
+
+        .tpl-empty-state {
+            text-align: center;
+            padding: 48px 20px;
+        }
+        .tpl-empty-icon {
+            margin: 0 auto 16px;
+            display: block;
+            color: #D1D5DB;
+            width: 56px;
+            height: 56px;
+        }
+        .tpl-empty-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px;
+        }
+        .tpl-empty-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 24px;
+        }
+
+        /* Loading Bar */
+        .global-loading-bar {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 3px;
+          background: #111827;
+          z-index: 9999;
+          transform: scaleX(0);
+          transform-origin: left;
+          transition: transform 0.2s ease;
+        }
+        .global-loading-bar.loading {
+          transform: scaleX(1);
+          animation: loadingBar 2s infinite linear;
+        }
+        @keyframes loadingBar {
+          0% { transform: scaleX(0); }
+          50% { transform: scaleX(0.7); }
+          100% { transform: scaleX(1); }
+        }
+
+        .mobile-fab {
+            display: none;
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #111827;
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+            align-items: center;
+            justify-content: center;
+            z-index: 99;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .template-page-wrapper {
+                padding: 16px;
+            }
+            .header-section {
+                flex-direction: column;
+                gap: 16px;
+                margin-bottom: 32px;
+            }
+            .header-title {
+                font-size: 15px;
+            }
+            .header-controls {
+                width: 100%;
+            }
+            .search-container, .search-input {
+                width: 100%;
+            }
+            .create-btn {
+                display: none;
+            }
+            .mobile-fab {
+                display: flex;
+            }
+            
+            .featured-grid {
+                margin-bottom: 40px;
+                gap: 12px;
+            }
+            .featured-card {
+                min-width: 260px;
+            }
+            .featured-img-wrapper {
+                height: 160px;
+                border-radius: 12px 12px 0 0;
+            }
+            .nav-arrow { display: none; }
+            
+            .library-table {
+                display: block;
+            }
+            .library-table thead {
+                display: none;
+            }
+            .library-table tbody {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                padding-bottom: 80px;
+            }
+            .library-table tr {
+                display: grid;
+                grid-template-areas: 
+                   &quot;avatar title    title   actions&quot;
+                   &quot;avatar discount status  actions&quot;;
+                grid-template-columns: 48px max-content minmax(0, 1fr) auto;
+                gap: 4px 10px;
+                align-items: center;
+                padding: 16px;
+                background: #fff;
+                border-radius: 12px;
+                border: 1px solid rgba(0,0,0,0.04);
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .library-table td, .template-name-wrap {
+                display: contents;
+            }
+            .template-avatar {
+                grid-area: avatar;
+                width: 48px;
+                height: 48px;
+                border-radius: 8px;
+            }
+            .template-name-text {
+                grid-area: title;
+                align-self: end;
+                font-size: 13px;
+                font-weight: 700;
+                color: #111827;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .library-table td:nth-child(2) { display: none; }
+            .library-table td:nth-child(3) {
+                grid-area: discount;
+                align-self: start;
+                white-space: nowrap;
+            }
+            .library-table td:nth-child(4) {
+                grid-area: status;
+                align-self: start;
+                display: flex;
+                align-items: center;
+                white-space: nowrap;
+                min-width: 0;
+            }
+            .library-table td:nth-child(4)::before {
+                content: &quot;•&quot;;
+                margin-right: 6px;
+                font-size: 13px;
+                color: #D1D5DB;
+            }
+            .library-table td:nth-child(5) {
+                grid-area: actions;
+                justify-self: end;
+                display: flex;
+            }
+            .library-table .discount-text {
+                font-size: 13px;
+                padding: 2px 6px;
+                margin: 0;
+                background: #f3f4f6;
+                color: #111827;
+                border-radius: 4px;
+                font-weight: 600;
+                display: inline-block;
+            }
+            .library-table .discount-text.discount-none {
+                background: #F3F4F6;
+                color: #4B5563;
+            }
+            .library-table .status-pill, 
+            .library-table .status-pill.active,
+            .library-table .status-pill.inactive {
+                font-size: 13px;
+                padding: 0;
+                margin: 0;
+                background: transparent;
+                color: #6B7280;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+            .actions-flex { justify-content: flex-end; gap: 0; }
+            .action-btn.edit, .action-btn.view { display: none; }
+        }
+        
+       
+        .template-page-wrapper {
+            background-color: #ffffff;
+            min-height: 100vh;
+        }
+        .template-content {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .header-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 20px 24px;
+        }
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+        .header-subtitle {
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #6B7280;
+            margin: 0 0 6px 0;
+        }
+        .tpl-dashboard-stats {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            margin-top: 6px;
+        }
+        .tpl-stat {
+            font-size: 12px;
+            font-weight: 600;
+            color: #6B7280;
+        }
+        .tpl-stat + .tpl-stat::before {
+            content: '·';
+            margin-right: 12px;
+            color: #D1D5DB;
+        }
+        .header-controls {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+        .search-container {
+            position: relative;
+        }
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 14px;
+            height: 14px;
+            color: #6B7280;
+        }
+        .search-input {
+            padding: 10px 16px 10px 36px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            width: 240px;
+            outline: none;
+            transition: all 0.2s;
+            color: #111827;
+        }
+        .search-input::placeholder {
+            color: #9CA3AF;
+        }
+        .search-input:focus {
+            border-color: #111827;
+            background: #fff;
+        }
+        .filter-btn {
+            padding: 10px 16px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            background: #F3F4F6;
+            font-size: 13px;
+            font-weight: 600;
+            color: #374151;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+        .filter-btn:hover {
+            background: #E5E7EB;
+        }
+        .create-btn {
+            padding: 10px 20px;
+            border-radius: 6px;
+            background: #111827;
+            color: #fff;
+            border: none;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+        .create-btn:hover {
+            background: #000000;
+            transform: translateY(-1px);
+        }
+        .section-label {
+            font-size: 13px;
+            font-weight: 800;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+        .featured-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .featured-header .section-label {
+            margin-bottom: 0;
+        }
+        .nav-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #fff;
+            border: 1px solid #E5E7EB;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #4B5563;
+            transition: all 0.2s;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .nav-arrow.left-arrow {
+            left: -22px;
+        }
+        .nav-arrow.right-arrow {
+            right: -22px;
+        }
+        .nav-arrow:hover {
+            background: #F9FAFB;
+            color: #111827;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+        .featured-slider-container {
+            position: relative;
+            margin-bottom: 32px;
+        }
+        .featured-grid {
+            display: flex;
+            gap: 24px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            padding-bottom: 16px;
+            scrollbar-width: none;
+        }
+        .featured-grid::-webkit-scrollbar {
+            display: none;
+        }
+        .featured-card {
+            flex: 0 0 calc(33.333% - 16px);
+            min-width: 300px;
+            max-width: 340px;
+            scroll-snap-align: start;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.04);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .featured-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+        .featured-img-wrapper {
+            position: relative;
+            height: 220px;
+            width: 100%;
+            background: #F3F4F6;
+        }
+        .featured-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+        .card-badge.active { background: #059669; }
+        .card-badge.inactive { background: #6B7280; }
+        .featured-content {
+            padding: 16px;
+        }
+        .featured-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px 0;
+        }
+        .featured-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 12px 0;
+            line-height: 1.6;
+            min-height: 40px;
+        }
+        .featured-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .stat-text {
+            font-size: 13px;
+            font-weight: 600;
+            color: #6B7280;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .edit-small-btn {
+            padding: 8px 20px;
+            background: #F3F4F6;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .edit-small-btn:hover { background: #E5E7EB; }
+        
+        .library-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 20px 20px 20px 20px;
+            border-radius: 12px;
+        }
+        .library-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .library-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0;
+            letter-spacing: -0.3px;
+        }
+        .library-icons {
+            display: flex;
+            gap: 16px;
+            color: #6B7280;
+        }
+        .library-icon-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: color 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .library-icon-btn:hover { color: #111827; }
+        .library-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 12px;
+        }
+        .library-table th {
+            text-align: left;
+            font-size: 13px;
+            font-weight: 800;
+            color: #4B5563;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 0 24px 4px;
+            border: none;
+        }
+        .library-table td {
+            background: #fff;
+            padding: 12px 20px;
+            vertical-align: middle;
+        }
+        .library-table tr {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+        .library-table tr:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+        }
+        .library-table tr td:first-child {
+            border-top-left-radius: 12px;
+            border-bottom-left-radius: 12px;
+        }
+        .library-table tr td:last-child {
+            border-top-right-radius: 12px;
+            border-bottom-right-radius: 12px;
+        }
+        .template-name-wrap {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .template-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background: #F3F4F6;
+            object-fit: cover;
+        }
+        .template-name-text {
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+        }
+        .date-text {
+            font-size: 13px;
+            color: #4B5563;
+            font-weight: 500;
+        }
+        .discount-text {
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .discount-active { color: #111827; }
+        .discount-none { color: #111827; }
+        .status-pill {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .status-pill.active {
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+        }
+        .status-pill.inactive {
+            background: #f3f4f6;
+            color: #6b7280;
+            border: 1px solid #e5e7eb;
+        }
+        .status-pill.draft {
+            background: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fde68a;
+        }
+        .actions-flex {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .action-btn {
+            cursor: pointer;
+            color: #6B7280;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+        }
+        .action-btn.edit:hover { color: #111827; }
+        .action-btn.view:hover { color: #111827; }
+        .action-btn.more:hover { color: #111827; }
+        
+        .pagination-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+            padding: 0 4px;
+        }
+        .pagination-info {
+            font-size: 13px;
+            color: #6B7280;
+            font-weight: 500;
+        }
+        .pagination-controls {
+            display: flex;
+            gap: 8px;
+        }
+        .page-btn {
+            padding: 8px 16px;
+            background: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111827;
+            cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+        .page-btn:hover { background: #F9FAFB; }
+        .page-btn.active {
+            background: #111827;
+            color: #fff;
+        }
+        .page-btn.active:hover { background: #000000; }
+        
+        /* Section Headers */
+        .tpl-section-label {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .tpl-section-label .tpl-view-all {
+            font-size: 13px;
+            color: #111827;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .tpl-section-label .tpl-view-all:hover {
+            opacity: 0.7;
+        }
+
+        .tpl-empty-state {
+            text-align: center;
+            padding: 48px 20px;
+        }
+        .tpl-empty-icon {
+            margin: 0 auto 16px;
+            display: block;
+            color: #D1D5DB;
+            width: 56px;
+            height: 56px;
+        }
+        .tpl-empty-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin: 0 0 6px;
+        }
+        .tpl-empty-desc {
+            font-size: 13px;
+            color: #6B7280;
+            margin: 0 0 24px;
+        }
+
+        /* Loading Bar */
+        .global-loading-bar {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 3px;
+          background: #111827;
+          z-index: 9999;
+          transform: scaleX(0);
+          transform-origin: left;
+          transition: transform 0.2s ease;
+        }
+        .global-loading-bar.loading {
+          transform: scaleX(1);
+          animation: loadingBar 2s infinite linear;
+        }
+        @keyframes loadingBar {
+          0% { transform: scaleX(0); }
+          50% { transform: scaleX(0.7); }
+          100% { transform: scaleX(1); }
+        }
+
+        .mobile-fab {
+            display: none;
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #111827;
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+            align-items: center;
+            justify-content: center;
+            z-index: 99;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .template-page-wrapper {
+                padding: 16px;
+            }
+            .header-section {
+                flex-direction: column;
+                gap: 16px;
+                margin-bottom: 32px;
+            }
+            .header-title {
+                font-size: 15px;
+            }
+            .header-controls {
+                width: 100%;
+            }
+            .search-container, .search-input {
+                width: 100%;
+            }
+            .create-btn {
+                display: none;
+            }
+            .mobile-fab {
+                display: flex;
+            }
+            
+            .featured-grid {
+                margin-bottom: 40px;
+                gap: 12px;
+            }
+            .featured-card {
+                min-width: 260px;
+            }
+            .featured-img-wrapper {
+                height: 160px;
+                border-radius: 12px 12px 0 0;
+            }
+            .nav-arrow { display: none; }
+            
+            .library-table {
+                display: block;
+            }
+            .library-table thead {
+                display: none;
+            }
+            .library-table tbody {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                padding-bottom: 80px;
+            }
+            .library-table tr {
+                display: grid;
+                grid-template-areas: 
+                   "avatar title    title   actions"
+                   "avatar discount status  actions";
+                grid-template-columns: 48px max-content minmax(0, 1fr) auto;
+                gap: 4px 10px;
+                align-items: center;
+                padding: 16px;
+                background: #fff;
+                border-radius: 12px;
+                border: 1px solid rgba(0,0,0,0.04);
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .library-table td, .template-name-wrap {
+                display: contents;
+            }
+            .template-avatar {
+                grid-area: avatar;
+                width: 48px;
+                height: 48px;
+                border-radius: 8px;
+            }
+            .template-name-text {
+                grid-area: title;
+                align-self: end;
+                font-size: 13px;
+                font-weight: 700;
+                color: #111827;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .library-table td:nth-child(2) { display: none; }
+            .library-table td:nth-child(3) {
+                grid-area: discount;
+                align-self: start;
+                white-space: nowrap;
+            }
+            .library-table td:nth-child(4) {
+                grid-area: status;
+                align-self: start;
+                display: flex;
+                align-items: center;
+                white-space: nowrap;
+                min-width: 0;
+            }
+            .library-table td:nth-child(4)::before {
+                content: "•";
+                margin-right: 6px;
+                font-size: 13px;
+                color: #D1D5DB;
+            }
+            .library-table td:nth-child(5) {
+                grid-area: actions;
+                justify-self: end;
+                display: flex;
+            }
+            .library-table .discount-text {
+                font-size: 13px;
+                padding: 2px 6px;
+                margin: 0;
+                background: #f3f4f6;
+                color: #111827;
+                border-radius: 4px;
+                font-weight: 600;
+                display: inline-block;
+            }
+            .library-table .discount-text.discount-none {
+                background: #F3F4F6;
+                color: #4B5563;
+            }
+            .library-table .status-pill, 
+            .library-table .status-pill.active,
+            .library-table .status-pill.inactive {
+                font-size: 13px;
+                padding: 0;
+                margin: 0;
+                background: transparent;
+                color: #6B7280;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+            .actions-flex { justify-content: flex-end; gap: 0; }
+            .action-btn.edit, .action-btn.view { display: none; }
+        }
+        
+       
+    at style
+    at div
+    at div
+    at div
+    at Page (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:27014:13)
+    at TemplatesPage (http://localhost:3000/app/routes/app.bundles.templates.jsx:57:19)
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://localhost:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://localhost:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://localhost:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://localhost:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://localhost:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46) @ http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[ 2069957ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[ 2069957ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[ 2069959ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[ 2069960ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://localhost:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[ 2069960ms] [ERROR] Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document @ http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[ 2070014ms] Error: Text content does not match server-rendered HTML.
+    at checkForUnmatchedText (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7442:19)
+    at diffHydratedProperties (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7892:21)
+    at hydrateInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:8656:18)
+    at prepareToHydrateHostInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9555:31)
+    at completeWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:16332:23)
+    at completeUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19275:24)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19257:13)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+[ 2070014ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070014ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070023ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070024ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070024ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070024ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[ 2070024ms] Error: There was an error while hydrating. Because the error happened outside of a Suspense boundary, the entire root will switch to client rendering.
+    at updateHostRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14806:65)
+    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15979:22)
+    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18732:30)
+    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+    at flushWork (http://localhost:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:174:22)

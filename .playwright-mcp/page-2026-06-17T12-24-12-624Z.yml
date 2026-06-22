@@ -1,0 +1,184 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - generic:
+      - link "Skip to content":
+        - /url: "#AppFrameMain"
+        - generic: Skip to content
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - main [ref=e14]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - status:
+            - paragraph [ref=e18]: Create discount. This page is ready
+          - generic [ref=e20]:
+            - button "Discounts" [ref=e23] [cursor=pointer]:
+              - img [ref=e26]
+            - heading "Create discount" [level=1] [ref=e30]
+            - generic [ref=e33]:
+              - button "Save discount" [disabled]:
+                - generic: Save discount
+        - generic [ref=e35]:
+          - generic [ref=e37]:
+            - generic [ref=e40]:
+              - heading "Discount type" [level=2] [ref=e41]
+              - generic [ref=e42]:
+                - button "Percentage % off products or order" [ref=e43] [cursor=pointer]:
+                  - img [ref=e46]
+                  - generic [ref=e51]:
+                    - generic [ref=e52]: Percentage
+                    - generic [ref=e53]: "% off products or order"
+                - button "Fixed amount Fixed amount off products" [ref=e54] [cursor=pointer]:
+                  - img [ref=e57]
+                  - generic [ref=e62]:
+                    - generic [ref=e63]: Fixed amount
+                    - generic [ref=e64]: Fixed amount off products
+                - button "Free shipping Free delivery on eligible orders" [ref=e65] [cursor=pointer]:
+                  - img [ref=e68]
+                  - generic [ref=e71]:
+                    - generic [ref=e72]: Free shipping
+                    - generic [ref=e73]: Free delivery on eligible orders
+                - button "Buy X get Y Free or discounted products" [ref=e74] [cursor=pointer]:
+                  - img [ref=e77]
+                  - generic [ref=e80]:
+                    - generic [ref=e81]: Buy X get Y
+                    - generic [ref=e82]: Free or discounted products
+              - separator [ref=e83]
+              - generic [ref=e84]:
+                - generic [ref=e86]:
+                  - generic [ref=e89]: Discount code
+                  - textbox "Discount code" [ref=e93]:
+                    - /placeholder: e.g. SUMMER2024
+                  - generic [ref=e94]: Customers will enter this code at checkout
+                - button "Generate" [ref=e95] [cursor=pointer]:
+                  - img [ref=e98]
+                  - generic [ref=e101]: Generate
+              - generic [ref=e102]:
+                - generic [ref=e105]: Internal title (optional)
+                - textbox "Internal title (optional)" [ref=e109]
+                - generic [ref=e110]: For internal tracking only. Shown in the Title column on the Coupons page. Customers see the code, not this title.
+            - generic [ref=e113]:
+              - heading "Discount value" [level=2] [ref=e114]
+              - generic [ref=e115]:
+                - generic [ref=e118]: Discount type
+                - generic [ref=e119]:
+                  - combobox "Discount type" [ref=e120]:
+                    - option "Percentage" [selected]
+                    - option "Fixed amount"
+                  - generic [ref=e121]:
+                    - generic [ref=e122]: Percentage
+                    - img [ref=e125]
+              - generic [ref=e129]:
+                - generic [ref=e130]:
+                  - generic [ref=e133]: Percentage
+                  - generic [ref=e136]:
+                    - spinbutton "Percentage %" [ref=e137]
+                    - generic [ref=e138]: "%"
+                - paragraph [ref=e139]: Applies a percentage discount to each eligible product.
+            - generic [ref=e142]:
+              - heading "Applies to" [level=2] [ref=e143]
+              - generic [ref=e144]:
+                - generic [ref=e147]: Applies to
+                - generic [ref=e148]:
+                  - combobox "Applies to" [ref=e149]:
+                    - option "All products" [selected]
+                    - option "Specific collections"
+                    - option "Specific products"
+                  - generic [ref=e150]:
+                    - generic [ref=e151]: All products
+                    - img [ref=e154]
+              - paragraph [ref=e158]: This discount applies to all products.
+            - generic [ref=e161]:
+              - heading "Minimum purchase requirements" [level=2] [ref=e162]
+              - generic [ref=e163]:
+                - button "No minimum" [pressed] [ref=e165] [cursor=pointer]:
+                  - generic [ref=e166]: No minimum
+                - button "Purchase amount ()" [ref=e168] [cursor=pointer]:
+                  - generic [ref=e169]: Purchase amount ()
+                - button "Quantity of items" [ref=e171] [cursor=pointer]:
+                  - generic [ref=e172]: Quantity of items
+              - paragraph [ref=e173]: The discount is applied only if the order meets the selected requirement.
+            - generic [ref=e176]:
+              - heading "Maximum discount uses" [level=2] [ref=e177]
+              - generic [ref=e179] [cursor=pointer]:
+                - generic [ref=e181]:
+                  - checkbox "Limit number of times this discount can be used in total" [ref=e182]
+                  - generic:
+                    - img
+                - generic [ref=e184]: Limit number of times this discount can be used in total
+              - generic [ref=e185] [cursor=pointer]:
+                - generic [ref=e187]:
+                  - checkbox "Limit to one use per customer" [ref=e188]
+                  - generic:
+                    - img
+                - generic [ref=e190]: Limit to one use per customer
+            - generic [ref=e193]:
+              - heading "Combinations" [level=2] [ref=e194]
+              - paragraph [ref=e195]: "This discount can be combined with:"
+              - generic [ref=e196] [cursor=pointer]:
+                - generic [ref=e198]:
+                  - checkbox "Product discounts" [ref=e199]
+                  - generic:
+                    - img
+                - generic [ref=e201]: Product discounts
+              - generic [ref=e202] [cursor=pointer]:
+                - generic [ref=e204]:
+                  - checkbox "Order discounts" [ref=e205]
+                  - generic:
+                    - img
+                - generic [ref=e207]: Order discounts
+              - generic [ref=e208] [cursor=pointer]:
+                - generic [ref=e210]:
+                  - checkbox "Shipping discounts" [ref=e211]
+                  - generic:
+                    - img
+                - generic [ref=e213]: Shipping discounts
+            - generic [ref=e216]:
+              - heading "Active dates" [level=2] [ref=e217]
+              - generic [ref=e218]:
+                - generic [ref=e220]:
+                  - generic [ref=e221]: Start date
+                  - button "Jun 17, 2026" [ref=e223] [cursor=pointer]:
+                    - img [ref=e226]
+                    - generic [ref=e228]: Jun 17, 2026
+                - generic [ref=e230]:
+                  - generic [ref=e233]: Start time
+                  - textbox "Start time" [ref=e237]: 00:00
+              - generic [ref=e238] [cursor=pointer]:
+                - generic [ref=e240]:
+                  - checkbox "Set end date" [ref=e241]
+                  - generic:
+                    - img
+                - generic [ref=e243]: Set end date
+          - generic [ref=e245]:
+            - generic [ref=e248]:
+              - heading "Summary" [level=2] [ref=e249]
+              - separator [ref=e250]
+              - list [ref=e251]:
+                - listitem [ref=e252]: "Type: Amount off products"
+                - listitem [ref=e253]: Applies to all products
+                - listitem [ref=e254]: "Code: Not set"
+                - listitem [ref=e255]: Starts Jun 17, 2026 at 00:00
+            - status [ref=e256]:
+              - generic [ref=e258]:
+                - generic [ref=e261]:
+                  - img [ref=e264]
+                  - heading "Discount tip" [level=2] [ref=e268]
+                - paragraph [ref=e273]: Code-based discounts allow you to track specific marketing campaigns.
+  - button "Open AI" [ref=e275] [cursor=pointer]:
+    - img [ref=e276]

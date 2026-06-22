@@ -1,4 +1,5 @@
 import React from 'react';
+import { ColorPickerField } from './ProgressBarEditor';
 import {
   Card,
   BlockStack,

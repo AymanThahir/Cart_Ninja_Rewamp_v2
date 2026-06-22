@@ -87,7 +87,7 @@ function getModuleState(key) {
 const MODULE_LABELS = {
   cart_drawer: "Cart Drawer", progress_bar: "Progress Bar", coupon_slider: "Coupon Slider",
   upsells: "Upsells", trust_badges: "Trust Badges", fbt: "FBT",
-  coupon_banner: "Coupon Banner", coupon_creator: "Coupon Creator", combo_forge: "Combo Forge"
+  coupon_banner: "Coupon Banner", coupon_creator: "Coupon Creator", combo_forge: "Build A Combo"
 };
 
 const MODULES = Object.keys(MODULE_LABELS);
@@ -228,7 +228,7 @@ export default function AiAgentFloating() {
 
   useEffect(() => {
     if (showContextMenu) {
-      function close() { setShowContextMenu(null); }
+      const close = () => { setShowContextMenu(null); };
       document.addEventListener("click", close);
       return () => document.removeEventListener("click", close);
     }
@@ -709,7 +709,7 @@ export default function AiAgentFloating() {
 
       {/* Floating Button */}
       <div className="aiff-launcher-shell">
-        <button className="aiff-launcher" onClick={() => setOpen((v) => !v)} aria-label={open ? "Close AI" : "Open AI"}>
+        <button className="aiff-launcher" onClick={() => setOpen((v) => !v)} aria-label={open ? "Close Brix" : "Open Brix"} title="Brix AI">
           {open ? (
             <svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round">
               <path d="M4 4l8 8M12 4l-8 8" />
@@ -888,7 +888,7 @@ export default function AiAgentFloating() {
                   <div className="aiff-center-head-icon">
                     <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#fff" strokeWidth="1.8"><path d="M7 2l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z" /></svg>
                   </div>
-                  <span className="aiff-center-head-name">Cart Operations Agent</span>
+                  <span className="aiff-center-head-name">Brix</span>
                   <div className="aiff-center-head-status">
                     <span className="aiff-center-head-dot" />
                     <span>Connected</span>
@@ -905,7 +905,7 @@ export default function AiAgentFloating() {
                 {showWelcome ? (
                   <div className="aiff-welcome">
                     <div className="aiff-welcome-divider" />
-                    <h2 className="aiff-welcome-title">Cart Ninja AI Agent</h2>
+                    <h2 className="aiff-welcome-title">Brix AI</h2>
                     <p className="aiff-welcome-sub">
                       <span className="aiff-welcome-dot" />
                       Connected To Store

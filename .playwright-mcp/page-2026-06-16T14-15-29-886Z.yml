@@ -1,0 +1,116 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - generic:
+      - link "Skip to content":
+        - /url: "#AppFrameMain"
+        - generic: Skip to content
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - main [ref=e14]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - status:
+            - paragraph [ref=e18]: Frequently Bought Together. This page is ready
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - heading "Frequently Bought Together" [level=1] [ref=e23]
+              - paragraph [ref=e25]: Recommend products that customers frequently purchase together.
+            - generic [ref=e26]:
+              - button "Discard" [ref=e31] [cursor=pointer]:
+                - generic [ref=e32]: Discard
+              - generic [ref=e34]:
+                - button "Save" [disabled]:
+                  - generic: Save
+        - generic [ref=e36]:
+          - generic [ref=e38]:
+            - img [ref=e41]
+            - generic [ref=e44]:
+              - heading "Frequently Bought Together" [level=1] [ref=e45]
+              - generic [ref=e46]: Cross-sell widget shown on your product pages
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - img [ref=e53]
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - heading "Widget Status" [level=2] [ref=e58]
+                  - generic [ref=e59]:
+                    - generic [ref=e60]: Success
+                    - generic [ref=e61]: Active
+                - paragraph [ref=e62]: Show product bundle recommendations on your product pages
+            - generic [ref=e63]:
+              - generic [ref=e64]:
+                - generic [ref=e65]: "On"
+                - button [ref=e66] [cursor=pointer]
+              - button "Configure" [ref=e69] [cursor=pointer]:
+                - img [ref=e72]
+                - generic [ref=e75]: Configure
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - generic [ref=e80]:
+                - heading "Select Template" [level=2] [ref=e81]
+                - generic [ref=e82]:
+                  - button "Classic Grid" [ref=e83] [cursor=pointer]
+                  - button "Modern Cards" [ref=e84] [cursor=pointer]
+                  - button "Vertical List" [ref=e85] [cursor=pointer]
+              - generic [ref=e88]:
+                - 'heading "Customize: Classic Grid" [level=2] [ref=e89]'
+                - button "Interaction & Layout" [ref=e91] [cursor=pointer]:
+                  - generic [ref=e92]:
+                    - img [ref=e95]
+                    - generic [ref=e98]: Interaction & Layout
+                  - img [ref=e101]
+                - button "Colors" [ref=e104] [cursor=pointer]:
+                  - generic [ref=e105]:
+                    - img [ref=e108]
+                    - generic [ref=e111]: Colors
+                  - img [ref=e114]
+                - button "Styling & Display" [ref=e117] [cursor=pointer]:
+                  - generic [ref=e118]:
+                    - img [ref=e121]
+                    - generic [ref=e124]: Styling & Display
+                  - img [ref=e127]
+            - generic [ref=e131]:
+              - heading "Preview" [level=2] [ref=e132]
+              - generic [ref=e133]:
+                - generic [ref=e134]: Frequently Bought Together
+                - generic [ref=e135]: Classic
+                - generic [ref=e136]:
+                  - generic [ref=e137]:
+                    - generic [ref=e138]:
+                      - generic [ref=e140]: 100% Organic Handcrafted Kajal
+                      - generic [ref=e141]: ₹499
+                      - button "Added ✓" [ref=e142] [cursor=pointer]
+                    - generic [ref=e143]: +
+                  - generic [ref=e144]:
+                    - generic [ref=e145]:
+                      - generic [ref=e147]: Organic Castor Oil
+                      - generic [ref=e148]: ₹499
+                      - button "Added ✓" [ref=e149] [cursor=pointer]
+                    - generic [ref=e150]: +
+                  - generic [ref=e152]:
+                    - generic [ref=e154]: Tejas Face Serum
+                    - generic [ref=e155]: ₹599
+                    - button "Added ✓" [ref=e156] [cursor=pointer]
+                - generic [ref=e157]:
+                  - generic [ref=e158]:
+                    - text: Total (3 items)
+                    - generic [ref=e159]: ₹1597
+                  - button "Add 3 to Cart" [ref=e160] [cursor=pointer]
+                - generic [ref=e161]: Classic Grid
+  - button "Open AI" [ref=e163] [cursor=pointer]:
+    - img [ref=e164]

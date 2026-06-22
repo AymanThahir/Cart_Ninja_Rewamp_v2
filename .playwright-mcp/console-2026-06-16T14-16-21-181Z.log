@@ -1,0 +1,255 @@
+[     185ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:21606
+[     218ms] [ERROR] Warning: Text content did not match. Server: "%s" Client: "%s"%s 
+.ft-tabstrip{display:flex;align-items:flex-end;gap:4px;padding:0 4px;border-bottom:1px solid #e1e3e5;margin-bottom:16px}
+.ft-tabstrip-tab{position:relative;top:1px;display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border:1px solid transparent;border-bottom:none;border-radius:10px 10px 0 0;
+  font-size:13px;font-weight:600;color:#6d7175;background:transparent;cursor:pointer;font-family:inherit;white-space:nowrap;transition:background .15s ease,color .15s ease}
+.ft-tabstrip-tab:hover{background:#f1f2f4;color:#1a1a1a}
+.ft-tabstrip-tab.active{background:#fff;color:#1a1a1a;border-color:#e1e3e5;box-shadow:0 -2px 6px rgba(16,24,40,.04)}
+.ft-tabstrip-tab.active::before{content:&#x27;&#x27;;position:absolute;left:0;right:0;top:0;height:3px;border-radius:3px 3px 0 0;background:var(--ft-accent)}
+.ft-tabstrip-tab.active::after{content:&#x27;&#x27;;position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#fff}
+       
+.ft-tabstrip{display:flex;align-items:flex-end;gap:4px;padding:0 4px;border-bottom:1px solid #e1e3e5;margin-bottom:16px}
+.ft-tabstrip-tab{position:relative;top:1px;display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border:1px solid transparent;border-bottom:none;border-radius:10px 10px 0 0;
+  font-size:13px;font-weight:600;color:#6d7175;background:transparent;cursor:pointer;font-family:inherit;white-space:nowrap;transition:background .15s ease,color .15s ease}
+.ft-tabstrip-tab:hover{background:#f1f2f4;color:#1a1a1a}
+.ft-tabstrip-tab.active{background:#fff;color:#1a1a1a;border-color:#e1e3e5;box-shadow:0 -2px 6px rgba(16,24,40,.04)}
+.ft-tabstrip-tab.active::before{content:'';position:absolute;left:0;right:0;top:0;height:3px;border-radius:3px 3px 0 0;background:var(--ft-accent)}
+.ft-tabstrip-tab.active::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#fff}
+       
+    at style
+    at div
+    at BrowserTabStrip (http://[::1]:3000/app/components/feature/BrowserTabStrip.jsx:3:3)
+    at div
+    at BlockStack (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:7718:3)
+    at div
+    at div
+    at Page (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:27014:13)
+    at CouponsPage (http://[::1]:3000/app/routes/app.coupons.jsx:34:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46) @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[     221ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     221ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     222ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     223ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     223ms] [ERROR] Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[     261ms] Error: Text content does not match server-rendered HTML.
+    at checkForUnmatchedText (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7442:19)
+    at diffHydratedProperties (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7892:21)
+    at hydrateInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:8656:18)
+    at prepareToHydrateHostInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9555:31)
+    at completeWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:16332:23)
+    at completeUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19275:24)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19257:13)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+[     261ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     261ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     261ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     261ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     261ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     261ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     261ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     272ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     272ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     272ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     272ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     272ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     272ms] Error: There was an error while hydrating. Because the error happened outside of a Suspense boundary, the entire root will switch to client rendering.
+    at updateHostRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14806:65)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15979:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18732:30)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+    at flushWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:174:22)

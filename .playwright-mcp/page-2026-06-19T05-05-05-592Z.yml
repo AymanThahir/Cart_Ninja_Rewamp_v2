@@ -1,0 +1,191 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Brix
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build a Combo [Beta]
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - button "Today" [ref=e21] [cursor=pointer]:
+      - img [ref=e24]
+      - generic [ref=e26]: Today
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - img [ref=e33]
+        - generic [ref=e37]:
+          - heading "Analytics" [level=1] [ref=e38]
+          - generic [ref=e39]: Revenue and clicks from your cart drawer, upsells and coupons over the selected range
+      - tablist [ref=e40]:
+        - tab "Analytics" [selected] [ref=e41] [cursor=pointer]
+        - tab "FBT" [ref=e42] [cursor=pointer]
+        - tab "Coupon Banner" [ref=e43] [cursor=pointer]
+        - tab "Build A Combo" [ref=e44] [cursor=pointer]
+        - tab "✨ AI Insights" [ref=e45] [cursor=pointer]
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - img [ref=e56]
+                - paragraph [ref=e59]: Total Cart Revenue
+              - generic [ref=e60]:
+                - text: ▲ 0%
+                - generic [ref=e61]: vs last week
+            - paragraph [ref=e63]: $0.00
+          - generic [ref=e64]:
+            - generic [ref=e65]:
+              - generic [ref=e66]:
+                - img [ref=e70]
+                - paragraph [ref=e74]: Avg. Order Value
+              - generic [ref=e75]:
+                - text: ▲ 0%
+                - generic [ref=e76]: vs last week
+            - paragraph [ref=e78]: $0.00
+          - generic [ref=e79]:
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - img [ref=e85]
+                - paragraph [ref=e87]: Upsell Revenue
+              - generic [ref=e88]:
+                - text: ▲ 0%
+                - generic [ref=e89]: vs last week
+            - paragraph [ref=e91]: $0.00
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - img [ref=e98]
+                - paragraph [ref=e103]: Coupons Applied
+              - generic [ref=e104]:
+                - text: ▲ 0%
+                - generic [ref=e105]: vs last week
+            - paragraph [ref=e107]: "0"
+        - generic [ref=e108]:
+          - generic [ref=e110]:
+            - heading "Performance by Feature" [level=3] [ref=e111]
+            - paragraph [ref=e112]: How each Brix module is contributing — click a card for the full breakdown.
+          - generic [ref=e113]:
+            - button "Cart Drawer View → $0.00 0 checkout clicks" [ref=e114] [cursor=pointer]:
+              - generic [ref=e115]:
+                - generic [ref=e116]:
+                  - img [ref=e120]
+                  - paragraph [ref=e124]: Cart Drawer
+                - generic [ref=e125]: View →
+              - generic [ref=e128]: $0.00
+              - paragraph [ref=e129]: 0 checkout clicks
+            - button "Frequently Bought Together View → $0.00 0 clicks · 0% of revenue" [ref=e130] [cursor=pointer]:
+              - generic [ref=e131]:
+                - generic [ref=e132]:
+                  - img [ref=e136]
+                  - paragraph [ref=e138]: Frequently Bought Together
+                - generic [ref=e139]: View →
+              - generic [ref=e142]: $0.00
+              - paragraph [ref=e143]: 0 clicks · 0% of revenue
+            - button "Coupon Banner View → 0 applied 0 clicks · 0% apply rate" [ref=e144] [cursor=pointer]:
+              - generic [ref=e145]:
+                - generic [ref=e146]:
+                  - img [ref=e150]
+                  - paragraph [ref=e162]: Coupon Banner
+                - generic [ref=e163]: View →
+              - generic [ref=e165]:
+                - generic [ref=e166]: "0"
+                - generic [ref=e167]: applied
+              - paragraph [ref=e168]: 0 clicks · 0% apply rate
+            - button "Build A Combo View → $0.00 0 conversions" [ref=e169] [cursor=pointer]:
+              - generic [ref=e170]:
+                - generic [ref=e171]:
+                  - img [ref=e175]
+                  - paragraph [ref=e178]: Build A Combo
+                - generic [ref=e179]: View →
+              - generic [ref=e182]: $0.00
+              - paragraph [ref=e183]: 0 conversions
+        - generic [ref=e184]:
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - generic [ref=e189]:
+                - heading "Revenue Trend" [level=3] [ref=e190]
+                - paragraph [ref=e191]: Total cart drawer revenue over time
+              - generic [ref=e192]:
+                - text: ▲ 0%
+                - generic [ref=e193]: vs last week
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - progressbar [ref=e196]
+                - generic:
+                  - generic: 55%
+              - paragraph [ref=e198]: Loading chart data…
+          - generic [ref=e199]:
+            - generic [ref=e202]:
+              - heading "Revenue Composition" [level=3] [ref=e203]
+              - generic [ref=e204]:
+                - generic [ref=e205]:
+                  - generic:
+                    - generic: Total
+                    - generic: $0.00
+                - generic [ref=e207]:
+                  - generic [ref=e208]:
+                    - generic [ref=e210]: Cart revenue
+                    - generic [ref=e211]: 0%
+                  - generic [ref=e212]:
+                    - generic [ref=e214]: Upsell revenue
+                    - generic [ref=e215]: 0%
+            - generic [ref=e218]:
+              - heading "Traffic Mix" [level=3] [ref=e219]
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - generic:
+                    - generic: Clicks
+                    - generic: "0"
+                - generic [ref=e223]:
+                  - generic [ref=e224]:
+                    - generic [ref=e226]: Checkout
+                    - generic [ref=e227]: 0%
+                  - generic [ref=e228]:
+                    - generic [ref=e230]: Coupon
+                    - generic [ref=e231]: 0%
+                  - generic [ref=e232]:
+                    - generic [ref=e234]: Upsell
+                    - generic [ref=e235]: 0%
+        - generic [ref=e238]:
+          - generic [ref=e239]:
+            - generic [ref=e240]:
+              - heading "Average Order Value (AOV)" [level=3] [ref=e241]
+              - paragraph [ref=e242]: How much customers spend per order on average
+            - generic [ref=e243]:
+              - generic [ref=e244]: $0.00
+              - generic [ref=e245]:
+                - text: ▲ 0%
+                - generic [ref=e246]: vs last week
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - progressbar [ref=e249]
+              - generic:
+                - generic: 55%
+            - paragraph [ref=e251]: Loading chart data…
+        - generic [ref=e252]:
+          - generic [ref=e255]:
+            - generic [ref=e256]:
+              - heading "Cart Drawer Performance" [level=3] [ref=e257]
+              - paragraph [ref=e258]: Revenue and upsell contribution by day
+            - generic [ref=e259]:
+              - generic [ref=e260]:
+                - progressbar [ref=e261]
+                - generic:
+                  - generic: 55%
+              - paragraph [ref=e263]: Loading chart data…
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - heading "Coupon Conversions" [level=3] [ref=e268]
+              - paragraph [ref=e269]: Daily coupon applications and click activity
+            - generic [ref=e270]:
+              - generic [ref=e271]:
+                - progressbar [ref=e272]
+                - generic:
+                  - generic: 55%
+              - paragraph [ref=e274]: Loading chart data…
+  - button "Open Brix" [ref=e276] [cursor=pointer]:
+    - img [ref=e277]

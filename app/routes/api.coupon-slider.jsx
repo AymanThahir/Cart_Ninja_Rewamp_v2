@@ -152,7 +152,7 @@ function transformFromDB(dbData) {
         try {
             return JSON.parse(val);
         } catch {
-            const matches = val.match(/gid:[\/\\]+shopify[\/\\]+(DiscountCodeNode|DiscountAutomaticNode|DiscountNode)[\/\\]+\d+/g);
+            const matches = val.match(/gid:[/\\]+shopify[/\\]+(DiscountCodeNode|DiscountAutomaticNode|DiscountNode)[/\\]+\d+/g);
             if (matches) {
                 return matches.map(id => id.replace(/\\/g, '/'));
             }

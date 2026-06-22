@@ -11,7 +11,7 @@ export const loader = async ({ request }) => {
 export default function AiAgentRoute() {
     const [params] = useSearchParams();
     const initialQuery = params.get("q") || "";
-    return <AiAgent appName="Cart Ninja AI" initialQuery={initialQuery} />;
+    return <AiAgent appName="Brix AI" initialQuery={initialQuery} />;
 }
 
 export function ErrorBoundary() {

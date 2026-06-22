@@ -1,0 +1,107 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - link "Home" [ref=e5] [cursor=pointer]:
+      - /url: /app
+      - generic: Home
+    - link "Analytics" [ref=e7] [cursor=pointer]:
+      - /url: /app/analytics
+      - generic: Analytics
+    - link "Cart Editor" [ref=e9] [cursor=pointer]:
+      - /url: /app/cartdrawer
+      - generic: Cart Editor
+    - link "Frequently Bought Together" [ref=e11] [cursor=pointer]:
+      - /url: /app/fbt
+      - generic: Frequently Bought Together
+    - link "Coupon Banner" [ref=e13] [cursor=pointer]:
+      - /url: /app/productwidget
+      - generic: Coupon Banner
+    - link "Coupon Creator" [ref=e15] [cursor=pointer]:
+      - /url: /app/coupons
+      - generic: Coupon Creator
+    - link "Combo Forge" [ref=e17] [cursor=pointer]:
+      - /url: /app/bundles
+      - generic: Combo Forge
+    - link "Plans" [ref=e19] [cursor=pointer]:
+      - /url: /app/subscribe
+      - generic: Plans
+    - link "Account" [ref=e21] [cursor=pointer]:
+      - /url: /app/additional
+      - generic: Account
+  - generic [ref=e22]:
+    - generic:
+      - link "Skip to content":
+        - /url: "#AppFrameMain"
+        - generic: Skip to content
+    - main [ref=e23]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - status:
+            - paragraph [ref=e27]: Coupon Banner. This page is ready
+          - generic [ref=e29]:
+            - generic [ref=e30]:
+              - heading "Coupon Banner" [level=1] [ref=e32]
+              - paragraph [ref=e34]: Display coupons and discounts on your product pages
+            - generic [ref=e37]:
+              - button "Save" [disabled]:
+                - generic: Save
+        - generic [ref=e39]:
+          - generic [ref=e42]:
+            - generic [ref=e43]:
+              - img [ref=e46]
+              - generic [ref=e51]:
+                - generic [ref=e52]:
+                  - heading "Coupon Banner" [level=2] [ref=e53]
+                  - generic [ref=e54]:
+                    - generic [ref=e55]: Success
+                    - generic [ref=e56]: Active
+                - paragraph [ref=e57]: Display coupon codes and promotions on your product pages
+            - button "Disable" [ref=e58] [cursor=pointer]
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - generic [ref=e64]:
+                - heading "Select Template" [level=2] [ref=e65]
+                - generic [ref=e66]:
+                  - button "Classic Banner" [ref=e67] [cursor=pointer]
+                  - button "Minimal Card" [ref=e68] [cursor=pointer]
+                  - button "Bold & Vibrant" [ref=e69] [cursor=pointer]
+              - generic [ref=e72]:
+                - 'heading "Customize: Minimal Card" [level=2] [ref=e73]'
+                - button "Coupon Selection" [ref=e75] [cursor=pointer]:
+                  - generic [ref=e76]:
+                    - img [ref=e79]
+                    - generic [ref=e84]: Coupon Selection
+                  - img [ref=e87]
+                - button "Display Condition" [ref=e90] [cursor=pointer]:
+                  - generic [ref=e91]:
+                    - img [ref=e94]
+                    - generic [ref=e97]: Display Condition
+                  - img [ref=e100]
+                - button "Text Content" [ref=e103] [cursor=pointer]:
+                  - generic [ref=e104]:
+                    - img [ref=e107]
+                    - generic [ref=e110]: Text Content
+                  - img [ref=e113]
+                - button "Design & Colors" [ref=e116] [cursor=pointer]:
+                  - generic [ref=e117]:
+                    - img [ref=e120]
+                    - generic [ref=e123]: Design & Colors
+                  - img [ref=e126]
+                - button "Countdown Timer" [ref=e129] [cursor=pointer]:
+                  - generic [ref=e130]:
+                    - img [ref=e133]
+                    - generic [ref=e136]: Countdown Timer
+                  - img [ref=e139]
+            - generic [ref=e143]:
+              - heading "Preview" [level=2] [ref=e144]
+              - generic [ref=e145]:
+                - generic [ref=e146]: Product Page Widget
+                - generic [ref=e148]:
+                  - generic [ref=e149]:
+                    - generic [ref=e150]: YOUR CODE
+                    - generic [ref=e151]: CODE
+                  - generic [ref=e152]:
+                    - generic [ref=e153]: SPECIAL OFFER
+                    - generic [ref=e154]: Free shipping on orders over ₹500
+                    - button "Redeem Now" [ref=e155] [cursor=pointer]
+              - paragraph [ref=e156]: The preview updates in real-time as you change settings. This is how the widget will appear on your product pages.

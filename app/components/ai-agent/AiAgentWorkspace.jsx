@@ -220,7 +220,7 @@ export default function AiAgentWorkspace() {
               <>
                 <div className="content-header">
                   <div>
-                    <Text as="h1" variant="heading2xl">The Cart Ninja AI</Text>
+                    <Text as="h1" variant="heading2xl">Brix</Text>
                     <Text as="p" variant="bodyMd" tone="subdued">Describe what you want and let AI optimize your cart.</Text>
                   </div>
                 </div>
@@ -270,7 +270,7 @@ export default function AiAgentWorkspace() {
                     <Icon source={MagicIcon} tone="magic" />
                   </div>
                   <div>
-                    <Text as="span" variant="headingSm" fontWeight="bold">Cart Ninja AI</Text>
+                    <Text as="span" variant="headingSm" fontWeight="bold">Brix AI</Text>
                     <Text as="p" variant="bodyXs" tone="subdued">Online</Text>
                   </div>
                 </div>

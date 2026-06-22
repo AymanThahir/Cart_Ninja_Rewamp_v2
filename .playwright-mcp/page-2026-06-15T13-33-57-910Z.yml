@@ -1,0 +1,62 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Combo Builder
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - status:
+        - paragraph [ref=e15]: Templates. This page is ready
+      - heading "Templates" [level=1] [ref=e20]
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - paragraph [ref=e26]: BUNDLES
+          - heading "Template Manager" [level=1] [ref=e27]
+          - generic [ref=e28]:
+            - generic [ref=e29]: 0 total
+            - generic [ref=e30]: 0 active
+            - generic [ref=e31]: 0 inactive
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - img [ref=e34]
+            - textbox "Search templates..." [ref=e37]
+          - button "Create Template" [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - text: Create Template
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - heading "Full Library" [level=2] [ref=e43]
+          - generic [ref=e44]:
+            - img [ref=e45]
+            - generic [ref=e47]: Recent
+        - table [ref=e48]:
+          - rowgroup [ref=e49]:
+            - row "TEMPLATE NAME CREATED AT DISCOUNT STATUS ACTIONS" [ref=e50]:
+              - columnheader "TEMPLATE NAME" [ref=e51]
+              - columnheader "CREATED AT" [ref=e52]
+              - columnheader "DISCOUNT" [ref=e53]
+              - columnheader "STATUS" [ref=e54]
+              - columnheader "ACTIONS" [ref=e55]
+          - rowgroup [ref=e56]:
+            - row "No templates yet Create your first bundle template to get started. Create Template" [ref=e57]:
+              - cell "No templates yet Create your first bundle template to get started. Create Template" [ref=e58]:
+                - generic [ref=e59]:
+                  - img [ref=e60]
+                  - paragraph [ref=e64]: No templates yet
+                  - paragraph [ref=e65]: Create your first bundle template to get started.
+                  - button "Create Template" [ref=e66] [cursor=pointer]:
+                    - img [ref=e67]
+                    - text: Create Template
+        - generic [ref=e69]:
+          - generic [ref=e70]: Showing 0-0 of 0 templates
+          - generic [ref=e71]:
+            - button "Previous" [disabled] [ref=e72]
+            - button "Next" [disabled] [ref=e73]

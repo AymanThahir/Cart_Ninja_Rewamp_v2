@@ -38,6 +38,19 @@ function BehaviorSectionComponent({
                   </div>
                 </>
               )}
+              <div className="cst-section-divider">
+                <Text variant="headingSm" as="h6">Reset Button</Text>
+              </div>
+              <Checkbox label="Show Reset Button" checked={config.show_reset_btn !== false} onChange={(v) => updateConfig('show_reset_btn', v)} />
+              {config.show_reset_btn !== false && (
+                <>
+                  <TextField label="Button Text" value={config.preview_reset_btn_text || 'Reset Combo'} onChange={(v) => updateConfig('preview_reset_btn_text', v)} autoComplete="off" />
+                  <div className="cst-grid-2">
+                    {ColorPickerField && <ColorPickerField label="Background" value={config.preview_reset_btn_bg || '#ff4d4d'} onChange={(v) => updateConfig('preview_reset_btn_bg', v)} />}
+                    {ColorPickerField && <ColorPickerField label="Text Color" value={config.preview_reset_btn_text_color || '#fff'} onChange={(v) => updateConfig('preview_reset_btn_text_color', v)} />}
+                  </div>
+                </>
+              )}
             </>
           )}
         </FormLayout>
@@ -68,6 +81,7 @@ function BehaviorSectionComponent({
 
       <SectionCard title="Buttons" expanded={expandedSections.buttons} onToggle={() => toggleSection?.('buttons')}>
         <FormLayout>
+          {/* Add to Cart */}
           <Text variant="headingSm" as="h6">Add to Cart Button</Text>
           <TextField label="Text" value={config.add_btn_text || 'Add'} onChange={(v) => updateConfig('add_btn_text', v)} autoComplete="off" />
           <div className="cst-grid-2">
@@ -80,6 +94,40 @@ function BehaviorSectionComponent({
           </div>
           <Select label="Font Weight" options={[{ label: 'Normal', value: '400' }, { label: 'Medium', value: '500' }, { label: 'Semi-Bold', value: '600' }, { label: 'Bold', value: '700' }]} value={String(config.add_btn_font_weight || '600')} onChange={(v) => updateConfig('add_btn_font_weight', v)} />
 
+          {/* Product Add Button */}
+          <div className="cst-section-divider">
+            <Text variant="headingSm" as="h6">Product Add Button</Text>
+          </div>
+          <TextField label="Text" value={config.product_add_btn_text || 'Add'} onChange={(v) => updateConfig('product_add_btn_text', v)} autoComplete="off" />
+          <div className="cst-grid-2">
+            {ColorPickerField && <ColorPickerField label="Background" value={config.product_add_btn_color || '#000'} onChange={(v) => updateConfig('product_add_btn_color', v)} />}
+            {ColorPickerField && <ColorPickerField label="Text Color" value={config.product_add_btn_text_color || '#fff'} onChange={(v) => updateConfig('product_add_btn_text_color', v)} />}
+          </div>
+          <div className="cst-grid-2">
+            {PxField && <PxField label="Font Size" value={config.product_add_btn_font_size || 14} onChange={(v) => updateConfig('product_add_btn_font_size', v)} />}
+            <Select label="Font Weight" options={[{ label: 'Normal', value: '400' }, { label: 'Medium', value: '500' }, { label: 'Semi-Bold', value: '600' }, { label: 'Bold', value: '700' }]} value={String(config.product_add_btn_font_weight || '600')} onChange={(v) => updateConfig('product_add_btn_font_weight', v)} />
+          </div>
+
+          {/* Buy Now Button */}
+          <div className="cst-section-divider">
+            <Text variant="headingSm" as="h6">Buy Now Button</Text>
+          </div>
+          <Checkbox label="Show Buy Now Button" checked={config.show_buy_btn !== false} onChange={(v) => updateConfig('show_buy_btn', v)} />
+          {config.show_buy_btn !== false && (
+            <>
+              <TextField label="Text" value={config.buy_btn_text || 'Buy Now'} onChange={(v) => updateConfig('buy_btn_text', v)} autoComplete="off" />
+              <div className="cst-grid-2">
+                {ColorPickerField && <ColorPickerField label="Background" value={config.buy_btn_color || '#000'} onChange={(v) => updateConfig('buy_btn_color', v)} />}
+                {ColorPickerField && <ColorPickerField label="Text Color" value={config.buy_btn_text_color || '#fff'} onChange={(v) => updateConfig('buy_btn_text_color', v)} />}
+              </div>
+              <div className="cst-grid-2">
+                {PxField && <PxField label="Font Size" value={config.buy_btn_font_size || 14} onChange={(v) => updateConfig('buy_btn_font_size', v)} />}
+                <Select label="Font Weight" options={[{ label: 'Normal', value: '400' }, { label: 'Medium', value: '500' }, { label: 'Semi-Bold', value: '600' }, { label: 'Bold', value: '700' }]} value={String(config.buy_btn_font_weight || '600')} onChange={(v) => updateConfig('buy_btn_font_weight', v)} />
+              </div>
+            </>
+          )}
+
+          {/* Checkout Button */}
           <div className="cst-section-divider">
             <Text variant="headingSm" as="h6">Checkout Button</Text>
           </div>

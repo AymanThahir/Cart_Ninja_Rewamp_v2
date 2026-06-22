@@ -3,6 +3,10 @@ import { login } from "../../shopify.server";
 import styles from "./styles.module.css";
 
 export const loader = async ({ request }) => {
+  if (process.env.DEV_MOCK === "true") {
+    throw redirect("/app");
+  }
+
   const url = new URL(request.url);
 
   if (url.searchParams.get("shop")) {

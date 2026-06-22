@@ -2,6 +2,8 @@ import { useState, useEffect, useCallback } from "react";
 import { useLoaderData, useRouteError, useFetcher } from "react-router";
 import { boundary } from "@shopify/shopify-app-react-router/server";
 import { authenticate } from "../shopify.server";
+import { FeatureHeaderBar } from "../components/feature/FeatureHeaderBar";
+import BrixBar from "../components/ai-agent/BrixBar";
 import {
     Page, Card, BlockStack, InlineStack, Text, Button,
     TextField, Badge, Checkbox, Divider, Select,
@@ -270,7 +272,7 @@ function CouponSelector({ discounts, selectedCouponId, search, onSearchChange, o
             {!discounts || discounts.length === 0 ? (
                 <div style={{ padding: "16px", textAlign: "center", border: "1px dashed #c9cccf", borderRadius: "8px", background: "#f9fafb" }}>
                     <Text as="p" variant="bodySm" tone="subdued">
-                        No active discount codes found. Create coupons in the <strong>Coupon Creator</strong> section first.
+                        No active discount codes found. Create discounts in the <strong>Discount Creator</strong> section first.
                     </Text>
                 </div>
             ) : (
@@ -491,42 +493,38 @@ export default function ProductWidgetPage() {
         <Frame>
             {toastActive && <Toast content="Settings saved!" onDismiss={() => setToastActive(false)} />}
             <Page
-                title="Coupon Banner"
-                subtitle="Display coupons and discounts on your product pages"
+                fullWidth
                 primaryAction={{ content: isSaving ? "Saving…" : "Save", onAction: handleSave, loading: isSaving, disabled: !hasChanges }}
             >
                 <BlockStack gap="400">
+                    <FeatureHeaderBar
+                        feature="banner"
+                        title="Coupon Banner"
+                        subtitle="A promo banner shown on your storefront product pages"
+                        right={
+                            <InlineStack gap="300" blockAlign="center">
+                                <Badge tone={isEnabled ? "success" : undefined}>
+                                    {isEnabled ? "Active" : "Inactive"}
+                                </Badge>
+                                <InlineStack gap="150" blockAlign="center">
+                                    <Text as="span" variant="bodySm" tone="subdued">{isEnabled ? "On" : "Off"}</Text>
+                                    <button
+                                        onClick={() => { setIsEnabled(p => !p); mark(); }}
+                                        title={isEnabled ? "Disable" : "Enable"}
+                                        style={{ width: "48px", height: "26px", borderRadius: "13px", border: "none", background: isEnabled ? "#008060" : "#babec3", position: "relative", cursor: "pointer", transition: "background 0.2s ease", flexShrink: 0, padding: 0 }}
+                                    >
+                                        <span style={{ position: "absolute", top: "3px", left: isEnabled ? "25px" : "3px", width: "20px", height: "20px", borderRadius: "50%", background: "#ffffff", transition: "left 0.2s ease", boxShadow: "0 1px 3px rgba(0,0,0,0.25)", display: "block" }} />
+                                    </button>
+                                </InlineStack>
+                            </InlineStack>
+                        }
+                    />
+
+                    <BrixBar size="md" floating />
+
                     {fetcher.data?.success === false && (
                         <Banner tone="critical"><p>Failed to save settings. Please try again.</p></Banner>
                     )}
-
-                    {/* Status toggle card */}
-                    <Card>
-                        <InlineStack align="space-between" blockAlign="center">
-                            <InlineStack gap="300" blockAlign="center">
-                                <div style={{ width: "42px", height: "42px", borderRadius: "10px", flexShrink: 0, background: isEnabled ? "#f1f8f5" : "#f6f6f7", border: `1px solid ${isEnabled ? "#b5e3d8" : "#e1e3e5"}`, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                                    <Icon source={DiscountIcon} />
-                                </div>
-                                <BlockStack gap="050">
-                                    <InlineStack gap="200" blockAlign="center">
-                                        <Text as="h2" variant="headingMd">Coupon Banner</Text>
-                                        <Badge tone={isEnabled ? "success" : undefined}>
-                                            {isEnabled ? "Active" : "Inactive"}
-                                        </Badge>
-                                    </InlineStack>
-                                    <Text as="p" variant="bodySm" tone="subdued">Display coupon codes and promotions on your product pages</Text>
-                                </BlockStack>
-                            </InlineStack>
-
-                            <button
-                                onClick={() => { setIsEnabled(p => !p); mark(); }}
-                                title={isEnabled ? "Disable" : "Enable"}
-                                style={{ width: "48px", height: "26px", borderRadius: "13px", border: "none", background: isEnabled ? "#008060" : "#babec3", position: "relative", cursor: "pointer", transition: "background 0.2s ease", flexShrink: 0, padding: 0 }}
-                            >
-                                <span style={{ position: "absolute", top: "3px", left: isEnabled ? "25px" : "3px", width: "20px", height: "20px", borderRadius: "50%", background: "#ffffff", transition: "left 0.2s ease", boxShadow: "0 1px 3px rgba(0,0,0,0.25)", display: "block" }} />
-                            </button>
-                        </InlineStack>
-                    </Card>
 
                     <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", alignItems: "stretch" }}>
                         {/* Left column — template + customize */}

@@ -4,22 +4,10 @@ import { Icon, Button } from '@shopify/polaris';
 import {
   CartIcon, DesktopIcon, MobileIcon,
   GiftCardFilledIcon, DeliveryFilledIcon, StarFilledIcon, RewardIcon,
-  DiscountFilledIcon, DiscountCodeIcon, CashDollarIcon, MagicIcon,
+  DiscountFilledIcon, DiscountCodeIcon, CashDollarIcon,
 } from '@shopify/polaris-icons';
 import { upsellProducts } from '../data/mockData';
 
-const SECTION_TIPS = {
-  progressBar: 'Free shipping progress bars boost AOV by 20–30% on average — customers deliberately add items to unlock the reward.',
-  announcements: 'Cart-level announcements with urgency or benefit messaging keep up to 20% more shoppers engaged all the way to checkout.',
-  couponSlider: 'Surfacing coupons directly in the cart captures up to 40% more completions — shoppers stay in flow. Add per-coupon countdown timers to multiply urgency.',
-  upsellProducts: 'In-cart recommendations drive 10–30% higher order values. Amazon attributes ~35% of its revenue to upsell suggestions.',
-  checkoutButton: 'A high-contrast checkout button improves checkout initiation by up to 25% — pick a color that commands attention and stands out.',
-  header: 'Showing item count and cart total in the header reassures shoppers and actively boosts checkout confidence.',
-  design: 'Visual consistency between cart and storefront builds trust — brand consistency improves conversion by up to 23%.',
-  general: 'Slide-out cart drawers convert up to 20% better than full cart page redirects by keeping shoppers in the purchase flow.',
-  emptyCart: 'Empty cart states with product recommendations convert 2–3× better — turning every visit into a new product discovery.',
-  customCSS: 'Custom-styled cart experiences that match your storefront increase brand recognition and boost buyer confidence.',
-};
 
 const SECTION_LABELS = {
   design: 'Design',
@@ -309,7 +297,13 @@ function UpsellPreview({ upsell, checkoutBg, checkoutText }) {
         <div style={isGrid ? { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '7px' } : { display: 'flex', gap: '7px', flexWrap: 'nowrap', overflowX: 'auto', scrollbarWidth: 'none' }}>
           {products.map((product) => (
             <div key={product.id} style={{ flexShrink: isGrid ? undefined : 0, width: isGrid ? undefined : '100px', border: '1px solid #e1e3e5', borderRadius: '7px', overflow: 'hidden', backgroundColor: '#fff', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ height: '70px', background: '#f1f2f3', flexShrink: 0 }} />
+              <div style={{ height: '70px', background: 'linear-gradient(135deg, #f1f2f3 0%, #e8e9eb 100%)', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b0b3b8" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <path d="M21 15l-5-5L5 21" />
+                </svg>
+              </div>
               <div style={{ padding: '5px 6px', display: 'flex', flexDirection: 'column', flex: 1 }}>
                 <div style={{ fontSize: '10px', fontWeight: 500, lineHeight: 1.3, marginBottom: '3px', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{product.title}</div>
                 <div style={{ fontSize: '11px', color: '#202223', fontWeight: 700 }}>{product.price}</div>
@@ -324,7 +318,13 @@ function UpsellPreview({ upsell, checkoutBg, checkoutText }) {
       ) : (
         products.map((product) => (
           <div key={product.id} className="cart-preview-upsell-item">
-            <div className="cart-preview-upsell-image" />
+            <div className="cart-preview-upsell-image" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #f1f2f3 0%, #e8e9eb 100%)' }}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b0b3b8" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
+            </div>
             <div className="cart-preview-upsell-info">
               <div className="cart-preview-upsell-name">{product.title}</div>
               <div className="cart-preview-upsell-price">{product.price}</div>
@@ -349,7 +349,6 @@ export function CartPreview({ onSave, onDiscard, isDirty }) {
   const previewRootRef = useRef(null);
   const isDesktop = previewDevice === 'desktop';
   const isEmpty = previewMode === 'empty';
-  const activeTip = activeSection ? SECTION_TIPS[activeSection] : null;
   const activeSectionLabel = getSectionLabel(activeSection, body);
 
   const pb = body.progressBar;
@@ -414,17 +413,6 @@ export function CartPreview({ onSave, onDiscard, isDirty }) {
 
       {/* Device Frame Stage */}
       <div className="cart-preview-stage">
-        {activeTip && (
-          <div className="cart-preview-stage-tip">
-            <div style={{ background: '#eef2ff', border: '1px solid #c7d2fe', borderLeft: '3px solid #6366f1', borderRadius: '8px', padding: '10px 14px', display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-              <span style={{ minWidth: '20px', width: '20px', height: '20px', borderRadius: '50%', background: '#6366f1', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>
-                <Icon source={MagicIcon} />
-              </span>
-              <p style={{ margin: 0, fontSize: '13px', color: '#312e81', lineHeight: 1.6 }}>{activeTip}</p>
-            </div>
-          </div>
-        )}
-
         <div className="cart-preview-stage-inner">
           <div className={`cart-preview-frame ${isDesktop ? 'desktop' : 'mobile'}`}>
             {isDesktop && (
@@ -546,7 +534,13 @@ export function CartPreview({ onSave, onDiscard, isDirty }) {
                       <div className="cart-preview-upsell-title">Recommended For You</div>
                       {upsellProducts.slice(0, 2).map((product) => (
                         <div key={product.id} className="cart-preview-upsell-item">
-                          <div className="cart-preview-upsell-image" />
+                          <div className="cart-preview-upsell-image" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #f1f2f3 0%, #e8e9eb 100%)' }}>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b0b3b8" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">
+                              <rect x="3" y="3" width="18" height="18" rx="2" />
+                              <circle cx="8.5" cy="8.5" r="1.5" />
+                              <path d="M21 15l-5-5L5 21" />
+                            </svg>
+                          </div>
                           <div className="cart-preview-upsell-info">
                             <div className="cart-preview-upsell-name">{product.title}</div>
                             <div className="cart-preview-upsell-price">{product.price}</div>

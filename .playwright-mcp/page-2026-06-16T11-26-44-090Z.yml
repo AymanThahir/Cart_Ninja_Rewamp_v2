@@ -1,0 +1,282 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - img [ref=e17]
+      - generic [ref=e19]:
+        - generic [ref=e20]: Build A Combo
+        - generic [ref=e21]: Bundle Builder
+    - tablist [ref=e22]:
+      - tab "Dashboard" [ref=e23] [cursor=pointer]:
+        - img [ref=e26]
+        - generic [ref=e28]: Dashboard
+      - tab "Templates" [ref=e29] [cursor=pointer]:
+        - img [ref=e32]
+        - generic [ref=e34]: Templates
+      - tab "Builder" [selected] [ref=e35] [cursor=pointer]:
+        - img [ref=e38]
+        - generic [ref=e42]: Builder
+      - tab "Analytics" [ref=e43] [cursor=pointer]:
+        - img [ref=e46]
+        - generic [ref=e50]: Analytics
+  - generic [ref=e51]:
+    - generic [ref=e52]:
+      - status:
+        - paragraph [ref=e53]: Customize Template. This page is ready
+      - generic [ref=e55]:
+        - button "Template Modules" [ref=e58] [cursor=pointer]:
+          - img [ref=e61]
+        - generic [ref=e64]:
+          - heading "Customize Template" [level=1] [ref=e65]
+          - generic [ref=e266]:
+            - img [ref=e269]
+            - generic [ref=e271]: Draft
+    - generic [ref=e66]:
+      - generic [ref=e272]:
+        - generic [ref=e273]:
+          - generic [ref=e274]:
+            - generic [ref=e276]:
+              - button "Undo" [disabled]:
+                - generic:
+                  - generic:
+                    - img
+            - button "Redo" [ref=e800] [cursor=pointer]:
+              - img [ref=e803]
+          - button "AI Generate" [ref=e279] [cursor=pointer]:
+            - img [ref=e282]
+            - generic [ref=e285]: AI Generate
+          - generic [ref=e287]:
+            - img [ref=e289]
+            - text: 3 issues to fix
+        - generic [ref=e293]:
+          - button "Preview" [disabled]:
+            - generic:
+              - generic:
+                - img
+            - generic: Preview
+          - button "Duplicate" [disabled]:
+            - generic:
+              - generic:
+                - img
+            - generic: Duplicate
+          - button "Reset" [ref=e294] [cursor=pointer]:
+            - generic [ref=e295]: Reset
+          - button "Activate" [ref=e296] [cursor=pointer]:
+            - generic [ref=e297]: Activate
+          - button "Save Template" [ref=e298] [cursor=pointer]:
+            - generic [ref=e299]: Save Template
+      - generic [ref=e300]:
+        - generic [ref=e301] [cursor=pointer]:
+          - generic [ref=e302]:
+            - img [ref=e304]
+            - text: 3 issues to fix before publishing
+          - img [ref=e310]
+        - list [ref=e312]:
+          - listitem [ref=e313]:
+            - generic [ref=e314]: Step 1 has no collection selected.
+            - button "Fix →" [ref=e315] [cursor=pointer]
+          - listitem [ref=e316]:
+            - generic [ref=e317]: Step 2 has no collection selected.
+            - button "Fix →" [ref=e318] [cursor=pointer]
+          - listitem [ref=e319]:
+            - generic [ref=e320]: Step 3 has no collection selected.
+            - button "Fix →" [ref=e321] [cursor=pointer]
+      - generic [ref=e322]:
+        - generic [ref=e324]:
+          - generic [ref=e329]:
+            - generic [ref=e332]: Template Title
+            - textbox "Template Title" [ref=e336]: Summer Skincare Bundle
+            - generic [ref=e337]: This is the name of your saved template.
+          - generic [ref=e339]:
+            - generic [ref=e341]:
+              - button "Desktop" [ref=e343] [cursor=pointer]:
+                - img [ref=e346]
+                - generic [ref=e348]: Desktop
+              - button "Mobile" [pressed] [ref=e350] [cursor=pointer]:
+                - img [ref=e353]
+                - generic [ref=e356]: Mobile
+            - generic [ref=e839]:
+              - generic [ref=e840]:
+                - generic [ref=e841]:
+                  - generic [ref=e842]: Bundle Progress
+                  - generic [ref=e843]: 0%
+                - generic [ref=e845]:
+                  - generic [ref=e846]: "!"
+                  - generic [ref=e847]:
+                    - text: Add
+                    - strong [ref=e848]: "5"
+                    - text: more for
+                    - strong [ref=e849]: Bundle Discount
+              - generic [ref=e851]: Banner Image Placeholder
+              - generic [ref=e852]:
+                - heading "Create Your Combo" [level=1] [ref=e854]
+                - paragraph [ref=e856]: Select items to build your perfect bundle.
+              - generic [ref=e861]:
+                - generic [ref=e862]:
+                  - generic [ref=e864]: +
+                  - generic [ref=e866]: +
+                  - generic [ref=e868]: +
+                  - generic [ref=e870]: +
+                  - generic [ref=e872]: +
+                - generic [ref=e873]:
+                  - generic [ref=e875]: "Final: Rs.0.00"
+                  - generic [ref=e876]:
+                    - button "Reset Combo" [ref=e877] [cursor=pointer]
+                    - button "Proceed to Checkout" [ref=e878] [cursor=pointer]
+        - generic [ref=e405]:
+          - generic [ref=e406]:
+            - button "Layout" [active] [ref=e407] [cursor=pointer]:
+              - img [ref=e410]
+              - generic [ref=e412]: Layout
+            - button "Style" [ref=e413] [cursor=pointer]:
+              - img [ref=e416]
+              - generic [ref=e418]: Style
+            - button "Mobile" [ref=e419] [cursor=pointer]:
+              - img [ref=e422]
+              - generic [ref=e425]: Mobile
+            - button "Advanced" [ref=e426] [cursor=pointer]:
+              - img [ref=e429]
+              - generic [ref=e432]: Advanced
+          - generic [ref=e433]:
+            - generic [ref=e435]:
+              - generic [ref=e438]: Find a setting
+              - generic [ref=e441]:
+                - img [ref=e445]
+                - combobox "Find a setting" [ref=e447]
+            - generic [ref=e448]:
+              - button "Expand all" [ref=e449] [cursor=pointer]
+              - button "Collapse all" [ref=e450] [cursor=pointer]
+          - generic [ref=e451]:
+            - generic [ref=e903]:
+              - button "Steps & Collections 3 steps" [expanded] [ref=e904] [cursor=pointer]:
+                - generic [ref=e905]:
+                  - img [ref=e906]
+                  - generic [ref=e908]: Steps & Collections
+                - generic [ref=e909]: 3 steps
+              - generic [ref=e911]:
+                - generic [ref=e913]:
+                  - paragraph [ref=e914]: Bundle Rule
+                  - generic [ref=e915]:
+                    - generic [ref=e918]: Combo Size (Number of Collections)
+                    - spinbutton "Combo Size (Number of Collections)" [ref=e922]: "3"
+                    - generic [ref=e923]: How many collection steps appear in the bundle builder.
+                  - generic [ref=e924]:
+                    - generic [ref=e927]: Total Products Customer Can Add
+                    - spinbutton "Total Products Customer Can Add" [ref=e931]: "5"
+                    - generic [ref=e932]: Maximum total products across all collections.
+                - generic [ref=e934]:
+                  - generic [ref=e935]:
+                    - generic "Drag to reorder" [ref=e936]:
+                      - img [ref=e938]
+                    - paragraph [ref=e945]: Collection 1
+                  - generic [ref=e946]:
+                    - generic [ref=e947]:
+                      - generic [ref=e950]: Title
+                      - generic [ref=e951]:
+                        - textbox "Title" [ref=e954]:
+                          - /placeholder: e.g. Cleanser
+                        - button "Generate title text" [ref=e957] [cursor=pointer]:
+                          - img [ref=e960]
+                    - generic [ref=e963]:
+                      - generic [ref=e966]: Subtitle
+                      - generic [ref=e967]:
+                        - textbox "Subtitle" [ref=e970]:
+                          - /placeholder: e.g. Select one
+                        - button "Generate subtitle text" [ref=e973] [cursor=pointer]:
+                          - img [ref=e976]
+                    - generic [ref=e980]:
+                      - generic [ref=e983]: Collection
+                      - generic [ref=e986]:
+                        - img [ref=e990]
+                        - combobox "Collection" [invalid] [ref=e992]
+                      - generic [ref=e994]:
+                        - img [ref=e997]
+                        - generic [ref=e1001]: Please select a collection
+                    - generic [ref=e1002]:
+                      - generic [ref=e1005]: Selection Limit
+                      - spinbutton "Selection Limit" [ref=e1009]
+                      - generic [ref=e1010]: Leave blank for unlimited
+                - generic [ref=e1012]:
+                  - generic [ref=e1013]:
+                    - generic "Drag to reorder" [ref=e1014]:
+                      - img [ref=e1016]
+                    - paragraph [ref=e1023]: Collection 2
+                  - generic [ref=e1024]:
+                    - generic [ref=e1025]:
+                      - generic [ref=e1028]: Title
+                      - generic [ref=e1029]:
+                        - textbox "Title" [ref=e1032]:
+                          - /placeholder: e.g. Toner
+                        - button "Generate title text" [ref=e1035] [cursor=pointer]:
+                          - img [ref=e1038]
+                    - generic [ref=e1041]:
+                      - generic [ref=e1044]: Subtitle
+                      - generic [ref=e1045]:
+                        - textbox "Subtitle" [ref=e1048]:
+                          - /placeholder: e.g. Select one
+                        - button "Generate subtitle text" [ref=e1051] [cursor=pointer]:
+                          - img [ref=e1054]
+                    - generic [ref=e1058]:
+                      - generic [ref=e1061]: Collection
+                      - generic [ref=e1064]:
+                        - img [ref=e1068]
+                        - combobox "Collection" [invalid] [ref=e1070]
+                      - generic [ref=e1072]:
+                        - img [ref=e1075]
+                        - generic [ref=e1079]: Please select a collection
+                    - generic [ref=e1080]:
+                      - generic [ref=e1083]: Selection Limit
+                      - spinbutton "Selection Limit" [ref=e1087]
+                      - generic [ref=e1088]: Leave blank for unlimited
+                - generic [ref=e1090]:
+                  - generic [ref=e1091]:
+                    - generic "Drag to reorder" [ref=e1092]:
+                      - img [ref=e1094]
+                    - paragraph [ref=e1101]: Collection 3
+                  - generic [ref=e1102]:
+                    - generic [ref=e1103]:
+                      - generic [ref=e1106]: Title
+                      - generic [ref=e1107]:
+                        - textbox "Title" [ref=e1110]:
+                          - /placeholder: e.g. Product
+                        - button "Generate title text" [ref=e1113] [cursor=pointer]:
+                          - img [ref=e1116]
+                    - generic [ref=e1119]:
+                      - generic [ref=e1122]: Subtitle
+                      - generic [ref=e1123]:
+                        - textbox "Subtitle" [ref=e1126]:
+                          - /placeholder: e.g. Select one
+                        - button "Generate subtitle text" [ref=e1129] [cursor=pointer]:
+                          - img [ref=e1132]
+                    - generic [ref=e1136]:
+                      - generic [ref=e1139]: Collection
+                      - generic [ref=e1142]:
+                        - img [ref=e1146]
+                        - combobox "Collection" [invalid] [ref=e1148]
+                      - generic [ref=e1150]:
+                        - img [ref=e1153]
+                        - generic [ref=e1157]: Please select a collection
+                    - generic [ref=e1158]:
+                      - generic [ref=e1161]: Selection Limit
+                      - spinbutton "Selection Limit" [ref=e1165]
+                      - generic [ref=e1166]: Leave blank for unlimited
+            - button "Banner Settings" [ref=e1168] [cursor=pointer]:
+              - generic [ref=e1169]:
+                - img [ref=e1170]
+                - generic [ref=e1172]: Banner Settings
+            - button "Products & Grid" [ref=e1174] [cursor=pointer]:
+              - generic [ref=e1175]:
+                - img [ref=e1176]
+                - generic [ref=e1178]: Products & Grid
+  - button "Open AI" [ref=e259] [cursor=pointer]:
+    - img [ref=e260]

@@ -21,7 +21,7 @@ export default function SetupPage() {
   return (
     <Page
       title="Setup Guide"
-      subtitle="Activate Cart Ninja on your store — takes less than 2 minutes"
+      subtitle="Activate Brix on your store — takes less than 2 minutes"
       primaryAction={{
         content: "Open Theme Editor",
         url: themeEditorAppEmbed,
@@ -43,15 +43,15 @@ export default function SetupPage() {
                 >
                   <Text variant="bodySm" fontWeight="bold" tone="text-inverse" alignment="center">1</Text>
                 </Box>
-                <Text variant="headingMd" as="h2">Enable Cart Ninja in your theme</Text>
+                <Text variant="headingMd" as="h2">Enable Brix in your theme</Text>
               </InlineStack>
 
               <Text variant="bodyMd" tone="subdued">
-                Cart Ninja uses Shopify's Theme App Extensions — it works without editing any theme code and is compatible with all Online Store 2.0 themes (Dawn, Sense, Refresh, etc.).
+                Brix uses Shopify&apos;s Theme App Extensions — it works without editing any theme code and is compatible with all Online Store 2.0 themes (Dawn, Sense, Refresh, etc.).
               </Text>
 
               <Text variant="bodyMd">
-                Click the button below to open your theme editor. In the left sidebar, click the <strong>puzzle piece icon (App embeds)</strong>, find <strong>Cart Ninja</strong>, and toggle it <strong>ON</strong>.
+                Click the button below to open your theme editor. In the left sidebar, click the <strong>puzzle piece icon (App embeds)</strong>, find <strong>Brix</strong>, and toggle it <strong>ON</strong>.
               </Text>
 
               <Button url={themeEditorAppEmbed} target="_blank" variant="primary">
@@ -84,11 +84,11 @@ export default function SetupPage() {
               </InlineStack>
 
               <Text variant="bodyMd" tone="subdued">
-                The Cart Drawer block is the main sliding cart that replaces your store's default cart page. Add it to your theme sections for it to appear.
+                The Cart Drawer block is the main sliding cart that replaces your store&apos;s default cart page. Add it to your theme sections for it to appear.
               </Text>
 
               <Text variant="bodyMd">
-                In the Theme Editor, navigate to any page template, click <strong>Add block</strong> inside a section, and select <strong>Cart Ninja → Cart Drawer</strong>. Or use the shortcut below:
+                In the Theme Editor, navigate to any page template, click <strong>Add block</strong> inside a section, and select <strong>Brix → Cart Drawer</strong>. Or use the shortcut below:
               </Text>
 
               <Button url={themeEditorCartBlock} target="_blank">
@@ -171,7 +171,7 @@ export default function SetupPage() {
               </InlineStack>
 
               <Text variant="bodyMd">
-                Click <strong>Save</strong> in the Theme Editor. Open your storefront in a new tab, add any product to the cart — the Cart Ninja drawer will slide in automatically.
+                Click <strong>Save</strong> in the Theme Editor. Open your storefront in a new tab, add any product to the cart — the Brix drawer will slide in automatically.
               </Text>
 
               <Button url={`https://${shop}`} target="_blank">

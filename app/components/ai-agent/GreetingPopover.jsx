@@ -47,7 +47,7 @@ export default function GreetingPopover({ input, onInputChange, onActivate, onCl
                 </div>
               </Box>
               <BlockStack gap="025">
-                <Text as="h2" variant="headingSm" fontWeight="bold">Cart Ninja AI</Text>
+                <Text as="h2" variant="headingSm" fontWeight="bold">Brix AI</Text>
                 <InlineStack gap="100" blockAlign="center">
                   <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--p-color-bg-fill-success)", display: "inline-block" }} />
                   <Text as="span" variant="bodyXs" tone="subdued">Online</Text>

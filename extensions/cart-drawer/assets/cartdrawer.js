@@ -1,3 +1,4 @@
+/* eslint-disable */
 document.addEventListener("DOMContentLoaded", function () {
 
   const modal = document.getElementById("app-cart-modal");

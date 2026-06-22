@@ -1,0 +1,106 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: HomeAnalyticsCart EditorFrequently Bought TogetherCoupon BannerCoupon CreatorBuild A ComboPlansAccount
+  - generic [ref=e4]:
+    - button "Today" [ref=e12] [cursor=pointer]:
+      - img [ref=e15]
+      - generic [ref=e17]: Today
+    - generic [ref=e19]:
+      - generic [ref=e21]:
+        - img [ref=e24]
+        - generic [ref=e28]:
+          - heading "Analytics" [level=1] [ref=e29]
+          - generic [ref=e30]: Revenue and clicks from your cart drawer, upsells and coupons over the selected range
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - paragraph [ref=e33]: Total Cart Revenue
+          - paragraph [ref=e35]: $0.00
+          - generic [ref=e36]:
+            - text: ▲ 0%
+            - generic [ref=e37]: vs last week
+        - generic [ref=e38]:
+          - paragraph [ref=e39]: Avg. Order Value
+          - paragraph [ref=e41]: $0.00
+          - generic [ref=e42]:
+            - text: ▲ 0%
+            - generic [ref=e43]: vs last week
+        - generic [ref=e44]:
+          - paragraph [ref=e45]: Coupons Applied
+          - paragraph [ref=e47]: "0"
+          - generic [ref=e48]:
+            - text: ▲ 0%
+            - generic [ref=e49]: vs last week
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - paragraph [ref=e52]: Checkout Clicks
+          - paragraph [ref=e54]: "0"
+          - generic [ref=e55]:
+            - text: ▲ 0%
+            - generic [ref=e56]: vs last week
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: Upsell Clicks
+          - paragraph [ref=e60]: "0"
+          - generic [ref=e61]:
+            - text: ▲ 0%
+            - generic [ref=e62]: vs last week
+        - generic [ref=e63]:
+          - paragraph [ref=e64]: Coupon Clicks
+          - paragraph [ref=e66]: "0"
+          - generic [ref=e67]:
+            - text: ▲ 0%
+            - generic [ref=e68]: vs last week
+      - tablist [ref=e69]:
+        - tab "Overview" [selected] [ref=e70] [cursor=pointer]
+        - tab "Cart Performance" [ref=e71] [cursor=pointer]
+        - tab "Conversions" [ref=e72] [cursor=pointer]
+        - tab "FBT" [ref=e73] [cursor=pointer]
+        - tab "Coupon Banner" [ref=e74] [cursor=pointer]
+        - tab "Build A Combo" [ref=e75] [cursor=pointer]
+      - generic [ref=e78]:
+        - generic [ref=e79]:
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - heading "Revenue Trend" [level=3] [ref=e85]
+                - paragraph [ref=e86]: Total cart drawer revenue over time
+              - generic [ref=e87]:
+                - text: ▲ 0%
+                - generic [ref=e88]: vs last week
+            - generic [ref=e91]: No activity recorded for this period yet.
+          - generic [ref=e94]:
+            - heading "Revenue Sources" [level=3] [ref=e95]
+            - generic [ref=e96]:
+              - generic [ref=e98]:
+                - generic [ref=e101]: Cart Revenue
+                - generic [ref=e102]:
+                  - generic [ref=e103]: $0.00
+                  - generic [ref=e104]: 0%
+              - generic [ref=e107]:
+                - generic [ref=e110]: Upsell Revenue
+                - generic [ref=e111]:
+                  - generic [ref=e112]: $0.00
+                  - generic [ref=e113]: 0%
+              - generic [ref=e116]:
+                - generic [ref=e119]: Direct Checkout
+                - generic [ref=e120]:
+                  - generic [ref=e121]: $0.00
+                  - generic [ref=e122]: 0%
+              - generic [ref=e125]:
+                - generic [ref=e128]: Other
+                - generic [ref=e129]:
+                  - generic [ref=e130]: $0.00
+                  - generic [ref=e131]: 0%
+              - separator [ref=e133]
+              - generic [ref=e134]:
+                - generic [ref=e135]: Total Revenue
+                - generic [ref=e136]: $1.00
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - heading "Average Order Value (AOV)" [level=3] [ref=e142]
+              - paragraph [ref=e143]: How much customers spend per order on average
+            - generic [ref=e144]:
+              - generic [ref=e145]: $0.00
+              - generic [ref=e146]:
+                - text: ▲ 0%
+                - generic [ref=e147]: vs last week
+          - generic [ref=e150]: No activity recorded for this period yet.

@@ -1,0 +1,137 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: HomeAnalyticsCart EditorFrequently Bought TogetherCoupon BannerCoupon CreatorBuild a Combo [Beta]PlansAccount
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - status:
+        - paragraph [ref=e6]: Home. This page is ready
+      - heading "Home" [level=1] [ref=e11]
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - img [ref=e17]
+          - generic [ref=e22]:
+            - heading "Ask Brix" [level=2] [ref=e23]
+            - paragraph [ref=e25]: Your AI store assistant — describe what you want and Brix will set it up.
+        - generic [ref=e27]:
+          - img [ref=e28]
+          - textbox "Ask Brix anything about your cart, upsells, or analytics…" [ref=e31]
+          - button "Ask Brix" [disabled] [ref=e32]:
+            - text: Ask Brix
+            - img [ref=e33]
+        - generic [ref=e35]:
+          - button "Enable my cart drawer" [ref=e36] [cursor=pointer]
+          - button "Increase average order value" [ref=e37] [cursor=pointer]
+          - button "Set up a free shipping goal" [ref=e38] [cursor=pointer]
+          - button "Optimize my cart for mobile" [ref=e39] [cursor=pointer]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - heading "Build with Video Guide" [level=2] [ref=e43]
+            - paragraph [ref=e45]: Follow a quick walkthrough to set up Brix on your store
+          - generic [ref=e46] [cursor=pointer]:
+            - generic [ref=e47]:
+              - generic [ref=e48]: Meet
+              - generic [ref=e49]: BRIX
+            - generic [ref=e53]: Tutorial
+            - generic [ref=e54]: Click to play
+          - paragraph [ref=e56]: "Watch the setup flow: enable the embed, customize your cart, add upsells, and track revenue."
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - heading "App Status" [level=2] [ref=e60]
+            - generic [ref=e62]: Active
+            - paragraph [ref=e65]: App embed is live on your storefront. Manage activation from the Cart Editor.
+            - generic [ref=e66]:
+              - button "Manage in Cart Editor" [ref=e67] [cursor=pointer]
+              - button "Open Theme Editor" [ref=e68] [cursor=pointer]
+          - generic [ref=e69]:
+            - heading "Plan" [level=2] [ref=e71]
+            - generic [ref=e73]: Starter
+            - paragraph [ref=e75]: Upgrade to unlock unlimited upsells, advanced analytics, and priority support.
+            - generic [ref=e76]:
+              - generic [ref=e77]:
+                - generic [ref=e78]: ✓
+                - generic [ref=e79]: 3 active upsell rules
+              - generic [ref=e80]:
+                - generic [ref=e81]: ✓
+                - generic [ref=e82]: Basic analytics and reporting
+              - generic [ref=e83]:
+                - generic [ref=e84]: ✓
+                - generic [ref=e85]: Standard storefront support
+            - button "Upgrade Plan" [ref=e86] [cursor=pointer]
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - heading "Performance Overview (Today)" [level=2] [ref=e89]
+          - button "View Details →" [ref=e90] [cursor=pointer]
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - paragraph [ref=e93]: Total Cart Revenue
+            - paragraph [ref=e95]: $0.00
+            - paragraph [ref=e96]: Today
+          - generic [ref=e97]:
+            - paragraph [ref=e98]: Upsell Revenue
+            - paragraph [ref=e100]: $0.00
+            - paragraph [ref=e101]: Today
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Coupons Applied
+            - paragraph [ref=e105]: "0"
+            - paragraph [ref=e106]: Today
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - paragraph [ref=e109]: Checkout Clicks
+            - paragraph [ref=e111]: "0"
+            - paragraph [ref=e112]: Today
+          - generic [ref=e113]:
+            - paragraph [ref=e114]: Upsell Clicks
+            - paragraph [ref=e116]: "0"
+            - paragraph [ref=e117]: Today
+          - generic [ref=e118]:
+            - paragraph [ref=e119]: Coupon Clicks
+            - paragraph [ref=e121]: "0"
+            - paragraph [ref=e122]: Today
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - heading "Build It This Way" [level=2] [ref=e126]
+            - paragraph [ref=e128]: Follow these steps to launch your Brix setup.
+          - generic [ref=e129]:
+            - button "‹" [disabled] [ref=e130]
+            - button "›" [ref=e131] [cursor=pointer]
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e135]: "01"
+            - generic [ref=e136]:
+              - generic [ref=e137]: "1"
+              - paragraph [ref=e139]: Enable App Embed
+              - paragraph [ref=e140]: Activate the Brix embed in your Shopify theme editor.
+          - generic [ref=e141]:
+            - generic [ref=e143]: "02"
+            - generic [ref=e144]:
+              - generic [ref=e145]: "2"
+              - paragraph [ref=e147]: Customize Cart Drawer
+              - paragraph [ref=e148]: Design your cart with colors, fonts, and layout options.
+          - generic [ref=e149]:
+            - generic [ref=e151]: "03"
+            - generic [ref=e152]:
+              - generic [ref=e153]: "3"
+              - paragraph [ref=e155]: Set Up Upsells
+              - paragraph [ref=e156]: Add upsell products to increase average order value.
+          - generic [ref=e157]:
+            - generic [ref=e159]: "04"
+            - generic [ref=e160]:
+              - generic [ref=e161]: "4"
+              - paragraph [ref=e163]: Create Coupons
+              - paragraph [ref=e164]: Build discount coupons and coupon banners for your store.
+          - generic [ref=e165]:
+            - generic [ref=e167]: "05"
+            - generic [ref=e168]:
+              - generic [ref=e169]: "5"
+              - paragraph [ref=e171]: Configure FBT
+              - paragraph [ref=e172]: Set up Frequently Bought Together widgets on product pages.
+        - generic [ref=e173]:
+          - button [ref=e174] [cursor=pointer]
+          - button [ref=e175] [cursor=pointer]
+      - generic [ref=e176]:
+        - generic [ref=e177]:
+          - heading "Ready to boost your cart revenue?" [level=2] [ref=e179]
+          - paragraph [ref=e180]: Customize your cart drawer, add upsells, and track performance — all in one place.
+        - button "Open Cart Editor →" [ref=e181] [cursor=pointer]

@@ -32,6 +32,8 @@ export async function action({ request }) {
       result = await handleSteps(body);
     } else if (target === 'collection_suggest') {
       result = await handleCollectionSuggest(body);
+    } else if (target === 'full_bundle') {
+      result = await handleFullBundle(body);
     } else {
       return Response.json({ success: false, error: 'Unknown target.' }, { status: 400 });
     }
@@ -161,6 +163,45 @@ Return JSON format:
       [requestedField]: content.slice(0, 60),
     })) };
   }
+}
+
+async function handleFullBundle(body) {
+  const { prompt, availableCollections } = body;
+  if (!prompt || !String(prompt).trim()) throw new Error('Describe the bundle you want.');
+  const cols = (availableCollections || []).map((c) => `${c.title} (${c.handle})`).join(', ');
+
+  const systemPrompt = `You are a Shopify merchandising and conversion expert who designs product bundle pages. Return ONLY valid JSON, no prose.`;
+
+  const userPrompt = `A merchant wants this bundle page: "${prompt}".
+
+Available store collections: ${cols || 'none provided'}.
+
+Pick the most fitting LAYOUT:
+- "layout1" = guided step-by-step (one collection per step, good for kits/sets)
+- "layout2" = switchable collection tabs (free browsing across categories)
+- "layout3" = single hero + grid (one collection / capsule)
+
+Choose 2-4 collections (use ONLY handles from the available list; if none fit, return []).
+Write a punchy title (max 8 words) and a short description (max 25 words).
+Pick a hex "primary" brand color that suits the theme.
+
+Return JSON exactly:
+{ "layout": "layout1|layout2|layout3", "title": "...", "description": "...", "primary": "#rrggbb", "collections": ["handle1","handle2"] }`;
+
+  const content = await callAI(systemPrompt, userPrompt);
+  let parsed;
+  try { parsed = JSON.parse(content); } catch { throw new Error('AI returned an unexpected response.'); }
+
+  const valid = new Set((availableCollections || []).map((c) => c.handle));
+  const chosen = Array.isArray(parsed.collections) ? parsed.collections.filter((h) => valid.has(h)) : [];
+
+  return {
+    layout: ['layout1', 'layout2', 'layout3'].includes(parsed.layout) ? parsed.layout : 'layout1',
+    title: (parsed.title || '').slice(0, 80),
+    description: (parsed.description || '').slice(0, 240),
+    primary: /^#[0-9a-fA-F]{6}$/.test(parsed.primary || '') ? parsed.primary : '#111111',
+    collections: chosen,
+  };
 }
 
 async function handleCollectionSuggest(body) {

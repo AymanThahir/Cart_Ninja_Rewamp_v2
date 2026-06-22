@@ -7,7 +7,6 @@ import { authenticate } from "../shopify.server";
 import { getShopCurrencySymbol } from "../utils/currency.server";
 import { CurrencyProvider } from "../components/CurrencyContext";
 import { PlanProvider } from "../components/PlanContext";
-import AiAgentFloating from "../components/ai-agent/AiAgentFloating";
 
 export const loader = async ({ request }) => {
     const { admin } = await authenticate.admin(request);
@@ -36,19 +35,22 @@ export default function App() {
             <PolarisAppProvider i18n={enTranslations}>
                 <CurrencyProvider symbol={currencySymbol}>
                     <PlanProvider isPro={isPro}>
+                        <style>{`
+:root{--cn-display:var(--p-font-family-sans, -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',sans-serif)}
+.Polaris-Text--headingMd,.Polaris-Text--headingLg,.Polaris-Text--headingXl,.Polaris-Text--heading2xl,.Polaris-Text--heading3xl,.Polaris-Header-Title,.Polaris-Header-Title__TitleText,.ft-hero-title,.ft-headerbar-title,.bac-hero-title,.bac-brand-title{font-family:var(--cn-display)}
+                        `}</style>
                         <s-app-nav>
                             <s-link href="/app">Home</s-link>
                             <s-link href="/app/analytics">Analytics</s-link>
                             <s-link href="/app/cartdrawer">Cart Editor</s-link>
                             <s-link href="/app/fbt">Frequently Bought Together</s-link>
                             <s-link href="/app/productwidget">Coupon Banner</s-link>
-                            <s-link href="/app/coupons">Coupon Creator</s-link>
-                            <s-link href="/app/bundles">Combo Forge</s-link>
+                            <s-link href="/app/coupons">Discount Creator</s-link>
+                            <s-link href="/app/bundles">Build a Combo [Beta]</s-link>
                             <s-link href="/app/subscribe">Plans</s-link>
                             <s-link href="/app/additional">Account</s-link>
                         </s-app-nav>
                         <Outlet context={{ currencySymbol }} />
-                        <AiAgentFloating />
                     </PlanProvider>
                 </CurrencyProvider>
             </PolarisAppProvider>

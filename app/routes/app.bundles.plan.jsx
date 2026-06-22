@@ -2,7 +2,7 @@ import { useState, useCallback } from 'react';
 import { useLoaderData, useFetcher, useRouteError } from 'react-router';
 import { boundary } from '@shopify/shopify-app-react-router/server';
 import {
-  Card, BlockStack, InlineGrid, Text, Button, Badge, Modal, Toast, Frame,
+  Page, Card, BlockStack, InlineGrid, Text, Button, Badge, Modal, Toast, Frame,
 } from '@shopify/polaris';
 import { authenticate } from '../shopify.server';
 
@@ -142,7 +142,7 @@ export const action = async ({ request }) => {
       }
     `, {
       variables: {
-        name: `Combo Forge ${plan.name}`,
+        name: `Build A Combo ${plan.name}`,
         returnUrl: `${baseUrl}/app/bundles/plan?upgraded=1`,
         test: true,
         lineItems: [{
@@ -227,24 +227,13 @@ export default function AppBundlesPlan() {
   }
 
   return (
+    <Page
+      title="Plans"
+      subtitle="Scale your bundle revenue with the right plan for your store"
+      titleMetadata={currentSubscription ? <Badge tone="success">Active: {currentSubscription.name}</Badge> : null}
+    >
     <Frame>
       <BlockStack gap="500">
-
-        {/* Header */}
-        <div style={{ textAlign: 'center', padding: '16px 0 8px' }}>
-          <Text variant="heading2xl" as="h1">Choose Your Plan</Text>
-          <Text variant="bodyLg" as="p" tone="subdued" style={{ marginTop: '6px' }}>
-            Scale your bundle revenue with the right plan for your store
-          </Text>
-          {currentSubscription && (
-            <div style={{ marginTop: '12px', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <Badge tone="success">Active: {currentSubscription.name}</Badge>
-              <Text variant="bodyXs" as="span" tone="subdued">
-                Since {new Date(currentSubscription.createdAt).toLocaleDateString()}
-              </Text>
-            </div>
-          )}
-        </div>
 
         {/* Plan cards */}
         <InlineGrid columns={{ xs: 1, sm: 2, md: 3 }} gap="400">
@@ -392,7 +381,7 @@ export default function AppBundlesPlan() {
           <Modal.Section>
             <BlockStack gap="300">
               <Text as="p">
-                You are about to upgrade to <strong>Combo Forge {confirmModal.name}</strong> at{' '}
+                You are about to upgrade to <strong>Build A Combo {confirmModal.name}</strong> at{' '}
                 <strong>{confirmModal.priceLabel}/month</strong>.
               </Text>
               <Text as="p" tone="subdued" variant="bodyXs">
@@ -411,6 +400,7 @@ export default function AppBundlesPlan() {
 
       {toastActive && <Toast content={toastMsg} onDismiss={() => setToastActive(false)} />}
     </Frame>
+    </Page>
   );
 }
 

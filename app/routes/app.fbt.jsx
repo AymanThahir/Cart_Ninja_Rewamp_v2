@@ -10,6 +10,8 @@ import {
   SettingsIcon, MagicIcon, ColorIcon, ChevronDownIcon, ChevronUpIcon, ProductIcon,
 } from '@shopify/polaris-icons';
 import { authenticate } from '../shopify.server';
+import { FeatureHeaderBar } from '../components/feature/FeatureHeaderBar';
+import BrixBar from '../components/ai-agent/BrixBar';
 
 /* ─── LOADER ──────────────────────────────────────────────────────────────── */
 export const loader = async ({ request }) => {
@@ -148,10 +150,20 @@ const PLACEMENT_OPTIONS = [
 ];
 
 const MOCK_PRODUCTS = [
-  { id: 1, name: '100% Organic Handcrafted Kajal', price: 499 },
-  { id: 2, name: 'Organic Castor Oil',              price: 499 },
-  { id: 3, name: 'Tejas Face Serum',               price: 599 },
+  { id: 1, name: 'Product A', price: 29 },
+  { id: 2, name: 'Product B', price: 34 },
+  { id: 3, name: 'Product C', price: 24 },
 ];
+
+const PlaceholderImg = ({ size = 48, stroke = '#b0b3b8', style = {} }) => (
+  <div style={{ width: size, height: size, borderRadius: 6, flexShrink: 0, background: 'linear-gradient(135deg,#f1f2f3,#e8e9eb)', display: 'flex', alignItems: 'center', justifyContent: 'center', ...style }}>
+    <svg width={size * 0.45} height={size * 0.45} viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <circle cx="8.5" cy="8.5" r="1.5" />
+      <path d="M21 15l-5-5L5 21" />
+    </svg>
+  </div>
+);
 
 const SECTION_TIPS = {
   interaction: 'Offering "Add All to Cart" in a single click increases bundle conversion by up to 37% — lower friction means more customers complete the bundle.',
@@ -446,7 +458,7 @@ export default function FBTPage() {
             {MOCK_PRODUCTS.map((p, i) => (
               <div key={p.id} style={{ display: 'contents' }}>
                 <div style={{ flex: 1, background: '#fff', border: `1px solid ${borderColor}`, borderRadius: `${borderRadius}px`, padding: '10px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px' }}>
-                  <div style={{ width: '48px', height: '48px', background: '#f3f4f6', borderRadius: '6px', flexShrink: 0 }} />
+                  <PlaceholderImg size={48} />
                   <div style={{ color: textColor, fontSize: '11px', textAlign: 'center', lineHeight: 1.3 }}>{p.name}</div>
                   <div style={{ flex: 1 }} />
                   {showPrices && <div style={{ color: priceColor, fontSize: '12px', fontWeight: 700, textAlign: 'center', width: '100%' }}>₹{p.price}</div>}
@@ -464,7 +476,7 @@ export default function FBTPage() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
           {MOCK_PRODUCTS.map((p, i) => (
             <div key={p.id} style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '8px 10px', background: '#fff', borderRadius: `${borderRadius}px`, border: `1px solid ${borderColor}` }}>
-              <div style={{ width: '44px', height: '44px', background: '#f3f4f6', borderRadius: '6px', flexShrink: 0 }} />
+              <PlaceholderImg size={44} />
               <div style={{ flex: 1, minWidth: 0 }}>
                 <div style={{ color: textColor, fontSize: '12px', fontWeight: 500, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.name}</div>
                 {showPrices && <div style={{ color: priceColor, fontSize: '12px', fontWeight: 700 }}>₹{p.price}</div>}
@@ -482,7 +494,7 @@ export default function FBTPage() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '10px' }}>
             {MOCK_PRODUCTS.map((p, i) => (
               <div key={p.id} style={{ background: '#fff', borderRadius: `${borderRadius}px`, boxShadow: '0 2px 10px rgba(0,0,0,0.10)', padding: '12px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-                <div style={{ width: '100%', aspectRatio: '1/1', borderRadius: `${Math.max(borderRadius - 2, 4)}px`, background: `linear-gradient(135deg, ${buttonColor}30 0%, ${priceColor}20 100%)` }} />
+                <PlaceholderImg size={72} style={{ width: '100%', height: 'auto', aspectRatio: '1/1', borderRadius: Math.max(borderRadius - 2, 4) }} />
                 <div style={{ color: textColor, fontSize: '11px', fontWeight: 500, lineHeight: 1.3 }}>{p.name}</div>
                 {showPrices && <div style={{ color: priceColor, fontSize: '13px', fontWeight: 700 }}>₹{p.price}</div>}
                 <div style={{ marginTop: 'auto' }}>{renderAction(i)}</div>
@@ -495,7 +507,7 @@ export default function FBTPage() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
           {MOCK_PRODUCTS.map((p, i) => (
             <div key={p.id} style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '10px 12px', background: '#fff', borderRadius: `${borderRadius}px`, boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
-              <div style={{ width: '46px', height: '46px', flexShrink: 0, borderRadius: `${Math.max(borderRadius - 2, 4)}px`, background: `linear-gradient(135deg, ${buttonColor}30 0%, ${priceColor}20 100%)` }} />
+              <PlaceholderImg size={46} style={{ borderRadius: Math.max(borderRadius - 2, 4) }} />
               <div style={{ flex: 1, minWidth: 0 }}>
                 <div style={{ color: textColor, fontSize: '12px', fontWeight: 500, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.name}</div>
                 {showPrices && <div style={{ color: priceColor, fontSize: '13px', fontWeight: 700 }}>₹{p.price}</div>}
@@ -512,7 +524,7 @@ export default function FBTPage() {
       <div style={{ borderRadius: `${borderRadius}px`, overflow: 'hidden', border: `1px solid ${borderColor}40` }}>
         {MOCK_PRODUCTS.map((p, i) => (
           <div key={p.id} style={{ display: 'flex', alignItems: 'center', gap: '10px', padding: '10px 12px', background: i % 2 === 0 ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.15)', borderTop: i > 0 ? `1px solid ${borderColor}30` : 'none', borderLeft: `3px solid ${buttonColor}` }}>
-            <div style={{ width: '40px', height: '40px', background: 'rgba(255,255,255,0.25)', borderRadius: '6px', flexShrink: 0 }} />
+            <PlaceholderImg size={40} stroke="#c8cacf" style={{ background: 'rgba(255,255,255,0.25)' }} />
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ color: textColor, fontSize: '12px', fontWeight: 500, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.name}</div>
               {showPrices && <div style={{ color: priceColor, fontSize: '12px', fontWeight: 700 }}>₹{p.price}</div>}
@@ -532,30 +544,19 @@ export default function FBTPage() {
       {toastActive && <Toast content="FBT settings saved!" onDismiss={() => setToastActive(false)} />}
 
       <Page
-        title="Frequently Bought Together"
-        subtitle="Recommend products that customers frequently purchase together."
+        fullWidth
         primaryAction={{ content: isSaving ? 'Saving…' : 'Save', onAction: handleSave, loading: isSaving, disabled: !hasChanges }}
         secondaryActions={[{ content: 'Discard', onAction: () => { setHasChanges(false); } }]}
       >
         <BlockStack gap="400">
 
-          {/* ── Status card ── */}
-          <Card>
-            <InlineStack align="space-between" blockAlign="center">
+          <FeatureHeaderBar
+            feature="fbt"
+            title="Frequently Bought Together"
+            subtitle="Cross-sell widget shown on your product pages"
+            right={
               <InlineStack gap="300" blockAlign="center">
-                <div style={{ width: '42px', height: '42px', borderRadius: '10px', flexShrink: 0, background: isEnabled ? '#f1f8f5' : '#f6f6f7', border: `1px solid ${isEnabled ? '#b5e3d8' : '#e1e3e5'}`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <Icon source={ProductIcon} />
-                </div>
-                <BlockStack gap="050">
-                  <InlineStack gap="200" blockAlign="center">
-                    <Text as="h2" variant="headingMd">Frequently Bought Together</Text>
-                    <Badge tone={isEnabled ? 'success' : undefined}>{isEnabled ? 'Active' : 'Inactive'}</Badge>
-                  </InlineStack>
-                  <Text as="p" variant="bodySm" tone="subdued">Show product bundle recommendations on your product pages</Text>
-                </BlockStack>
-              </InlineStack>
-
-              <InlineStack gap="300" blockAlign="center">
+                <Badge tone={isEnabled ? 'success' : undefined}>{isEnabled ? 'Active' : 'Inactive'}</Badge>
                 <InlineStack gap="150" blockAlign="center">
                   <Text as="span" variant="bodySm" tone="subdued">{isEnabled ? 'On' : 'Off'}</Text>
                   <button
@@ -568,8 +569,10 @@ export default function FBTPage() {
                 <div style={{ width: '1px', height: '24px', background: '#e1e3e5' }} />
                 <Button icon={SettingsIcon} onClick={() => setIsConfigModalOpen(true)}>Configure</Button>
               </InlineStack>
-            </InlineStack>
-          </Card>
+            }
+          />
+
+          <BrixBar size="md" floating />
 
           {/* ── Configuration Modal ── */}
           <Modal

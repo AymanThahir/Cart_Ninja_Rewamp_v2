@@ -1,0 +1,48 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - status:
+        - paragraph [ref=e15]: Coupon Creator. This page is ready
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - heading "Coupon Creator" [level=1] [ref=e20]
+          - paragraph [ref=e22]: Manage, create, and view your store coupons in one place
+        - generic [ref=e23]:
+          - generic [ref=e27]:
+            - button "Export" [disabled]:
+              - generic: Export
+          - button "Create Coupon" [ref=e30] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e35]: Create Coupon
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - img [ref=e42]
+        - generic [ref=e47]:
+          - heading "Coupon Creator" [level=1] [ref=e48]
+          - generic [ref=e49]: Create and manage discount codes for your store
+      - tablist [ref=e50]:
+        - tab "All (0)" [selected] [ref=e51] [cursor=pointer]
+        - tab "Active (0)" [ref=e52] [cursor=pointer]
+        - tab "Scheduled (0)" [ref=e53] [cursor=pointer]
+        - tab "Expired (0)" [ref=e54] [cursor=pointer]
+      - generic [ref=e57]:
+        - textbox "Search by title or code…" [ref=e63]
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - paragraph [ref=e71]: No coupons yet
+            - paragraph [ref=e73]: Create your first coupon to start driving more conversions.
+          - button "Create Coupon" [ref=e75] [cursor=pointer]:
+            - generic [ref=e76]: Create Coupon
+  - button "Open AI" [ref=e78] [cursor=pointer]:
+    - img [ref=e79]

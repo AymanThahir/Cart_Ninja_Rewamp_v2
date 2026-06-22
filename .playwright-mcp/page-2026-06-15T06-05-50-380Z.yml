@@ -1,0 +1,100 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - link "Home" [ref=e5] [cursor=pointer]:
+      - /url: /app
+      - generic: Home
+    - link "Analytics" [ref=e7] [cursor=pointer]:
+      - /url: /app/analytics
+      - generic: Analytics
+    - link "Cart Editor" [ref=e9] [cursor=pointer]:
+      - /url: /app/cartdrawer
+      - generic: Cart Editor
+    - link "Frequently Bought Together" [ref=e11] [cursor=pointer]:
+      - /url: /app/fbt
+      - generic: Frequently Bought Together
+    - link "Coupon Banner" [ref=e13] [cursor=pointer]:
+      - /url: /app/productwidget
+      - generic: Coupon Banner
+    - link "Coupon Creator" [ref=e15] [cursor=pointer]:
+      - /url: /app/coupons
+      - generic: Coupon Creator
+    - link "Combo Forge" [ref=e17] [cursor=pointer]:
+      - /url: /app/bundles
+      - generic: Combo Forge
+    - link "Plans" [ref=e19] [cursor=pointer]:
+      - /url: /app/subscribe
+      - generic: Plans
+    - link "Account" [ref=e21] [cursor=pointer]:
+      - /url: /app/additional
+      - generic: Account
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - img [ref=e26]
+        - generic [ref=e28]:
+          - generic [ref=e29]: Combo Forge
+          - generic [ref=e30]: BUNDLE BUILDER PLATFORM
+      - generic [ref=e31]:
+        - generic [ref=e32]: Pro Trial
+        - generic [ref=e33]: Live
+    - generic [ref=e35]:
+      - button "Dashboard" [ref=e36] [cursor=pointer]:
+        - img [ref=e39]
+        - text: Dashboard
+      - button "Templates" [ref=e41] [cursor=pointer]:
+        - img [ref=e44]
+        - text: Templates
+      - button "Customize" [ref=e46] [cursor=pointer]:
+        - img [ref=e49]
+        - text: Customize
+      - button "Analytics" [ref=e51] [cursor=pointer]:
+        - img [ref=e54]
+        - text: Analytics
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - paragraph [ref=e63]: BUNDLES
+          - heading "Template Manager" [level=1] [ref=e64]
+          - generic [ref=e65]:
+            - generic [ref=e66]: 0 total
+            - generic [ref=e67]: 0 active
+            - generic [ref=e68]: 0 inactive
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - img [ref=e71]
+            - textbox "Search templates..." [ref=e74]
+          - button "Create Template" [ref=e75] [cursor=pointer]:
+            - img [ref=e76]
+            - text: Create Template
+      - generic [ref=e78]:
+        - generic [ref=e79]:
+          - heading "Full Library" [level=2] [ref=e80]
+          - generic [ref=e81]:
+            - img [ref=e82]
+            - generic [ref=e84]: Recent
+        - table [ref=e85]:
+          - rowgroup [ref=e86]:
+            - row "TEMPLATE NAME CREATED AT DISCOUNT STATUS ACTIONS" [ref=e87]:
+              - columnheader "TEMPLATE NAME" [ref=e88]
+              - columnheader "CREATED AT" [ref=e89]
+              - columnheader "DISCOUNT" [ref=e90]
+              - columnheader "STATUS" [ref=e91]
+              - columnheader "ACTIONS" [ref=e92]
+          - rowgroup [ref=e93]:
+            - row "No templates yet Create your first bundle template to get started. Create Template" [ref=e94]:
+              - cell "No templates yet Create your first bundle template to get started. Create Template" [ref=e95]:
+                - generic [ref=e96]:
+                  - img [ref=e97]
+                  - paragraph [ref=e101]: No templates yet
+                  - paragraph [ref=e102]: Create your first bundle template to get started.
+                  - button "Create Template" [ref=e103] [cursor=pointer]:
+                    - img [ref=e104]
+                    - text: Create Template
+        - generic [ref=e106]:
+          - generic [ref=e107]: Showing 0-0 of 0 templates
+          - generic [ref=e108]:
+            - button "Previous" [disabled] [ref=e109]
+            - button "Next" [disabled] [ref=e110]
+  - button "Open AI" [ref=e112] [cursor=pointer]:
+    - img [ref=e113]

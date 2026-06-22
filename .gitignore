@@ -31,3 +31,5 @@ database.sqlite
 
 # Separate sub-project (not part of the main app)
 Project_Solaris/
+# Build A Combo discount runtime data
+combo-data/

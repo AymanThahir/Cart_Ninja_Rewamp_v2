@@ -1,0 +1,133 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Brix
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build a Combo [Beta]
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - button [ref=e17] [cursor=pointer]:
+            - img [ref=e19]
+          - generic [ref=e21]: Cart Editor
+        - generic [ref=e24]:
+          - img [ref=e25]
+          - textbox "Ask Brix…" [ref=e28]
+          - button "Ask Brix" [disabled] [ref=e29]:
+            - img [ref=e30]
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]: Status
+            - button "Active" [ref=e35] [cursor=pointer]: Active
+          - generic [ref=e37]:
+            - generic [ref=e38]: Preview
+            - generic [ref=e39]:
+              - button "Items" [ref=e40] [cursor=pointer]
+              - button "Empty" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: Settings
+          - button "Design" [ref=e46] [cursor=pointer]:
+            - img [ref=e49]
+            - generic [ref=e52]: Design
+            - img [ref=e55]
+          - button "General" [ref=e58] [cursor=pointer]:
+            - img [ref=e61]
+            - generic [ref=e64]: General
+            - img [ref=e67]
+        - generic [ref=e69]:
+          - generic [ref=e70]: Header
+          - button "Header Style" [ref=e72] [cursor=pointer]:
+            - img [ref=e75]
+            - generic [ref=e83]: Header Style
+            - img [ref=e86]
+        - generic [ref=e88]:
+          - generic [ref=e89]: Body
+          - button "Announcements Off" [ref=e91] [cursor=pointer]:
+            - img [ref=e94]
+            - generic [ref=e97]: Announcements
+            - generic [ref=e98]: "Off"
+            - img [ref=e101]
+          - button "Progress Bar Off" [ref=e104] [cursor=pointer]:
+            - img [ref=e107]
+            - generic [ref=e111]: Progress Bar
+            - generic [ref=e112]: "Off"
+            - img [ref=e115]
+          - button "Coupon Slider Off" [ref=e118] [cursor=pointer]:
+            - img [ref=e121]
+            - generic [ref=e133]: Coupon Slider
+            - generic [ref=e134]: "Off"
+            - img [ref=e137]
+          - button "Upsell Products Off" [ref=e140] [cursor=pointer]:
+            - img [ref=e143]
+            - generic [ref=e146]: Upsell Products
+            - generic [ref=e147]: "Off"
+            - img [ref=e150]
+          - button "Empty Cart" [ref=e153] [cursor=pointer]:
+            - img [ref=e156]
+            - generic [ref=e160]: Empty Cart
+            - img [ref=e163]
+        - generic [ref=e165]:
+          - generic [ref=e166]: Footer
+          - button "Checkout Button" [ref=e168] [cursor=pointer]:
+            - img [ref=e171]
+            - generic [ref=e174]: Checkout Button
+            - img [ref=e177]
+          - button "Custom CSS" [ref=e180] [cursor=pointer]:
+            - img [ref=e183]
+            - generic [ref=e187]: Custom CSS
+            - img [ref=e190]
+    - generic [ref=e192]:
+      - generic [ref=e193]:
+        - generic [ref=e194]: Live Preview
+        - generic [ref=e195]:
+          - button "Desktop" [ref=e196] [cursor=pointer]:
+            - img [ref=e198]
+            - text: Desktop
+          - button "Mobile" [ref=e200] [cursor=pointer]:
+            - img [ref=e202]
+            - text: Mobile
+      - generic [ref=e205]:
+        - generic [ref=e217]:
+          - generic:
+            - generic: General
+          - generic [ref=e219]:
+            - heading "Your Cart (1)" [level=3] [ref=e220]
+            - button "×" [ref=e221] [cursor=pointer]
+          - generic [ref=e223]:
+            - generic [ref=e224]:
+              - generic [ref=e225]: Items included
+              - generic [ref=e226]: 1 ITEMS
+            - generic [ref=e227]:
+              - img [ref=e229]
+              - generic [ref=e231]:
+                - generic [ref=e232]: Sample Product
+                - generic [ref=e233]: ₹489 (1 × ₹489)
+                - generic [ref=e234]:
+                  - button "−" [ref=e235] [cursor=pointer]
+                  - generic [ref=e236]: "1"
+                  - button "+" [ref=e237] [cursor=pointer]
+              - button "×" [ref=e238] [cursor=pointer]
+          - generic [ref=e240]:
+            - generic [ref=e241]:
+              - generic [ref=e242]: Subtotal
+              - generic [ref=e243]: ₹489
+            - generic [ref=e244]:
+              - generic [ref=e245]: Total
+              - generic [ref=e246]: ₹489
+            - button "Checkout →" [ref=e247] [cursor=pointer]
+            - generic [ref=e248]: Shipping and taxes calculated at checkout
+        - generic [ref=e249]:
+          - button "Discard" [ref=e250] [cursor=pointer]:
+            - generic [ref=e251]: Discard
+          - button "Save" [disabled]:
+            - generic: Save
+  - button "Open Brix" [ref=e253] [cursor=pointer]:
+    - img [ref=e254]

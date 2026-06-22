@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 const PHASES = [
   "Analyzing your request...",
-  "Scanning Cart Ninja settings...",
+  "Scanning Brix settings...",
   "Applying changes...",
   "Updating your store...",
 ];

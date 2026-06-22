@@ -6,10 +6,7 @@ import {
 } from 'react-router';
 import { useEffect, useRef, useState } from 'react';
 import { Text, Popover, ActionList, Modal } from '@shopify/polaris';
-import { authenticate } from '../shopify.server';
-import { getDb, sendToPhp } from '../utils/api-helpers';
-import prisma from '../db.server';
-import { TitleBar, useAppBridge } from '@shopify/app-bridge-react';
+import { useAppBridge } from '@shopify/app-bridge-react';
 
 // --- Add action to save new templates ---
 // Layout designs metadata (same as dashboard)
@@ -95,176 +92,7 @@ const layoutMetadata = [
   },
 ];
 
-export const action = async ({ request }) => {
-  const { session } = await authenticate.admin(request);
-  const shop = session.shop;
-
-  if (request.method !== 'POST') {
-    return Response.json({ error: 'Method not allowed' }, { status: 405 });
-  }
-
-  const contentType = request.headers.get('content-type') || '';
-  let data;
-  try {
-    if (contentType.includes('application/json')) {
-      data = await request.json();
-    } else {
-      const form = await request.formData();
-      data = Object.fromEntries(form.entries());
-    }
-  } catch {
-    return Response.json({ error: 'Failed to parse request data' }, { status: 400 });
-  }
-
-  const { intent, id } = data;
-
-  // DELETE — call PHP directly, no pre-fetch needed
-  if (intent === 'delete') {
-    try {
-      const dbResult = await sendToPhp(
-        { event: 'delete', resource: 'templates', shop, data: { id } },
-        'templates.php'
-      );
-      if (!dbResult?.success) {
-        return Response.json(
-          { success: false, error: dbResult?.error || 'PHP rejected the delete' },
-          { status: 500 }
-        );
-      }
-      return Response.json({ success: true, message: 'Template deleted' });
-    } catch (dbError) {
-      return Response.json({ success: false, error: dbError.message }, { status: 500 });
-    }
-  }
-
-  // TOGGLE — only fetch DB for toggle since we need the full template object
-  if (intent === 'toggle_active') {
-    const active = data.active === 'true' || data.active === true;
-    try {
-      const dbResult = await sendToPhp(
-        { event: 'update', resource: 'templates', shop, data: { id, active } },
-        'templates.php'
-      );
-      if (!dbResult?.success) {
-        return Response.json(
-          { success: false, error: dbResult?.error || 'PHP rejected the update' },
-          { status: 500 }
-        );
-      }
-      return Response.json({
-        success: true,
-        message: `Template marked as ${active ? 'active' : 'inactive'}`,
-      });
-    } catch (dbError) {
-      return Response.json({ success: false, error: dbError.message }, { status: 500 });
-    }
-  }
-
-  // DEFAULT — Template Creation (needs DB to generate next ID)
-  try {
-    const db = await getDb(shop);
-    const templates = db.templates || [];
-
-    let { title, config, layout } = data;
-    if (!title) title = 'Untitled Template';
-    if (!config) config = { layout: layout || 'layout1' };
-    if (typeof config === 'string') {
-      try {
-        config = JSON.parse(config);
-      } catch {
-        config = { layout: layout || 'layout1' };
-      }
-    }
-    if (!config.layout && layout) config.layout = layout;
-
-    if (!config.layout) {
-      return Response.json({ error: 'Invalid configuration: Missing Layout' }, { status: 400 });
-    }
-
-    const newTemplate = {
-      id: Math.max(...templates.map((t) => t.id), 0) + 1,
-      title,
-      config,
-      active: true,
-      shop,
-      createdAt: new Date().toISOString(),
-    };
-
-    try {
-      await sendToPhp(
-        { event: 'create', resource: 'templates', shop, data: newTemplate },
-        'templates.php'
-      );
-    } catch (dbError) {
-      console.error('[Templates Sync] MySQL Create Error:', dbError.message);
-    }
-    return Response.json({
-      success: true,
-      message: 'Template created successfully',
-      newTemplateId: newTemplate.id,
-    });
-  } catch (error) {
-    return Response.json({ error: error.message }, { status: 500 });
-  }
-};
-
-export const loader = async ({ request }) => {
-  const { session } = await authenticate.admin(request);
-  const shop = session.shop;
-
-  let templates = [];
-  try {
-    await prisma.$executeRawUnsafe(`
-      CREATE TABLE IF NOT EXISTS combo_templates (
-        id INTEGER PRIMARY KEY AUTOINCREMENT,
-        shop_domain TEXT NOT NULL,
-        name TEXT NOT NULL DEFAULT '',
-        slug TEXT,
-        template_type TEXT NOT NULL DEFAULT 'grid',
-        status TEXT NOT NULL DEFAULT 'draft',
-        is_active INTEGER NOT NULL DEFAULT 1,
-        version INTEGER NOT NULL DEFAULT 1,
-        description TEXT,
-        features TEXT,
-        customization_data TEXT,
-        page_handle TEXT,
-        page_id TEXT,
-        created_at TEXT NOT NULL DEFAULT (datetime('now')),
-        updated_at TEXT NOT NULL DEFAULT (datetime('now'))
-      )
-    `);
-    await prisma.$executeRawUnsafe(`
-      ALTER TABLE combo_templates ADD COLUMN page_handle TEXT
-    `).catch(() => {});
-    await prisma.$executeRawUnsafe(`
-      ALTER TABLE combo_templates ADD COLUMN page_id TEXT
-    `).catch(() => {});
-    const rows = await prisma.$queryRawUnsafe(
-      `SELECT * FROM combo_templates WHERE shop_domain = ? ORDER BY updated_at DESC`,
-      shop
-    );
-    templates = (Array.isArray(rows) ? rows : []).map((r) => ({
-      id: Number(r.id),
-      title: r.name || 'Untitled',
-      active: r.is_active === 1,
-      config: (() => { try { return JSON.parse(r.customization_data || '{}'); } catch { return {}; } })(),
-      template_type: r.template_type || 'grid',
-      slug: r.slug,
-      status: r.status,
-      page_url: r.page_handle,
-      created_at: r.created_at,
-      updated_at: r.updated_at,
-      createdAt: r.created_at,
-      updatedAt: r.updated_at,
-    }));
-  } catch (e) {
-    console.error('[Templates] SQLite read error:', e);
-  }
-
-  return Response.json({ templates, shop });
-};
-
-export default function TemplatesPage() {
+export default function TemplateManager() {
   const fetcher = useFetcher();
   const { templates: initialTemplates, shop, discounts } = useLoaderData();
   const navigate = useNavigate();
@@ -364,7 +192,7 @@ export default function TemplatesPage() {
       setTemplates((prev) => prev.filter((t) => String(t.id) !== deletedId));
       fetcher.submit(
         { id: targetTemplate.id, intent: 'delete' },
-        { method: 'post', action: '/app/bundles/templates' }
+        { method: 'post', action: '/app/bundles' }
       );
       setDeleteModalOpen(false);
       setTargetTemplate(null);
@@ -386,7 +214,7 @@ export default function TemplatesPage() {
           active: newActive,
           intent: 'toggle_active',
         },
-        { method: 'post', action: '/app/bundles/templates' }
+        { method: 'post', action: '/app/bundles' }
       );
       setToggleModalOpen(false);
       setTargetTemplate(null);
@@ -417,40 +245,58 @@ export default function TemplatesPage() {
       <div
         className={`global-loading-bar ${isMainNavigating ? 'loading' : ''}`}
       />
-      <TitleBar title="Templates" />
       <style>{`
-        body {
-            background-color: #ffffff !important;
-        }
         .template-page-wrapper {
-            background-color: #ffffff;
-            min-height: 100vh;
-            padding: 24px 32px;
+            background-color: transparent;
         }
         .template-content {
-            max-width: 1140px;
-            margin: 0 auto;
+            max-width: none;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .header-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 20px 24px;
         }
         .header-section {
             display: flex;
             justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 32px;
+            align-items: center;
         }
         .header-title {
-            font-size: var(--ui-font-size-md);
+            font-size: 22px;
             font-weight: 800;
             color: #111827;
             margin: 0;
-            letter-spacing: -1px;
+            letter-spacing: -0.5px;
         }
         .header-subtitle {
-            font-size: var(--ui-font-size-sm);
+            font-size: 11px;
             text-transform: uppercase;
             font-weight: 700;
-            letter-spacing: 0.5px;
+            letter-spacing: 1.5px;
             color: #6B7280;
-            margin: 0 0 4px 0;
+            margin: 0 0 6px 0;
+        }
+        .tpl-dashboard-stats {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            margin-top: 6px;
+        }
+        .tpl-stat {
+            font-size: 12px;
+            font-weight: 600;
+            color: #6B7280;
+        }
+        .tpl-stat + .tpl-stat::before {
+            content: '·';
+            margin-right: 12px;
+            color: #D1D5DB;
         }
         .header-controls {
             display: flex;
@@ -474,7 +320,7 @@ export default function TemplatesPage() {
             border-radius: 6px;
             border: 1px solid #E5E7EB;
             background: #F3F4F6;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             width: 240px;
             outline: none;
             transition: all 0.2s;
@@ -492,7 +338,7 @@ export default function TemplatesPage() {
             border-radius: 6px;
             border: 1px solid #E5E7EB;
             background: #F3F4F6;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 600;
             color: #374151;
             cursor: pointer;
@@ -510,7 +356,7 @@ export default function TemplatesPage() {
             background: #111827;
             color: #fff;
             border: none;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 600;
             cursor: pointer;
             display: flex;
@@ -524,7 +370,7 @@ export default function TemplatesPage() {
             transform: translateY(-1px);
         }
         .section-label {
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 800;
             color: #6B7280;
             text-transform: uppercase;
@@ -618,7 +464,7 @@ export default function TemplatesPage() {
             left: 14px;
             padding: 4px 12px;
             border-radius: 20px;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 800;
             letter-spacing: 1px;
             color: #fff;
@@ -629,13 +475,13 @@ export default function TemplatesPage() {
             padding: 16px;
         }
         .featured-title {
-            font-size: var(--ui-font-size-md);
-            font-weight: 800;
+            font-size: 15px;
+            font-weight: 700;
             color: #111827;
-            margin: 0 0 8px 0;
+            margin: 0 0 6px 0;
         }
         .featured-desc {
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             color: #6B7280;
             margin: 0 0 12px 0;
             line-height: 1.6;
@@ -647,7 +493,7 @@ export default function TemplatesPage() {
             align-items: center;
         }
         .stat-text {
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 600;
             color: #6B7280;
             display: flex;
@@ -659,7 +505,7 @@ export default function TemplatesPage() {
             background: #F3F4F6;
             border: none;
             border-radius: 6px;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 700;
             color: #111827;
             cursor: pointer;
@@ -669,21 +515,22 @@ export default function TemplatesPage() {
         
         .library-section {
             background: #f9fafb;
-            padding: 24px 24px 32px 24px;
-            border-radius: 20px;
+            border: 1px solid #e5e7eb;
+            padding: 20px 20px 20px 20px;
+            border-radius: 12px;
         }
         .library-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
         .library-title {
-            font-size: var(--ui-font-size-md);
-            font-weight: 800;
+            font-size: 16px;
+            font-weight: 700;
             color: #111827;
             margin: 0;
-            letter-spacing: -0.5px;
+            letter-spacing: -0.3px;
         }
         .library-icons {
             display: flex;
@@ -706,7 +553,7 @@ export default function TemplatesPage() {
         }
         .library-table th {
             text-align: left;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 800;
             color: #4B5563;
             text-transform: uppercase;
@@ -748,17 +595,17 @@ export default function TemplatesPage() {
             object-fit: cover;
         }
         .template-name-text {
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 700;
             color: #111827;
         }
         .date-text {
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             color: #4B5563;
             font-weight: 500;
         }
         .discount-text {
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 700;
         }
         .discount-active { color: #111827; }
@@ -767,7 +614,7 @@ export default function TemplatesPage() {
             display: inline-block;
             padding: 6px 16px;
             border-radius: 20px;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -810,11 +657,11 @@ export default function TemplatesPage() {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-top: 12px;
-            padding: 0 8px;
+            margin-top: 8px;
+            padding: 0 4px;
         }
         .pagination-info {
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             color: #6B7280;
             font-weight: 500;
         }
@@ -827,7 +674,7 @@ export default function TemplatesPage() {
             background: #fff;
             border: none;
             border-radius: 6px;
-            font-size: var(--ui-font-size-sm);
+            font-size: 13px;
             font-weight: 700;
             color: #111827;
             cursor: pointer;
@@ -866,7 +713,7 @@ export default function TemplatesPage() {
 
         .tpl-empty-state {
             text-align: center;
-            padding: 80px 20px;
+            padding: 48px 20px;
         }
         .tpl-empty-icon {
             margin: 0 auto 16px;
@@ -938,7 +785,7 @@ export default function TemplatesPage() {
                 margin-bottom: 32px;
             }
             .header-title {
-                font-size: var(--ui-font-size-md);
+                font-size: 15px;
             }
             .header-controls {
                 width: 100%;
@@ -1005,7 +852,7 @@ export default function TemplatesPage() {
             .template-name-text {
                 grid-area: title;
                 align-self: end;
-                font-size: var(--ui-font-size-sm);
+                font-size: 13px;
                 font-weight: 700;
                 color: #111827;
                 white-space: nowrap;
@@ -1029,7 +876,7 @@ export default function TemplatesPage() {
             .library-table td:nth-child(4)::before {
                 content: "•";
                 margin-right: 6px;
-                font-size: var(--ui-font-size-sm);
+                font-size: 13px;
                 color: #D1D5DB;
             }
             .library-table td:nth-child(5) {
@@ -1038,7 +885,7 @@ export default function TemplatesPage() {
                 display: flex;
             }
             .library-table .discount-text {
-                font-size: var(--ui-font-size-sm);
+                font-size: 13px;
                 padding: 2px 6px;
                 margin: 0;
                 background: #f3f4f6;
@@ -1054,7 +901,7 @@ export default function TemplatesPage() {
             .library-table .status-pill, 
             .library-table .status-pill.active,
             .library-table .status-pill.inactive {
-                font-size: var(--ui-font-size-sm);
+                font-size: 13px;
                 padding: 0;
                 margin: 0;
                 background: transparent;
@@ -1071,10 +918,11 @@ export default function TemplatesPage() {
 
       <div className="template-content">
         {/* Header Section */}
+        <div className="header-card">
         <div className="header-section">
           <div>
             <p className="header-subtitle">BUNDLES</p>
-            <h1 className="header-title">Template Manager</h1>
+            <h1 className="header-title">Template page</h1>
             <div className="tpl-dashboard-stats">
               <span className="tpl-stat tpl-stat-total">{templates.length} total</span>
               <span className="tpl-stat tpl-stat-active">{templates.filter((t) => t.active).length} active</span>
@@ -1131,6 +979,7 @@ export default function TemplatesPage() {
               Create Template
             </button>
           </div>
+        </div>
         </div>
 
         {/* Created Templates */}

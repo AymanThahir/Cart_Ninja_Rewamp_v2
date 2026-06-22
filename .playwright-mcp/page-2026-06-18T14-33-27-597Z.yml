@@ -1,0 +1,111 @@
+- generic [ref=e277]:
+  - generic [ref=e278]:
+    - generic [ref=e279]:
+      - text: Cart Ninja
+      - generic [ref=e280] [cursor=pointer]: Home
+      - generic [ref=e281] [cursor=pointer]: Analytics
+      - generic [ref=e282] [cursor=pointer]: Cart Editor
+      - generic [ref=e283] [cursor=pointer]: Frequently Bought Together
+      - generic [ref=e284] [cursor=pointer]: Coupon Banner
+      - generic [ref=e285] [cursor=pointer]: Coupon Creator
+      - generic [ref=e286] [cursor=pointer]: Build a Combo [Beta]
+      - generic [ref=e287] [cursor=pointer]: Plans
+      - generic [ref=e288] [cursor=pointer]: Account
+    - generic [ref=e289]:
+      - generic [ref=e293]:
+        - generic [ref=e1319]:
+          - button "Export Report" [disabled]:
+            - generic: Export Report
+        - button "Today" [ref=e1323] [cursor=pointer]:
+          - img [ref=e1326]
+          - generic [ref=e1328]: Today
+      - generic [ref=e308]:
+        - generic [ref=e310]:
+          - img [ref=e313]
+          - generic [ref=e317]:
+            - heading "Analytics" [level=1] [ref=e318]
+            - generic [ref=e319]: Revenue and clicks from your cart drawer, upsells and coupons over the selected range
+        - tablist [ref=e320]:
+          - tab "Analytics" [ref=e321] [cursor=pointer]
+          - tab "FBT" [ref=e322] [cursor=pointer]
+          - tab "Coupon Banner" [active] [selected] [ref=e323] [cursor=pointer]
+          - tab "Build A Combo" [ref=e324] [cursor=pointer]
+          - tab "✨ AI Insights" [ref=e325] [cursor=pointer]
+        - generic [ref=e326]:
+          - img [ref=e329]
+          - generic [ref=e333]:
+            - strong [ref=e334]: Showing sample data.
+            - text: Your real numbers will appear here automatically once your cart drawer, upsells and coupons start recording activity.
+        - generic [ref=e1361]:
+          - generic [ref=e1362]:
+            - generic [ref=e1363]:
+              - generic [ref=e1364]:
+                - generic [ref=e1365]:
+                  - img [ref=e1369]
+                  - paragraph [ref=e1381]: Banner Clicks
+                - generic [ref=e1382]:
+                  - text: ▲ 15%
+                  - generic [ref=e1383]: vs last week
+              - paragraph [ref=e1385]: "731"
+              - application [ref=e1389]
+            - generic [ref=e1397]:
+              - generic [ref=e1398]:
+                - generic [ref=e1399]:
+                  - img [ref=e1403]
+                  - paragraph [ref=e1408]: Coupons Applied
+                - generic [ref=e1409]:
+                  - text: ▲ 15%
+                  - generic [ref=e1410]: vs last week
+              - paragraph [ref=e1412]: "407"
+              - application [ref=e1416]
+            - generic [ref=e1424]:
+              - generic [ref=e1426]:
+                - img [ref=e1430]
+                - paragraph [ref=e1433]: Apply Rate
+              - paragraph [ref=e1435]: 56%
+              - generic [ref=e1437]: Applied per banner click
+            - generic [ref=e1440]:
+              - generic [ref=e1442]:
+                - img [ref=e1446]
+                - paragraph [ref=e1450]: Checkout Reach
+              - paragraph [ref=e1452]: 31%
+              - generic [ref=e1454]: Checkouts using a coupon
+          - generic [ref=e1457]:
+            - generic [ref=e1460]:
+              - generic [ref=e1461]:
+                - heading "Coupon Banner Performance" [level=3] [ref=e1462]
+                - paragraph [ref=e1463]: Banner clicks vs coupons applied by day
+              - application [ref=e1468]:
+                - generic [ref=e1485]:
+                  - generic [ref=e1486]:
+                    - generic [ref=e1488]: Mon
+                    - generic [ref=e1490]: Tue
+                    - generic [ref=e1492]: Wed
+                    - generic [ref=e1494]: Thu
+                    - generic [ref=e1496]: Fri
+                    - generic [ref=e1498]: Sat
+                    - generic [ref=e1500]: Sun
+                  - generic [ref=e1501]:
+                    - generic [ref=e1503]: "0"
+                    - generic [ref=e1505]: "35"
+                    - generic [ref=e1507]: "70"
+                    - generic [ref=e1509]: "105"
+                    - generic [ref=e1511]: "140"
+            - generic [ref=e1514]:
+              - heading "Conversion Funnel" [level=3] [ref=e1515]
+              - generic [ref=e1517]:
+                - generic [ref=e1518]: Banner clicks
+                - generic [ref=e1519]: 731 (100%)
+              - generic [ref=e1523]:
+                - generic [ref=e1524]: Coupons applied
+                - generic [ref=e1525]: 407 (56%)
+              - generic [ref=e1529]:
+                - generic [ref=e1530]: Reached checkout
+                - generic [ref=e1531]: 31% (31%)
+              - separator [ref=e1534]
+              - paragraph [ref=e1536]:
+                - strong [ref=e1537]: 56%
+                - text: of banner clicks convert to an applied coupon.
+    - button "Open AI" [ref=e859] [cursor=pointer]:
+      - img [ref=e860]
+  - generic [ref=e865]: "250"

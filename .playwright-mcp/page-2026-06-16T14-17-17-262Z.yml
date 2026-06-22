@@ -1,0 +1,116 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - status:
+        - paragraph [ref=e15]: Account. This page is ready
+      - generic [ref=e18]:
+        - heading "Account" [level=1] [ref=e20]
+        - paragraph [ref=e22]: Manage your store settings, billing, and usage
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]: ⚙️ Account
+          - generic [ref=e29]:
+            - img [ref=e32]
+            - generic [ref=e35]:
+              - heading "Your store & settings" [level=1] [ref=e36]
+              - generic [ref=e37]: Review your store details, plan and usage — all in one place.
+        - generic [ref=e38]: 🏪
+      - generic [ref=e41]:
+        - heading "Store Information" [level=2] [ref=e42]
+        - separator [ref=e43]
+        - generic [ref=e44]:
+          - generic [ref=e45]: Store Name
+          - generic [ref=e46]: dev-store.myshopify.com
+        - generic [ref=e47]:
+          - generic [ref=e48]: Store URL
+          - generic [ref=e49]: dev-store.myshopify.com
+        - generic [ref=e50]:
+          - generic [ref=e51]: Shopify Plan
+          - generic [ref=e52]: N/A
+        - generic [ref=e53]:
+          - generic [ref=e54]: App Installed
+          - generic [ref=e55]: N/A
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - heading "Current Plan & Billing" [level=2] [ref=e60]
+          - button "Change Plan" [ref=e61] [cursor=pointer]:
+            - generic [ref=e62]: Change Plan
+        - separator [ref=e63]
+        - generic [ref=e64]:
+          - generic [ref=e65]: Plan
+          - generic [ref=e66]:
+            - generic [ref=e68]: Free
+            - generic [ref=e69]: Free
+        - generic [ref=e70]:
+          - generic [ref=e71]: Billing
+          - generic [ref=e72]: Through Shopify billing
+        - status [ref=e73]:
+          - generic [ref=e76]:
+            - img [ref=e79]
+            - paragraph [ref=e88]: Upgrade to Pro to unlock unlimited coupons, upsell products, and AI recommendations.
+      - generic [ref=e91]:
+        - heading "Usage This Period" [level=2] [ref=e92]
+        - separator [ref=e93]
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: Active Coupons
+            - generic [ref=e97]: 0 / 3
+          - generic [ref=e98]:
+            - progressbar [ref=e99]
+            - generic:
+              - generic: 0%
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e102]: Upsell Products
+            - generic [ref=e103]: 0 / 3
+          - generic [ref=e104]:
+            - progressbar [ref=e105]
+            - generic:
+              - generic: 0%
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108]: Progress Bar Tiers
+            - generic [ref=e109]: 1 / 1
+          - generic [ref=e110]:
+            - progressbar [ref=e111]
+            - generic:
+              - generic: 100%
+      - generic [ref=e114]:
+        - heading "App Embed Status" [level=2] [ref=e115]
+        - separator [ref=e116]
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic [ref=e120]: "Status:"
+              - generic [ref=e121]:
+                - generic [ref=e122]: Attention
+                - generic [ref=e123]: Manual Activation Required
+            - paragraph [ref=e124]: Enable the Cart Ninja app embed in your Shopify theme to activate all features.
+          - button "Open Theme Editor" [ref=e125] [cursor=pointer]:
+            - img [ref=e128]
+            - generic [ref=e131]: Open Theme Editor
+      - generic [ref=e134]:
+        - heading "Support" [level=2] [ref=e135]
+        - separator [ref=e136]
+        - paragraph [ref=e137]: Need help? Our team is ready to assist you with setup, configuration, or any issues.
+        - generic [ref=e138]:
+          - button "Contact Support" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: Contact Support
+          - button "Documentation" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: Documentation
+          - button "Upgrade Plan" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Upgrade Plan
+  - button "Open AI" [ref=e146] [cursor=pointer]:
+    - img [ref=e147]

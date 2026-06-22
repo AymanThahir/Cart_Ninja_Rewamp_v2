@@ -3,7 +3,7 @@ import { ONBOARDING_GOALS } from "./constants";
 
 export default function OnboardingModal({ open, onClose, onSelectGoal }) {
     return (
-        <Modal open={open} onClose={onClose} title="Welcome to Cart Ninja AI">
+        <Modal open={open} onClose={onClose} title="Welcome to Brix AI">
             <Modal.Section>
                 <BlockStack gap="400">
                     <Text as="p" variant="bodyMd" tone="subdued">

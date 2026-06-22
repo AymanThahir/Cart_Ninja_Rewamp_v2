@@ -1,0 +1,92 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - generic:
+      - link "Skip to content":
+        - /url: "#AppFrameMain"
+        - generic: Skip to content
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - main [ref=e14]:
+      - generic [ref=e16]:
+        - generic [ref=e24]:
+          - button "Save" [disabled]:
+            - generic: Save
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - img [ref=e31]
+              - generic [ref=e34]:
+                - heading "Coupon Banner" [level=1] [ref=e35]
+                - generic [ref=e36]: A promo banner shown on your storefront product pages
+            - generic [ref=e38]:
+              - generic [ref=e39]:
+                - generic [ref=e40]: Success
+                - generic [ref=e41]: Active
+              - generic [ref=e42]:
+                - generic [ref=e43]: "On"
+                - button "Disable" [ref=e44] [cursor=pointer]
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e50]:
+                - heading "Select Template" [level=2] [ref=e51]
+                - generic [ref=e52]:
+                  - button "Classic Banner" [ref=e53] [cursor=pointer]
+                  - button "Minimal Card" [ref=e54] [cursor=pointer]
+                  - button "Bold & Vibrant" [ref=e55] [cursor=pointer]
+              - generic [ref=e58]:
+                - 'heading "Customize: Minimal Card" [level=2] [ref=e59]'
+                - button "Coupon Selection" [ref=e61] [cursor=pointer]:
+                  - generic [ref=e62]:
+                    - img [ref=e65]
+                    - generic [ref=e70]: Coupon Selection
+                  - img [ref=e73]
+                - button "Display Condition" [ref=e76] [cursor=pointer]:
+                  - generic [ref=e77]:
+                    - img [ref=e80]
+                    - generic [ref=e83]: Display Condition
+                  - img [ref=e86]
+                - button "Text Content" [ref=e89] [cursor=pointer]:
+                  - generic [ref=e90]:
+                    - img [ref=e93]
+                    - generic [ref=e96]: Text Content
+                  - img [ref=e99]
+                - button "Design & Colors" [ref=e102] [cursor=pointer]:
+                  - generic [ref=e103]:
+                    - img [ref=e106]
+                    - generic [ref=e109]: Design & Colors
+                  - img [ref=e112]
+                - button "Countdown Timer" [ref=e115] [cursor=pointer]:
+                  - generic [ref=e116]:
+                    - img [ref=e119]
+                    - generic [ref=e122]: Countdown Timer
+                  - img [ref=e125]
+            - generic [ref=e129]:
+              - heading "Preview" [level=2] [ref=e130]
+              - generic [ref=e131]:
+                - generic [ref=e132]: Product Page Widget
+                - generic [ref=e134]:
+                  - generic [ref=e135]:
+                    - generic [ref=e136]: YOUR CODE
+                    - generic [ref=e137]: CODE
+                  - generic [ref=e138]:
+                    - generic [ref=e139]: SPECIAL OFFER
+                    - generic [ref=e140]: Free shipping on orders over ₹500
+                    - button "Redeem Now" [ref=e141] [cursor=pointer]
+              - paragraph [ref=e142]: The preview updates in real-time as you change settings. This is how the widget will appear on your product pages.
+  - button "Open AI" [ref=e144] [cursor=pointer]:
+    - img [ref=e145]

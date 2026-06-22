@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useFetcher } from 'react-router';
 import { useCartEditor } from '../context/CartEditorContext';
 import { featureStore } from './ai-agent/featureStore';
+import BrixBar from './ai-agent/BrixBar';
 import { SECTION_GROUPS } from '../types/cartEditorTypes';
 import {
   ArrowLeftIcon,
@@ -152,6 +153,8 @@ export function CartEditorSidebar({ onDiscard }) {
           </button>
           <span className="cart-editor-title">Cart Editor</span>
         </div>
+
+        <BrixBar size="md" floating side="left" />
 
         {/* Controls */}
         <div className="cart-editor-left-header-controls">

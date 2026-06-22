@@ -856,7 +856,7 @@ export default function ComboPreviewPage() {
         justifyContent: 'space-between', boxShadow: '0 2px 12px rgba(102,126,234,0.35)',
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-          <a href={`/app/bundles/templates`} style={{
+          <a href={`/app/bundles`} style={{
             background: 'rgba(255,255,255,0.18)', border: '1px solid rgba(255,255,255,0.25)',
             borderRadius: '8px', color: '#fff', padding: '6px 12px', cursor: 'pointer',
             fontSize: '13px', fontWeight: 600, display: 'flex', alignItems: 'center',

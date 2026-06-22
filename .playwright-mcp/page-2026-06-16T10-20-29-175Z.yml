@@ -1,0 +1,99 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: HomeAnalyticsCart EditorFrequently Bought TogetherCoupon BannerCoupon CreatorBuild A ComboPlansAccount
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e10]:
+        - generic [ref=e11]: Build A Combo
+        - generic [ref=e12]: Bundle Builder
+    - tablist [ref=e13]:
+      - tab "Dashboard" [selected] [ref=e14] [cursor=pointer]:
+        - img [ref=e17]
+        - generic [ref=e19]: Dashboard
+      - tab "Templates" [ref=e20] [cursor=pointer]:
+        - img [ref=e23]
+        - generic [ref=e25]: Templates
+      - tab "Builder" [ref=e26] [cursor=pointer]:
+        - img [ref=e29]
+        - generic [ref=e33]: Builder
+      - tab "Analytics" [ref=e34] [cursor=pointer]:
+        - img [ref=e37]
+        - generic [ref=e41]: Analytics
+      - tab "Plans" [ref=e42] [cursor=pointer]:
+        - img [ref=e45]
+        - generic [ref=e48]: Plans
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - status:
+        - paragraph [ref=e51]: Dashboard. This page is ready
+      - generic [ref=e53]:
+        - heading "Dashboard" [level=1] [ref=e56]
+        - button "+ New Bundle" [ref=e60] [cursor=pointer]:
+          - generic [ref=e61]: + New Bundle
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - generic [ref=e67]:
+          - paragraph [ref=e68]: Active Templates
+          - paragraph [ref=e69]: "0"
+        - generic [ref=e72]:
+          - paragraph [ref=e73]: Published Pages
+          - paragraph [ref=e74]: "0"
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: Conversions
+          - paragraph [ref=e79]: "0"
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: Bundle Revenue
+          - paragraph [ref=e84]: $0.00
+      - generic [ref=e85]:
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - heading "Published Bundle Pages" [level=2] [ref=e91]
+              - paragraph [ref=e92]: Build A Combo creates standalone Shopify pages — no embed needed.
+            - generic [ref=e93]:
+              - generic [ref=e94]: Success
+              - generic [ref=e95]: Active via Cart Ninja
+          - generic [ref=e96]:
+            - paragraph [ref=e97]:
+              - text: No bundle pages yet. Pick a template and click
+              - strong [ref=e98]: Save & Publish
+              - text: to go live.
+            - button "Create Your First Bundle" [ref=e100] [cursor=pointer]:
+              - generic [ref=e101]: Create Your First Bundle
+          - separator [ref=e102]
+          - generic [ref=e103]:
+            - button "Manage Templates" [ref=e104] [cursor=pointer]:
+              - generic [ref=e105]: Manage Templates
+            - button "+ New Bundle" [ref=e106] [cursor=pointer]:
+              - generic [ref=e107]: + New Bundle
+        - generic [ref=e108]:
+          - generic [ref=e111]:
+            - heading "Quick Actions" [level=2] [ref=e112]
+            - generic [ref=e113]:
+              - generic [ref=e114] [cursor=pointer]:
+                - generic [ref=e115]:
+                  - paragraph [ref=e116]: Template Library
+                  - paragraph [ref=e117]: Browse preset layouts
+                - generic [ref=e118]: ›
+              - generic [ref=e119] [cursor=pointer]:
+                - generic [ref=e120]:
+                  - paragraph [ref=e121]: Customize Builder
+                  - paragraph [ref=e122]: Design your bundle page
+                - generic [ref=e123]: ›
+              - generic [ref=e124] [cursor=pointer]:
+                - generic [ref=e125]:
+                  - paragraph [ref=e126]: Analytics
+                  - paragraph [ref=e127]: View impressions & revenue
+                - generic [ref=e128]: ›
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - heading "Current Plan" [level=2] [ref=e133]
+              - generic [ref=e134]:
+                - generic [ref=e135]: Info
+                - generic [ref=e136]: Free Trial
+            - paragraph [ref=e137]:
+              - text: Upgrade to
+              - strong [ref=e138]: Pro
+              - text: for unlimited templates, AI recommendations, and advanced analytics.
+            - button "View Plans & Upgrade" [ref=e139] [cursor=pointer]:
+              - generic [ref=e140]: View Plans & Upgrade
