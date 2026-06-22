@@ -1,0 +1,1390 @@
+[     433ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:21606
+[     473ms] [ERROR] Warning: Text content did not match. Server: "%s" Client: "%s"%s 
+.bac-shell{margin-bottom:16px}
+.bac-brand{display:flex;align-items:center;gap:12px;padding:2px 4px 14px}
+.bac-brand-mark{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 100%);box-shadow:0 4px 10px rgba(99,102,241,.35);flex-shrink:0}
+.bac-brand-mark svg{width:20px;height:20px;fill:#fff}
+.bac-brand-text{display:flex;flex-direction:column;line-height:1.2}
+.bac-brand-title{font-size:18px;font-weight:700;color:#1a1a1a;letter-spacing:-.2px}
+.bac-brand-sub{font-size:11px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#8c9196}
+
+/* browser-style tab strip */
+.bac-tabbar{display:flex;align-items:flex-end;gap:4px;padding:0 6px;border-bottom:1px solid #e1e3e5}
+.bac-tab{display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid transparent;border-bottom:none;border-radius:10px 10px 0 0;font-size:13px;font-weight:600;color:#6d7175;text-decoration:none;background:transparent;position:relative;top:1px;transition:background .15s ease,color .15s ease;white-space:nowrap;max-width:200px}
+.bac-tab:hover{background:#f1f2f4;color:#1a1a1a}
+.bac-tab .bac-tab-icon{width:16px;height:16px;display:flex;align-items:center;justify-content:center;color:#8c9196;flex-shrink:0}
+.bac-tab.active{background:#fff;color:#1a1a1a;border-color:#e1e3e5;box-shadow:0 -2px 6px rgba(16,24,40,.04)}
+.bac-tab.active .bac-tab-icon{color:#6366f1}
+.bac-tab.active::after{content:&#x27;&#x27;;position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#fff}
+@media(max-width:640px){.bac-tab{padding:10px 12px}.bac-tab .bac-tab-label{font-size:12px}}
+       
+.bac-shell{margin-bottom:16px}
+.bac-brand{display:flex;align-items:center;gap:12px;padding:2px 4px 14px}
+.bac-brand-mark{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 100%);box-shadow:0 4px 10px rgba(99,102,241,.35);flex-shrink:0}
+.bac-brand-mark svg{width:20px;height:20px;fill:#fff}
+.bac-brand-text{display:flex;flex-direction:column;line-height:1.2}
+.bac-brand-title{font-size:18px;font-weight:700;color:#1a1a1a;letter-spacing:-.2px}
+.bac-brand-sub{font-size:11px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#8c9196}
+
+/* browser-style tab strip */
+.bac-tabbar{display:flex;align-items:flex-end;gap:4px;padding:0 6px;border-bottom:1px solid #e1e3e5}
+.bac-tab{display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid transparent;border-bottom:none;border-radius:10px 10px 0 0;font-size:13px;font-weight:600;color:#6d7175;text-decoration:none;background:transparent;position:relative;top:1px;transition:background .15s ease,color .15s ease;white-space:nowrap;max-width:200px}
+.bac-tab:hover{background:#f1f2f4;color:#1a1a1a}
+.bac-tab .bac-tab-icon{width:16px;height:16px;display:flex;align-items:center;justify-content:center;color:#8c9196;flex-shrink:0}
+.bac-tab.active{background:#fff;color:#1a1a1a;border-color:#e1e3e5;box-shadow:0 -2px 6px rgba(16,24,40,.04)}
+.bac-tab.active .bac-tab-icon{color:#6366f1}
+.bac-tab.active::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#fff}
+@media(max-width:640px){.bac-tab{padding:10px 12px}.bac-tab .bac-tab-label{font-size:12px}}
+       
+    at style
+    at div
+    at ComboTabNav (http://[::1]:3000/app/components/bundles/ComboTabNav.jsx?t=1781605497041:28:7)
+    at div
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46) @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[     482ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     482ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     483ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     483ms] [ERROR] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10207
+[     484ms] [ERROR] Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:518
+[     526ms] Error: Text content does not match server-rendered HTML.
+    at checkForUnmatchedText (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7442:19)
+    at diffHydratedProperties (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:7892:21)
+    at hydrateInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:8656:18)
+    at prepareToHydrateHostInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9555:31)
+    at completeWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:16332:23)
+    at completeUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19275:24)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19257:13)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+[     527ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     527ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     528ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     528ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     528ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     529ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     529ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     529ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     532ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     532ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     532ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     532ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     532ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     532ms] Error: Hydration failed because the initial UI does not match what was rendered on the server.
+    at throwOnHydrationMismatch (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9518:17)
+    at tryToClaimNextHydratableInstance (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:9528:15)
+    at updateHostComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14840:13)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15981:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19240:13)
+    at renderRootConcurrent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19215:15)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18726:46)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+[     532ms] Error: There was an error while hydrating. Because the error happened outside of a Suspense boundary, the entire root will switch to client rendering.
+    at updateHostRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14806:65)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15979:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performConcurrentWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18732:30)
+    at workLoop (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:195:42)
+    at flushWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:174:22)
+[     530ms] [LOG] [Customize Frontend] Collections received: [] @ http://[::1]:3000/app/routes/app.bundles.customize.jsx:1015
+[     530ms] [LOG] [Customize Frontend] Collections count: 0 @ http://[::1]:3000/app/routes/app.bundles.customize.jsx:1016
+[     540ms] [LOG] [Customize Frontend] Collections received: [] @ http://[::1]:3000/app/routes/app.bundles.customize.jsx:1015
+[     540ms] [LOG] [Customize Frontend] Collections count: 0 @ http://[::1]:3000/app/routes/app.bundles.customize.jsx:1016
+[     622ms] [LOG] [Customize] resourceFetcher data received: {collectionsCount: 0, productsCount: 0, pagesCount: 0} @ http://[::1]:3000/app/routes/app.bundles.customize.jsx:835
+[  352951ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ http://[::1]:3000/api/suggestions:0
+[ 2920760ms] [LOG] [Customize] resourceFetcher data received: {collectionsCount: 0, productsCount: 0, pagesCount: 0} @ http://[::1]:3000/app/routes/app.bundles.customize.jsx:835
+[ 2949924ms] ReferenceError: handleBackNavigation is not defined
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611602141:2594:17)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at updateFunctionComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14628:28)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15970:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 2949926ms] ReferenceError: handleBackNavigation is not defined
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611602141:2594:17)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at updateFunctionComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14628:28)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15970:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 2949954ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611602141:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 2949956ms] [ERROR] React Router caught the following error during render ReferenceError: handleBackNavigation is not defined
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611602141:2594:17)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at updateFunctionComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14628:28)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15970:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 2986026ms] [LOG] [Customize Frontend] Collections received: [] @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611639303:1027
+[ 2986026ms] [LOG] [Customize Frontend] Collections count: 0 @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611639303:1028
+[ 2986027ms] [LOG] [Customize Frontend] Collections received: [] @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611639303:1027
+[ 2986027ms] [LOG] [Customize Frontend] Collections count: 0 @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611639303:1028
+[ 2986075ms] [LOG] [Customize] resourceFetcher data received: {collectionsCount: 0, productsCount: 0, pagesCount: 0} @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611639303:835
+[ 2993605ms] [LOG] [Customize] resourceFetcher data received: {collectionsCount: 0, productsCount: 0, pagesCount: 0} @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611646975:835
+[ 2993606ms] [LOG] [Customize Frontend] Collections received: [] @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611646975:1028
+[ 2993606ms] [LOG] [Customize Frontend] Collections count: 0 @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611646975:1029
+[ 2993621ms] [LOG] [Customize] resourceFetcher data received: {collectionsCount: 0, productsCount: 0, pagesCount: 0} @ http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611646975:835
+[ 3014631ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611668257:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at updateFunctionComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14628:28)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15970:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3014633ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611668257:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at updateFunctionComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14628:28)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15970:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3014634ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611668257:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3014634ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611668257:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at updateFunctionComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14628:28)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15970:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3023950ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611677308:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3023952ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611677308:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3023952ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611677308:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3023953ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611677308:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3034089ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611686477:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3034091ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611686477:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3034091ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611686477:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3034091ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611686477:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3043817ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611697201:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3043820ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611697201:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3043820ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611697201:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3043821ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611697201:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3053501ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611706507:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3053503ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611706507:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3053504ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611706507:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3053504ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611706507:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3084526ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611737917:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3084530ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611737917:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3084530ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611737917:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3084530ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611737917:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3093291ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611746833:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3093293ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611746833:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3093294ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611746833:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3093294ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611746833:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3103269ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611756665:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3103273ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611756665:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3103273ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611756665:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3103274ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611756665:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3113063ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3113065ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3113066ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3113066ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3120608ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3120611ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3120611ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3120611ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3132654ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3132657ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3132658ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3132658ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3143170ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3143172ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3143172ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3143173ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3158131ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3158133ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3158134ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3158134ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287
+[ 3166309ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3166309ms] ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at HTMLUnknownElement.callCallback2 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3678:22)
+    at Object.invokeGuardedCallbackDev (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3703:24)
+    at invokeGuardedCallback (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:3737:39)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19816:15)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+[ 3166285ms] [ERROR] The above error occurred in the <Customize> component:
+
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:822:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at AppBundlesLayout
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at PlanProvider (http://[::1]:3000/app/components/PlanContext.jsx:11:3)
+    at CurrencyProvider (http://[::1]:3000/app/components/CurrencyContext.jsx:22:3)
+    at EphemeralPresenceManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6671:13)
+    at FocusManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6628:13)
+    at PortalsManager (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6592:13)
+    at MediaQueryProvider2 (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6537:13)
+    at AppProvider (http://[::1]:3000/node_modules/.vite/deps/@shopify_polaris.js?v=f5b30cdd:6722:5)
+    at div
+    at AppProvider (http://[::1]:3000/app/mocks/shopify-app-react.dev.jsx:150:3)
+    at App (http://[::1]:3000/app/routes/app.jsx:19:7)
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at Outlet (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7138:26)
+    at body
+    at html
+    at App
+    at WithComponentProps2 (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7393:19)
+    at RenderedRoute (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6350:26)
+    at RenderErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6260:5)
+    at DataRoutes (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7054:3)
+    at Router (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:7147:13)
+    at RouterProvider (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6819:3)
+    at RouterProvider2
+    at RemixErrorBoundary (http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:10178:5)
+    at HydratedRouter (http://[::1]:3000/node_modules/.vite/deps/chunk-KUDYH5NQ.js?v=f5b30cdd:195:46)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14077
+[ 3166285ms] [ERROR] React Router caught the following error during render ReferenceError: Cannot access 'saveTitle' before initialization
+    at Customize (http://[::1]:3000/app/routes/app.bundles.customize.jsx?t=1781611766498:889:62)
+    at renderWithHooks (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:11594:26)
+    at mountIndeterminateComponent (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:14972:21)
+    at beginWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:15960:22)
+    at beginWork$1 (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19804:22)
+    at performUnitOfWork (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19249:20)
+    at workLoopSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19188:13)
+    at renderRootSync (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:19167:15)
+    at recoverFromConcurrentError (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18784:28)
+    at performSyncWorkOnRoot (http://[::1]:3000/node_modules/.vite/deps/chunk-H6ROQLGZ.js?v=f5b30cdd:18930:28) @ http://[::1]:3000/node_modules/.vite/deps/chunk-BC46VLSV.js?v=f5b30cdd:6287

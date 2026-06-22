@@ -21,7 +21,7 @@ export function ProUpgradeBanner() {
   const navigate = useNavigate();
   return (
     <Banner
-      title="This feature requires Cart Ninja Pro"
+      title="This feature requires Brix Pro"
       tone="warning"
       action={{
         content: "Upgrade to Pro — 14-day free trial",

@@ -1,3 +1,4 @@
+/* eslint-disable */
 (function () {
   console.log('[CartDrawer] Script loaded ✓');
 

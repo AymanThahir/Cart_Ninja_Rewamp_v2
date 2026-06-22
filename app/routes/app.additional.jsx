@@ -1,5 +1,6 @@
 import { useLoaderData, useNavigate } from 'react-router';
 import { authenticate } from '../shopify.server';
+import { FeatureHeaderBar } from '../components/feature/FeatureHeaderBar';
 import {
   Page, Card, BlockStack, InlineStack, Text, Badge, Button, ProgressBar, Divider, Banner,
 } from '@shopify/polaris';
@@ -99,11 +100,13 @@ export default function AccountPage() {
     : 'N/A';
 
   return (
-    <Page
-      title="Account"
-      subtitle="Manage your store settings, billing, and usage"
-    >
+    <Page fullWidth>
       <BlockStack gap="500">
+        <FeatureHeaderBar
+          feature="account"
+          title="Account"
+          subtitle="Store details, plan and usage"
+        />
         {/* Store Information */}
         <Card>
           <BlockStack gap="400">
@@ -167,7 +170,7 @@ export default function AccountPage() {
                   <Badge tone="attention">Manual Activation Required</Badge>
                 </InlineStack>
                 <Text as="p" variant="bodySm" tone="subdued">
-                  Enable the Cart Ninja app embed in your Shopify theme to activate all features.
+                  Enable the Brix app embed in your Shopify theme to activate all features.
                 </Text>
               </BlockStack>
               <Button

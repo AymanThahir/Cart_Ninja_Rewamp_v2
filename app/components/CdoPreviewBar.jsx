@@ -7,9 +7,24 @@ export const CdoPreviewBar = ({
   finalPrice,
   isMobile,
   loading,
+  onEdit,
 }) => {
   const [isCartDrawerOpen, setIsCartDrawerOpen] = useState(false);
   if (!config.show_preview_bar) return null;
+
+  // In the admin builder, clicking the bar opens its settings panel instead of
+  // running storefront cart actions.
+  const editMode = typeof onEdit === 'function';
+  const editBar = (e) => {
+    if (!editMode) return;
+    e.stopPropagation();
+    onEdit('style', 'previewBar');
+  };
+  const editButtons = (e) => {
+    if (!editMode) return;
+    e.stopPropagation();
+    onEdit('style', 'buttons');
+  };
 
   const maxSel = parseInt(config.max_products) || 5;
   const previewGap = config.preview_item_gap ?? 12;
@@ -97,7 +112,11 @@ export const CdoPreviewBar = ({
 
   return (
     <div
+      onClick={editBar}
+      className={editMode ? 'cz-edit' : undefined}
+      data-edit-label="Edit checkout bar"
       style={{
+        cursor: editMode ? 'pointer' : undefined,
         width: `${config.preview_bar_width || 100}%`,
         margin: '40px auto 10px',
         position: config.inline_preview_sticky ? 'sticky' : 'relative',
@@ -350,7 +369,9 @@ export const CdoPreviewBar = ({
               </div>
 
               <div
-                className="cdo-preview-bar-buttons"
+                className={`cdo-preview-bar-buttons${editMode ? ' cz-edit' : ''}`}
+                data-edit-label="Edit buttons"
+                onClick={editButtons}
                 style={{
                   display: 'flex',
                   flexDirection: 'row',
@@ -413,7 +434,7 @@ export const CdoPreviewBar = ({
                 {config.show_preview_add_to_cart_btn && (
                   <button
                     type="button"
-                    onClick={handleAddToCart}
+                    onClick={(e) => (editMode ? editButtons(e) : handleAddToCart())}
                     style={{
                       flex: isMobile ? 1 : 'none',
                       width: isMobile ? '100%' : 'auto',
@@ -427,9 +448,9 @@ export const CdoPreviewBar = ({
                       cursor: loading ? 'not-allowed' : 'pointer',
                       minHeight: isMobile ? '48px' : 'auto',
                       fontSize: isMobile ? '13px' : 'inherit',
-                      opacity: loading || !canOpenDrawer ? 0.6 : 1,
+                      opacity: !editMode && (loading || !canOpenDrawer) ? 0.6 : 1,
                     }}
-                    disabled={loading || !canOpenDrawer}
+                    disabled={!editMode && (loading || !canOpenDrawer)}
                   >
                     {config.preview_add_to_cart_btn_text || 'Add to Cart'}
                   </button>

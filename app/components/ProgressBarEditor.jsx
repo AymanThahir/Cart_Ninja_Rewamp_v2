@@ -91,7 +91,7 @@ function hexToHsb(hex) {
   return { hue: h * 360, saturation: s, brightness: v };
 }
 
-function ColorPickerField({ label, value, onChange }) {
+export function ColorPickerField({ label, value, onChange }) {
   const [popoverActive, setPopoverActive] = useState(false);
   const [color, setColor] = useState(hexToHsb(value || '#000000'));
 

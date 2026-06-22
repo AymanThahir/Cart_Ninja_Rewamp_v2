@@ -973,7 +973,7 @@ export default function CreateDiscount() {
                             {/* ── Edit mode notice ── */}
                             {isEditMode && (
                                 <Banner tone="info" title="You are editing an existing discount">
-                                    <p>Changes will be saved to Shopify immediately when you click "Save changes".</p>
+                                    <p>Changes will be saved to Shopify immediately when you click &quot;Save changes&quot;.</p>
                                 </Banner>
                             )}
 
@@ -1592,7 +1592,7 @@ export default function CreateDiscount() {
                             </Banner>
                         </BlockStack>
                     </Layout.Section>
-                </Layout>10
+                </Layout>
 
                 {showToast && (
                     <Toast content={toastMessage} onDismiss={() => setShowToast(false)} />

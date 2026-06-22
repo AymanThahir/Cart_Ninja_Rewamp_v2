@@ -1,0 +1,179 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Home" [ref=e3] [cursor=pointer]:
+      - /url: /app
+      - generic: Home
+    - link "Analytics" [ref=e4] [cursor=pointer]:
+      - /url: /app/analytics
+      - generic: Analytics
+    - link "Cart Editor" [ref=e5] [cursor=pointer]:
+      - /url: /app/cartdrawer
+      - generic: Cart Editor
+    - link "Frequently Bought Together" [ref=e6] [cursor=pointer]:
+      - /url: /app/fbt
+      - generic: Frequently Bought Together
+    - link "Coupon Banner" [ref=e7] [cursor=pointer]:
+      - /url: /app/productwidget
+      - generic: Coupon Banner
+    - link "Coupon Creator" [ref=e8] [cursor=pointer]:
+      - /url: /app/coupons
+      - generic: Coupon Creator
+    - link "Combo Forge" [ref=e9] [cursor=pointer]:
+      - /url: /app/bundles
+      - generic: Combo Forge
+    - link "Plans" [ref=e10] [cursor=pointer]:
+      - /url: /app/subscribe
+      - generic: Plans
+    - link "Account" [ref=e11] [cursor=pointer]:
+      - /url: /app/additional
+      - generic: Account
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - img [ref=e16]
+        - generic [ref=e18]:
+          - generic [ref=e19]: Combo Forge
+          - generic [ref=e20]: BUNDLE BUILDER PLATFORM
+      - generic [ref=e21]:
+        - generic [ref=e22]: Pro Trial
+        - generic [ref=e23]: Live
+    - generic [ref=e25]:
+      - button "Dashboard" [ref=e26] [cursor=pointer]:
+        - img [ref=e29]
+        - text: Dashboard
+      - button "Templates" [ref=e31] [cursor=pointer]:
+        - img [ref=e34]
+        - text: Templates
+      - button "Customize" [ref=e36] [cursor=pointer]:
+        - img [ref=e39]
+        - text: Customize
+      - button "Analytics" [ref=e41] [cursor=pointer]:
+        - img [ref=e44]
+        - text: Analytics
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e53]:
+          - paragraph [ref=e54]: Active Templates
+          - paragraph [ref=e55]: "0"
+          - generic [ref=e56]:
+            - generic [ref=e57]: +12%
+            - generic [ref=e58]: this week
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: Published Pages
+          - paragraph [ref=e63]: "0"
+          - generic [ref=e64]:
+            - generic [ref=e65]: +0%
+            - generic [ref=e66]: total
+        - generic [ref=e69]:
+          - paragraph [ref=e70]: Conversions
+          - paragraph [ref=e71]: "0"
+          - generic [ref=e72]:
+            - generic [ref=e73]: +0%
+            - generic [ref=e74]: this week
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: Bundle Revenue
+          - paragraph [ref=e79]: $0.00
+          - generic [ref=e80]:
+            - generic [ref=e81]: +0%
+            - generic [ref=e82]: this month
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e89]:
+                - heading "Published Bundle Pages" [level=2] [ref=e90]
+                - paragraph [ref=e91]: Combo Forge creates standalone Shopify pages. Cart Ninja handles all storefront integration.
+              - generic [ref=e92]:
+                - generic [ref=e93]: Success
+                - generic [ref=e94]: Active via Cart Ninja
+            - generic [ref=e95]:
+              - paragraph [ref=e96]:
+                - text: No bundle pages yet. Create a template and click
+                - strong [ref=e97]: Save & Publish
+                - text: to go live instantly.
+              - button "Create Your First Bundle" [ref=e99] [cursor=pointer]:
+                - generic [ref=e100]: Create Your First Bundle
+            - generic [ref=e101]:
+              - button "Manage Templates" [ref=e102] [cursor=pointer]:
+                - generic [ref=e103]: Manage Templates
+              - button "+ New Bundle" [ref=e104] [cursor=pointer]:
+                - generic [ref=e105]: + New Bundle
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e110]:
+                - heading "Getting Started" [level=2] [ref=e111]
+                - paragraph [ref=e112]: 0 of 5 steps completed
+              - generic [ref=e114]:
+                - progressbar [ref=e115]
+                - generic:
+                  - generic: 0%
+            - generic [ref=e116]:
+              - generic [ref=e117] [cursor=pointer]:
+                - generic [ref=e119]:
+                  - generic [ref=e120]: Choose a Template
+                  - paragraph [ref=e121]: Pick Guided Architect, Grid, Carousel, or Editorial Split
+                - button "Go" [ref=e122]:
+                  - generic [ref=e123]: Go
+              - generic [ref=e127] [cursor=pointer]: Pick Collections
+              - generic [ref=e131] [cursor=pointer]: Customize Content
+              - generic [ref=e135] [cursor=pointer]: Style Your Bundle
+              - generic [ref=e139] [cursor=pointer]: Save & Publish
+        - generic [ref=e140]:
+          - generic [ref=e143]:
+            - heading "Quick Actions" [level=2] [ref=e144]
+            - generic [ref=e145]:
+              - generic [ref=e146] [cursor=pointer]:
+                - img [ref=e149]
+                - generic [ref=e151]:
+                  - paragraph [ref=e152]: Template Library
+                  - paragraph [ref=e153]: Browse preset & saved templates
+              - generic [ref=e154] [cursor=pointer]:
+                - img [ref=e157]
+                - generic [ref=e160]:
+                  - paragraph [ref=e161]: Customize Builder
+                  - paragraph [ref=e162]: Design your bundle page layout
+              - generic [ref=e163] [cursor=pointer]:
+                - img [ref=e166]
+                - generic [ref=e170]:
+                  - paragraph [ref=e171]: Analytics
+                  - paragraph [ref=e172]: View impressions, clicks & revenue
+          - generic [ref=e175]:
+            - heading "Recent Activity" [level=2] [ref=e176]
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - paragraph [ref=e182]: Template "Summer Bundle" published
+                  - generic [ref=e183]: 2 hours ago
+                - separator [ref=e184]
+              - generic [ref=e185]:
+                - generic [ref=e186]:
+                  - paragraph [ref=e189]: New bundle order — $124.00
+                  - generic [ref=e190]: 4 hours ago
+                - separator [ref=e191]
+              - generic [ref=e192]:
+                - generic [ref=e193]:
+                  - paragraph [ref=e196]: Discount code BUNDLE20 created
+                  - generic [ref=e197]: 1 day ago
+                - separator [ref=e198]
+              - generic [ref=e199]:
+                - generic [ref=e200]:
+                  - paragraph [ref=e203]: 47 new bundle impressions today
+                  - generic [ref=e204]: 1 day ago
+                - separator [ref=e205]
+              - generic [ref=e207]:
+                - paragraph [ref=e210]: Template "Winter Sale" saved as draft
+                - generic [ref=e211]: 2 days ago
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - heading "Current Plan" [level=2] [ref=e216]
+              - generic [ref=e217]:
+                - generic [ref=e218]: Info
+                - generic [ref=e219]: Free Trial
+            - paragraph [ref=e221]:
+              - text: Upgrade to
+              - strong [ref=e222]: Pro
+              - text: for unlimited templates, AI recommendations, and advanced analytics.
+            - button "View Plans & Upgrade" [ref=e223] [cursor=pointer]:
+              - generic [ref=e224]: View Plans & Upgrade
+  - button "Open AI" [ref=e226] [cursor=pointer]:
+    - img [ref=e227]

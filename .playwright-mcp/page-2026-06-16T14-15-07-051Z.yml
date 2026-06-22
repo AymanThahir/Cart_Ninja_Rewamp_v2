@@ -1,0 +1,133 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e15]:
+    - img [ref=e18]
+    - generic [ref=e22]:
+      - heading "Cart Editor" [level=1] [ref=e23]
+      - generic [ref=e24]: Design your slide-out cart drawer — progress bar, upsells, coupons & more
+  - generic [ref=e25]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - button [ref=e29] [cursor=pointer]:
+            - img [ref=e31]
+          - generic [ref=e33]: Cart Editor
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: Status
+            - button "Active" [ref=e37] [cursor=pointer]: Active
+          - generic [ref=e39]:
+            - generic [ref=e40]: Preview
+            - generic [ref=e41]:
+              - button "Items" [ref=e42] [cursor=pointer]
+              - button "Empty" [ref=e43] [cursor=pointer]
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: Settings
+          - button "Design" [ref=e48] [cursor=pointer]:
+            - img [ref=e51]
+            - generic [ref=e54]: Design
+            - img [ref=e57]
+          - button "General" [ref=e60] [cursor=pointer]:
+            - img [ref=e63]
+            - generic [ref=e66]: General
+            - img [ref=e69]
+        - generic [ref=e71]:
+          - generic [ref=e72]: Header
+          - button "Header Style" [ref=e74] [cursor=pointer]:
+            - img [ref=e77]
+            - generic [ref=e85]: Header Style
+            - img [ref=e88]
+        - generic [ref=e90]:
+          - generic [ref=e91]: Body
+          - button "Announcements Off" [ref=e93] [cursor=pointer]:
+            - img [ref=e96]
+            - generic [ref=e99]: Announcements
+            - generic [ref=e100]: "Off"
+            - img [ref=e103]
+          - button "Progress Bar Off" [ref=e106] [cursor=pointer]:
+            - img [ref=e109]
+            - generic [ref=e113]: Progress Bar
+            - generic [ref=e114]: "Off"
+            - img [ref=e117]
+          - button "Coupon Slider Off" [ref=e120] [cursor=pointer]:
+            - img [ref=e123]
+            - generic [ref=e135]: Coupon Slider
+            - generic [ref=e136]: "Off"
+            - img [ref=e139]
+          - button "Upsell Products Off" [ref=e142] [cursor=pointer]:
+            - img [ref=e145]
+            - generic [ref=e148]: Upsell Products
+            - generic [ref=e149]: "Off"
+            - img [ref=e152]
+          - button "Empty Cart" [ref=e155] [cursor=pointer]:
+            - img [ref=e158]
+            - generic [ref=e162]: Empty Cart
+            - img [ref=e165]
+        - generic [ref=e167]:
+          - generic [ref=e168]: Footer
+          - button "Checkout Button" [ref=e170] [cursor=pointer]:
+            - img [ref=e173]
+            - generic [ref=e176]: Checkout Button
+            - img [ref=e179]
+          - button "Custom CSS" [ref=e182] [cursor=pointer]:
+            - img [ref=e185]
+            - generic [ref=e189]: Custom CSS
+            - img [ref=e192]
+    - generic [ref=e194]:
+      - generic [ref=e195]:
+        - generic [ref=e196]: Live Preview
+        - generic [ref=e197]:
+          - button "Desktop" [ref=e198] [cursor=pointer]:
+            - img [ref=e200]
+            - text: Desktop
+          - button "Mobile" [ref=e202] [cursor=pointer]:
+            - img [ref=e204]
+            - text: Mobile
+      - generic [ref=e207]:
+        - generic [ref=e219]:
+          - generic:
+            - generic: General
+          - generic [ref=e221]:
+            - heading "Your Cart (1)" [level=3] [ref=e222]
+            - button "×" [ref=e223] [cursor=pointer]
+          - generic [ref=e225]:
+            - generic [ref=e226]:
+              - generic [ref=e227]: Items included
+              - generic [ref=e228]: 1 ITEMS
+            - generic [ref=e229]:
+              - img [ref=e231]
+              - generic [ref=e233]:
+                - generic [ref=e234]: Sample Product
+                - generic [ref=e235]: ₹489 (1 × ₹489)
+                - generic [ref=e236]:
+                  - button "−" [ref=e237] [cursor=pointer]
+                  - generic [ref=e238]: "1"
+                  - button "+" [ref=e239] [cursor=pointer]
+              - button "×" [ref=e240] [cursor=pointer]
+          - generic [ref=e242]:
+            - generic [ref=e243]:
+              - generic [ref=e244]: Subtotal
+              - generic [ref=e245]: ₹489
+            - generic [ref=e246]:
+              - generic [ref=e247]: Total
+              - generic [ref=e248]: ₹489
+            - button "Checkout →" [ref=e249] [cursor=pointer]
+            - generic [ref=e250]: Shipping and taxes calculated at checkout
+        - generic [ref=e251]:
+          - button "Discard" [ref=e252] [cursor=pointer]:
+            - generic [ref=e253]: Discard
+          - button "Save" [disabled]:
+            - generic: Save
+  - button "Open AI" [ref=e255] [cursor=pointer]:
+    - img [ref=e256]

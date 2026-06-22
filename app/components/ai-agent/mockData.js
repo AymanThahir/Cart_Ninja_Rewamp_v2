@@ -178,7 +178,7 @@ const RESPONSES = {
     type: "text",
   },
   greeting: {
-    text: "Hey there! 👋 I'm your **Cart Ninja AI assistant**. I can help you optimize your store, check analytics, or make changes.\n\nTry asking me:\n• \"Enable the cart drawer\"\n• \"What's my conversion rate?\"\n• \"Add upsell recommendations\"\n• \"How do I reduce cart abandonment?\"",
+    text: "Hey there! 👋 I'm your **Brix AI assistant**. I can help you optimize your store, check analytics, or make changes.\n\nTry asking me:\n• \"Enable the cart drawer\"\n• \"What's my conversion rate?\"\n• \"Add upsell recommendations\"\n• \"How do I reduce cart abandonment?\"",
     type: "text",
   },
   thanks: {

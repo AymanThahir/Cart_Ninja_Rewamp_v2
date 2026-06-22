@@ -144,7 +144,7 @@ export default function UpsellProductEditor({
                 </InlineStack>
 
                 <Text tone="subdued" variant="bodySm">
-                  Define which products to recommend based on what's currently in the cart.
+                  Define which products to recommend based on what&apos;s currently in the cart.
                 </Text>
 
                 <Divider />

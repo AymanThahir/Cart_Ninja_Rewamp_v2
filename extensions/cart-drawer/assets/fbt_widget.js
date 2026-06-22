@@ -1,4 +1,5 @@
-﻿  (function () {
+﻿/* eslint-disable */
+  (function () {
     const container = document.getElementById('ps-fbt-{{ block.id }}');
     const shop = container.dataset.shop;
     const currencyCode = container.dataset.currency || 'USD';

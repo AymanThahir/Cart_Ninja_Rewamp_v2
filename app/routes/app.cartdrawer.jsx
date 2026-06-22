@@ -1,6 +1,9 @@
+import cartEditorStyles from '../styles/cart-editor.css?url';
 import { authenticate } from '../shopify.server';
 import CartEditorPage from '../components/CartEditorPage';
 import { fetchCartDrawerRecord, persistCartDrawerRecord, truthyFlag } from '../services/ai-agent-actions.server';
+
+export const links = () => [{ rel: 'stylesheet', href: cartEditorStyles }];
 
 export const loader = async ({ request }) => {
   const { admin, session } = await authenticate.admin(request);

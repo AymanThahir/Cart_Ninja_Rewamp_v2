@@ -376,8 +376,8 @@ function ManageCouponsTab() {
           {!availableCoupons || availableCoupons.length === 0 ? (
             <div style={{ padding: '20px', textAlign: 'center', border: '1px dashed #c9cccf', borderRadius: '8px', background: '#f9fafb' }}>
               <Text as="p" variant="bodySm" tone="subdued">
-                No active discount codes found in your store. Create coupons in the{' '}
-                <strong>Coupon Creator</strong> section first.
+                No active discount codes found in your store. Create discounts in the{' '}
+                <strong>Discount Creator</strong> section first.
               </Text>
             </div>
           ) : filteredCoupons.length === 0 ? (

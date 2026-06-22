@@ -1,0 +1,252 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - text: Brix
+      - generic [ref=e4] [cursor=pointer]: Home
+      - generic [ref=e5] [cursor=pointer]: Analytics
+      - generic [ref=e6] [cursor=pointer]: Cart Editor
+      - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+      - generic [ref=e8] [cursor=pointer]: Coupon Banner
+      - generic [ref=e9] [cursor=pointer]: Coupon Creator
+      - generic [ref=e10] [cursor=pointer]: Build a Combo [Beta]
+      - generic [ref=e11] [cursor=pointer]: Plans
+      - generic [ref=e12] [cursor=pointer]: Account
+    - generic [ref=e461]:
+      - generic [ref=e465]:
+        - generic [ref=e469]:
+          - button "Export Report" [disabled]:
+            - generic: Export Report
+        - button "Today" [ref=e473] [cursor=pointer]:
+          - img [ref=e476]
+          - generic [ref=e478]: Today
+      - generic [ref=e480]:
+        - generic [ref=e482]:
+          - img [ref=e485]
+          - generic [ref=e489]:
+            - heading "Analytics" [level=1] [ref=e490]
+            - generic [ref=e491]: Revenue and clicks from your cart drawer, upsells and coupons over the selected range
+        - tablist [ref=e492]:
+          - tab "Analytics" [selected] [ref=e493] [cursor=pointer]
+          - tab "FBT" [ref=e494] [cursor=pointer]
+          - tab "Coupon Banner" [ref=e495] [cursor=pointer]
+          - tab "Build A Combo" [ref=e496] [cursor=pointer]
+          - tab "✨ AI Insights" [ref=e497] [cursor=pointer]
+        - generic [ref=e498]:
+          - img [ref=e501]
+          - generic [ref=e505]:
+            - strong [ref=e506]: Showing sample data.
+            - text: Your real numbers will appear here automatically once your cart drawer, upsells and coupons start recording activity.
+        - generic [ref=e509]:
+          - generic [ref=e510]:
+            - generic [ref=e511]:
+              - generic [ref=e512]:
+                - generic [ref=e513]:
+                  - img [ref=e517]
+                  - paragraph [ref=e520]: Total Cart Revenue
+                - generic [ref=e521]:
+                  - text: ▲ 15%
+                  - generic [ref=e522]: vs last week
+              - paragraph [ref=e524]: $40,040.00
+              - application [ref=e528]
+            - generic [ref=e536]:
+              - generic [ref=e537]:
+                - generic [ref=e538]:
+                  - img [ref=e542]
+                  - paragraph [ref=e546]: Avg. Order Value
+                - generic [ref=e547]:
+                  - text: ▲ 0%
+                  - generic [ref=e548]: vs last week
+              - paragraph [ref=e550]: $30.59
+              - application [ref=e554]
+            - generic [ref=e560]:
+              - generic [ref=e561]:
+                - generic [ref=e562]:
+                  - img [ref=e566]
+                  - paragraph [ref=e568]: Upsell Revenue
+                - generic [ref=e569]:
+                  - text: ▲ 15%
+                  - generic [ref=e570]: vs last week
+              - paragraph [ref=e572]: $7,580.00
+              - application [ref=e576]
+            - generic [ref=e584]:
+              - generic [ref=e585]:
+                - generic [ref=e586]:
+                  - img [ref=e590]
+                  - paragraph [ref=e595]: Coupons Applied
+                - generic [ref=e596]:
+                  - text: ▲ 15%
+                  - generic [ref=e597]: vs last week
+              - paragraph [ref=e599]: "407"
+              - application [ref=e603]
+          - generic [ref=e611]:
+            - generic [ref=e613]:
+              - heading "Performance by Feature" [level=3] [ref=e614]
+              - paragraph [ref=e615]: How each Brix module is contributing — click a card for the full breakdown.
+            - generic [ref=e616]:
+              - button "Cart Drawer View → $40,040.00 1,309 checkout clicks" [ref=e617] [cursor=pointer]:
+                - generic [ref=e618]:
+                  - generic [ref=e619]:
+                    - img [ref=e623]
+                    - paragraph [ref=e627]: Cart Drawer
+                  - generic [ref=e628]: View →
+                - generic [ref=e631]: $40,040.00
+                - paragraph [ref=e632]: 1,309 checkout clicks
+                - application [ref=e636]
+              - button "Frequently Bought Together View → $7,580.00 511 clicks · 19% of revenue" [ref=e644] [cursor=pointer]:
+                - generic [ref=e645]:
+                  - generic [ref=e646]:
+                    - img [ref=e650]
+                    - paragraph [ref=e652]: Frequently Bought Together
+                  - generic [ref=e653]: View →
+                - generic [ref=e656]: $7,580.00
+                - paragraph [ref=e657]: 511 clicks · 19% of revenue
+                - application [ref=e661]
+              - button "Coupon Banner View → 407 applied 731 clicks · 56% apply rate" [ref=e669] [cursor=pointer]:
+                - generic [ref=e670]:
+                  - generic [ref=e671]:
+                    - img [ref=e675]
+                    - paragraph [ref=e687]: Coupon Banner
+                  - generic [ref=e688]: View →
+                - generic [ref=e690]:
+                  - generic [ref=e691]: "407"
+                  - generic [ref=e692]: applied
+                - paragraph [ref=e693]: 731 clicks · 56% apply rate
+                - application [ref=e697]
+              - button "Build A Combo View → $19,700.00 297 conversions" [ref=e705] [cursor=pointer]:
+                - generic [ref=e706]:
+                  - generic [ref=e707]:
+                    - img [ref=e711]
+                    - paragraph [ref=e714]: Build A Combo
+                  - generic [ref=e715]: View →
+                - generic [ref=e718]: $19,700.00
+                - paragraph [ref=e719]: 297 conversions
+                - application [ref=e723]
+          - generic [ref=e731]:
+            - generic [ref=e734]:
+              - generic [ref=e735]:
+                - generic [ref=e736]:
+                  - heading "Revenue Trend" [level=3] [ref=e737]
+                  - paragraph [ref=e738]: Total cart drawer revenue over time
+                - generic [ref=e739]:
+                  - text: ▲ 15%
+                  - generic [ref=e740]: vs last week
+              - application [ref=e745]:
+                - generic [ref=e754]:
+                  - generic [ref=e755]:
+                    - generic [ref=e757]: Mon
+                    - generic [ref=e759]: Tue
+                    - generic [ref=e761]: Wed
+                    - generic [ref=e763]: Thu
+                    - generic [ref=e765]: Fri
+                    - generic [ref=e767]: Sat
+                    - generic [ref=e769]: Sun
+                  - generic [ref=e770]:
+                    - generic [ref=e772]: $0
+                    - generic [ref=e774]: $2k
+                    - generic [ref=e776]: $4k
+                    - generic [ref=e778]: $6k
+                    - generic [ref=e780]: $8k
+            - generic [ref=e781]:
+              - generic [ref=e784]:
+                - heading "Revenue Composition" [level=3] [ref=e785]
+                - generic [ref=e786]:
+                  - generic [ref=e787]:
+                    - application [ref=e790]
+                    - generic:
+                      - generic: Total
+                      - generic: $40,040.00
+                  - generic [ref=e798]:
+                    - generic [ref=e799]:
+                      - generic [ref=e801]: Cart revenue
+                      - generic [ref=e802]: 81%
+                    - generic [ref=e803]:
+                      - generic [ref=e805]: Upsell revenue
+                      - generic [ref=e806]: 19%
+              - generic [ref=e809]:
+                - heading "Traffic Mix" [level=3] [ref=e810]
+                - generic [ref=e811]:
+                  - generic [ref=e812]:
+                    - application [ref=e815]
+                    - generic:
+                      - generic: Clicks
+                      - generic: 2,551
+                  - generic [ref=e825]:
+                    - generic [ref=e826]:
+                      - generic [ref=e828]: Checkout
+                      - generic [ref=e829]: 51%
+                    - generic [ref=e830]:
+                      - generic [ref=e832]: Coupon
+                      - generic [ref=e833]: 29%
+                    - generic [ref=e834]:
+                      - generic [ref=e836]: Upsell
+                      - generic [ref=e837]: 20%
+          - generic [ref=e840]:
+            - generic [ref=e841]:
+              - generic [ref=e842]:
+                - heading "Average Order Value (AOV)" [level=3] [ref=e843]
+                - paragraph [ref=e844]: How much customers spend per order on average
+              - generic [ref=e845]:
+                - generic [ref=e846]: $30.59
+                - generic [ref=e847]:
+                  - text: ▲ 0%
+                  - generic [ref=e848]: vs last week
+            - application [ref=e853]:
+              - generic [ref=e862]:
+                - generic [ref=e863]:
+                  - generic [ref=e865]: Mon
+                  - generic [ref=e867]: Tue
+                  - generic [ref=e869]: Wed
+                  - generic [ref=e871]: Thu
+                  - generic [ref=e873]: Fri
+                  - generic [ref=e875]: Sat
+                  - generic [ref=e877]: Sun
+                - generic [ref=e878]:
+                  - generic [ref=e880]: $0
+                  - generic [ref=e882]: $8
+                  - generic [ref=e884]: $16
+                  - generic [ref=e886]: $24
+                  - generic [ref=e888]: $32
+          - generic [ref=e889]:
+            - generic [ref=e892]:
+              - generic [ref=e893]:
+                - heading "Cart Drawer Performance" [level=3] [ref=e894]
+                - paragraph [ref=e895]: Revenue and upsell contribution by day
+              - application [ref=e900]:
+                - generic [ref=e939]:
+                  - generic [ref=e940]:
+                    - generic [ref=e942]: Mon
+                    - generic [ref=e944]: Tue
+                    - generic [ref=e946]: Wed
+                    - generic [ref=e948]: Thu
+                    - generic [ref=e950]: Fri
+                    - generic [ref=e952]: Sat
+                    - generic [ref=e954]: Sun
+                  - generic [ref=e955]:
+                    - generic [ref=e957]: $0
+                    - generic [ref=e959]: $2k
+                    - generic [ref=e961]: $4k
+                    - generic [ref=e963]: $6k
+                    - generic [ref=e965]: $8k
+            - generic [ref=e968]:
+              - generic [ref=e969]:
+                - heading "Coupon Conversions" [level=3] [ref=e970]
+                - paragraph [ref=e971]: Daily coupon applications and click activity
+              - application [ref=e976]:
+                - generic [ref=e1015]:
+                  - generic [ref=e1016]:
+                    - generic [ref=e1018]: Mon
+                    - generic [ref=e1020]: Tue
+                    - generic [ref=e1022]: Wed
+                    - generic [ref=e1024]: Thu
+                    - generic [ref=e1026]: Fri
+                    - generic [ref=e1028]: Sat
+                    - generic [ref=e1030]: Sun
+                  - generic [ref=e1031]:
+                    - generic [ref=e1033]: "0"
+                    - generic [ref=e1035]: "35"
+                    - generic [ref=e1037]: "70"
+                    - generic [ref=e1039]: "105"
+                    - generic [ref=e1041]: "140"
+    - button "Open Brix" [ref=e276] [cursor=pointer]:
+      - img [ref=e277]
+  - generic [ref=e460]: "0"

@@ -20,9 +20,9 @@ import {
   Modal,
   ColorPicker,
   Popover,
-  Icon,
   Text,
   Tooltip,
+  Spinner,
 } from '@shopify/polaris';
 import {
   EditIcon,
@@ -37,8 +37,13 @@ import { useAppBridge } from '@shopify/app-bridge-react';
 import { authenticate } from '../shopify.server';
 import { CdoPreviewBar } from '../components/CdoPreviewBar';
 import { BuilderSidebar } from '../components/customization/BuilderSidebar';
+import { BuilderActionBar } from '../components/customization/BuilderActionBar';
+import { paletteToPatch } from '../components/customization/ThemePresets';
+import { ValidationPanel } from '../components/customization/ValidationPanel';
+import { TemplatePreviewThumb } from '../components/customization/TemplatePreviewThumb';
 import { getDb, sendToPhp } from '../utils/api-helpers';
 import prisma from '../db.server';
+import BrixBar from '../components/ai-agent/BrixBar';
 
 export const action = async ({ request }) => {
   if (request.method !== 'POST') {
@@ -1160,8 +1165,6 @@ const DEMO_PRODUCTS = [
 ];
 
 const DEFAULT_COMBO_CONFIG = {
-  show_tab_all: true,
-  grid_layout_type: 'grid',
   show_nav_arrows: true,
   enable_touch_swipe: true,
   swipe_sensitivity: 5,
@@ -1174,8 +1177,6 @@ const DEFAULT_COMBO_CONFIG = {
   arrow_position: 'inside',
   scrollbar_color: '#dddddd',
   scrollbar_thickness: 4,
-  desktop_columns: 4,
-  mobile_columns: 2,
   layout: 'layout1', // default layout
   product_add_btn_text: 'Add',
   product_add_btn_color: '#000',
@@ -1198,8 +1199,6 @@ const DEFAULT_COMBO_CONFIG = {
   show_buy_btn: true,
   // New UI Settings
   show_progress_bar: true,
-  enable_product_hover: false,
-  product_hover_mode: 'second_image',
   progress_bar_color: '#000000',
   selection_highlight_color: '#000000',
   show_selection_tick: true,
@@ -1238,29 +1237,16 @@ const DEFAULT_COMBO_CONFIG = {
   container_padding_left_desktop: 24,
   container_padding_left_mobile: 12,
 
-  // Grid/Layout Spacing
-  products_gap: 16,
-  products_gap_mobile: 10,
-  grid_width: 100,
-
   // Title Container Spacing
-  title_container_padding_top: 0,
   title_container_padding_top_mobile: 0,
-  title_container_padding_bottom: 0,
   title_container_padding_bottom_mobile: 0,
-  title_container_margin_top: 0,
   title_container_margin_top_mobile: 0,
-  title_container_margin_bottom: 12,
   title_container_margin_bottom_mobile: 8,
 
   // Description Container Spacing
-  description_container_padding_top: 0,
   description_container_padding_top_mobile: 0,
-  description_container_padding_bottom: 0,
   description_container_padding_bottom_mobile: 0,
-  description_container_margin_top: 0,
   description_container_margin_top_mobile: 0,
-  description_container_margin_bottom: 20,
   description_container_margin_bottom_mobile: 16,
   show_banner: true, // show banner by default
   banner_image_url: '',
@@ -1289,7 +1275,7 @@ const DEFAULT_COMBO_CONFIG = {
   preview_bar_full_width: true,
   preview_bar_padding_top: 16,
   preview_item_color: '#000',
-  max_selections: 3,
+  max_selections: 1,
   max_products: 5,
   preview_bar_padding_bottom: 16,
   show_preview_bar: true,
@@ -1383,10 +1369,6 @@ const DEFAULT_COMBO_CONFIG = {
   progress_text: '',
   discount_threshold: 5,
   // Product Card Typography
-  product_title_size_desktop: 15,
-  product_title_size_mobile: 13,
-  product_price_size_desktop: 15,
-  product_price_size_mobile: 13,
   product_card_padding: 10,
   products_gap: 12,
   // Layout 3 defaults
@@ -1482,6 +1464,7 @@ const LAYOUT_MAP = {
 const TEMPLATE_CATALOGUE = [
   {
     id: 'combo_main',
+    previewKind: 'steps',
     title: 'The Guided Architect',
     description:
       'Customers build their combo step by step — each step locked to one collection.',
@@ -1506,6 +1489,7 @@ const TEMPLATE_CATALOGUE = [
   },
   {
     id: 'combo_design_two',
+    previewKind: 'tabs',
     title: 'The Velocity Stream',
     description:
       'Products from multiple collections under switchable tabs — no fixed step order.',
@@ -1530,6 +1514,7 @@ const TEMPLATE_CATALOGUE = [
   },
   {
     id: 'combo_design_four',
+    previewKind: 'grid',
     title: 'The Editorial Split',
     description:
       'One collection, one hero banner, one grid — no tabs, no steps.',
@@ -1553,6 +1538,15 @@ const TEMPLATE_CATALOGUE = [
     ],
   },
 ];
+
+// Accordion helper: collapse every section, optionally leaving one open.
+// Used to enforce a single-open accordion in the builder sidebar.
+function onlyOpen(prev, key) {
+  const next = {};
+  for (const k of Object.keys(prev)) next[k] = false;
+  if (key) next[key] = true;
+  return next;
+}
 
 export default function Customize() {
   const shopify = useAppBridge();
@@ -1624,7 +1618,16 @@ export default function Customize() {
         return;
       }
 
-      navigate('/app/bundles/templates');
+      const newId = saveFetcher.data.id;
+      const isNewTemplate = !initialTemplate || String(initialTemplate.id) !== String(newId);
+      if (newId && isNewTemplate) {
+        // First save of a new template: enter its editor so autosave kicks in.
+        navigate(`/app/bundles/customize?templateId=${newId}`, { replace: true });
+      } else {
+        // Existing template saved in place: confirm without leaving the builder.
+        savedSnapshotRef.current = JSON.stringify({ c: configRef.current, t: saveTitle });
+        setSaveStatus('saved');
+      }
     } else if (saveFetcher.data?.error) {
       if (saveFetcher.data?.pageHandleConflict) {
         // Re-open the save modal, switch to existing page tab, show the error
@@ -1632,12 +1635,14 @@ export default function Customize() {
         setPageError(saveFetcher.data.error);
         setSaveModalOpen(true);
       } else {
+        setSaveStatus('error');
         shopify.toast.show(`Failed to save: ${saveFetcher.data.error}`, {
           isError: true,
         });
       }
     }
-  }, [saveFetcher.data, shopify, navigate]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [saveFetcher.data, shopify, navigate, initialTemplate]);
 
   const [config, setConfig] = useState(() => ({
     ...DEFAULT_COMBO_CONFIG,
@@ -1663,9 +1668,20 @@ export default function Customize() {
     initialTemplate?.page_id || ''
   );
   const [titleError, setTitleError] = useState('');
+  const [renameOpen, setRenameOpen] = useState(false);
   const [pageError, setPageError] = useState('');
   const [isActive, setIsActive] = useState(initialTemplate?.active || false);
   const [initTemplateId, setInitTemplateId] = useState(initialTemplate?.id);
+  // Autosave: 'saved' | 'unsaved' | 'saving' | 'error' | null (new/unsaved template)
+  const [saveStatus, setSaveStatus] = useState(initialTemplate?.id ? 'saved' : null);
+  const autoSaveFetcher = useFetcher();
+  const autoSaveTimer = useRef(null);
+  const savedSnapshotRef = useRef(null);
+  // AI full-bundle generator
+  const [aiBundleOpen, setAiBundleOpen] = useState(false);
+  const [aiPrompt, setAiPrompt] = useState('');
+  const [aiBundleLoading, setAiBundleLoading] = useState(false);
+  const [aiError, setAiError] = useState('');
 
   useEffect(() => {
     if (initialTemplate) {
@@ -1680,6 +1696,10 @@ export default function Customize() {
         setPickedLayout(initialTemplate.config?.layout || 'layout1');
         // Reset any context-specific state if needed
         fetchedHandlesRef.current.clear();
+        historyPast.current = [];
+        historyFuture.current = [];
+        savedSnapshotRef.current = null;
+        setSaveStatus('saved');
       }
     } else {
       // Reset if we go back to "new" mode
@@ -1689,6 +1709,8 @@ export default function Customize() {
         setSaveTitle('Untitled Template');
         setIsActive(false);
         setPickedLayout(null);
+        historyPast.current = [];
+        historyFuture.current = [];
       }
     }
   }, [initialTemplate, initTemplateId]);
@@ -1736,6 +1758,7 @@ export default function Customize() {
     content: false,
     products: false,
     productCard: false,
+    collectionTabsStyles: false,
     variants: false,
     previewBar: false,
     discount: false,
@@ -1744,13 +1767,12 @@ export default function Customize() {
     customCss: false,
     stickyCheckoutBtn: false,
     buttons: false,
+    layout3Pricing: false,
   });
 
+  // Single-open accordion: opening a section collapses all the others.
   const toggleSection = (sectionKey) => {
-    setExpandedSections((prev) => ({
-      ...prev,
-      [sectionKey]: !prev[sectionKey],
-    }));
+    setExpandedSections((prev) => onlyOpen(prev, prev[sectionKey] ? null : sectionKey));
   };
 
   // Sync state if initialTemplate changes (e.g. when navigating between templates)
@@ -1872,29 +1894,37 @@ export default function Customize() {
     }
   }, [previewProductFetcher.state, previewProductFetcher.data]);
 
-  // Preview scaling logic with debouncing
+  // Preview scaling: the scale canvas (1280px) is scaled down to fit the real
+  // panel width. The panel only mounts after a template is chosen (same
+  // component as the picker), so we attach via a callback ref + ResizeObserver
+  // instead of an effect — that guarantees we measure the moment it mounts and
+  // stay in sync on every resize, so the preview always fills the column.
   const containerRef = useRef(null);
+  const resizeObsRef = useRef(null);
   const [containerWidth, setContainerWidth] = useState(600);
 
+  const measurePreview = useCallback(() => {
+    const el = containerRef.current;
+    if (el && el.offsetWidth > 0) setContainerWidth(el.offsetWidth);
+  }, []);
+
+  const setPreviewPanelRef = useCallback((node) => {
+    if (resizeObsRef.current) { resizeObsRef.current.disconnect(); resizeObsRef.current = null; }
+    containerRef.current = node;
+    if (node) {
+      measurePreview();
+      if (typeof ResizeObserver !== 'undefined') {
+        resizeObsRef.current = new ResizeObserver(() => measurePreview());
+        resizeObsRef.current.observe(node);
+      }
+    }
+  }, [measurePreview]);
+
   useEffect(() => {
-    let resizeTimeout = null;
-    const updateWidth = () => {
-      if (resizeTimeout) clearTimeout(resizeTimeout);
-      resizeTimeout = setTimeout(() => {
-        if (containerRef.current) {
-          setContainerWidth(containerRef.current.offsetWidth);
-        }
-      }, 150); // Debounce resize events
-    };
-    // Initial and listener
-    window.addEventListener('resize', updateWidth);
-    // Timeout to ensure layout is painted
-    const timer = setTimeout(updateWidth, 100);
-    return () => {
-      window.removeEventListener('resize', updateWidth);
-      clearTimeout(timer);
-    };
-  }, [previewDevice]);
+    measurePreview();
+    window.addEventListener('resize', measurePreview);
+    return () => window.removeEventListener('resize', measurePreview);
+  }, [measurePreview, previewDevice]);
 
   const previewBaseWidth =
     previewDevice === 'mobile'
@@ -2107,9 +2137,166 @@ export default function Customize() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [discountFetcher.data, shopify]);
 
-  const updateConfig = useCallback((key, value) => {
-    setConfig((prev) => ({ ...prev, [key]: value }));
+  // ---- Undo / redo history -------------------------------------------------
+  const configRef = useRef(config);
+  useEffect(() => { configRef.current = config; }, [config]);
+  const historyPast = useRef([]);
+  const historyFuture = useRef([]);
+  const lastEditRef = useRef({ key: null, time: 0 });
+  const [histVer, setHistVer] = useState(0);
+  const canUndo = histVer >= 0 && historyPast.current.length > 0;
+  const canRedo = histVer >= 0 && historyFuture.current.length > 0;
+
+  const resetHistory = useCallback(() => {
+    historyPast.current = [];
+    historyFuture.current = [];
+    lastEditRef.current = { key: null, time: 0 };
+    setHistVer((v) => v + 1);
   }, []);
+
+  // Records the pre-edit config. Consecutive edits to the same key within a
+  // short window are coalesced so undo reverts a whole field edit, not keystrokes.
+  const recordHistory = useCallback((key) => {
+    const now = Date.now();
+    const last = lastEditRef.current;
+    const coalesce = key != null && last.key === key && now - last.time < 800;
+    lastEditRef.current = { key, time: now };
+    if (coalesce) return;
+    historyPast.current.push(configRef.current);
+    if (historyPast.current.length > 60) historyPast.current.shift();
+    historyFuture.current = [];
+    setHistVer((v) => v + 1);
+  }, []);
+
+  const undo = useCallback(() => {
+    if (!historyPast.current.length) return;
+    historyFuture.current.push(configRef.current);
+    const prev = historyPast.current.pop();
+    lastEditRef.current = { key: null, time: 0 };
+    setConfig(prev);
+    setHistVer((v) => v + 1);
+  }, []);
+
+  const redo = useCallback(() => {
+    if (!historyFuture.current.length) return;
+    historyPast.current.push(configRef.current);
+    const next = historyFuture.current.pop();
+    lastEditRef.current = { key: null, time: 0 };
+    setConfig(next);
+    setHistVer((v) => v + 1);
+  }, []);
+
+  const updateConfig = useCallback((key, value) => {
+    recordHistory(key);
+    setConfig((prev) => ({ ...prev, [key]: value }));
+  }, [recordHistory]);
+
+  // Applies a batch of keys as a single undo step (used by themes / presets).
+  const applyConfigPatch = useCallback((patch) => {
+    recordHistory(null);
+    setConfig((prev) => ({ ...prev, ...patch }));
+  }, [recordHistory]);
+
+  // ── Click-to-edit bridge: clicking a region in the preview opens the matching
+  // settings tab/section on the left (Shopify theme-editor style). ──
+  const handlePreviewEdit = useCallback((tab, section) => {
+    if (tab) setActiveCategory(tab);
+    if (section) setExpandedSections((prev) => onlyOpen(prev, section));
+    setTimeout(() => {
+      const content = document.querySelector('.cst-sidebar-content');
+      if (content) content.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 60);
+  }, []);
+
+  // Inline text editing from the preview writes straight back into config.
+  const handleInlineEdit = useCallback((key, value) => {
+    updateConfig(key, String(value ?? '').trim());
+  }, [updateConfig]);
+
+  // Keyboard shortcuts for undo / redo (ignored while typing in form fields)
+  useEffect(() => {
+    const handler = (e) => {
+      const mod = e.metaKey || e.ctrlKey;
+      if (!mod || e.key.toLowerCase() !== 'z') return;
+      const tag = (e.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable) {
+        return;
+      }
+      e.preventDefault();
+      if (e.shiftKey) redo();
+      else undo();
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, [undo, redo]);
+
+  // ---- Autosave ------------------------------------------------------------
+  // Silently persist the current design without opening the save modal,
+  // creating pages, or navigating away. Only runs for already-saved templates.
+  const silentSave = useCallback(() => {
+    if (!initialTemplate?.id) return;
+    const body = {
+      shop_domain: shop,
+      id: initialTemplate.id,
+      name: saveTitle,
+      template_type: config.layout || 'grid',
+      status: 'active',
+      is_active: isActive ? 1 : 0,
+      customization_data: JSON.stringify(config),
+      publishParams: null,
+    };
+    const fd = new FormData();
+    fd.append('body', JSON.stringify(body));
+    setSaveStatus('saving');
+    autoSaveFetcher.submit(fd, { method: 'POST', action: '/api/bundle-templates' });
+  }, [initialTemplate, shop, saveTitle, config, isActive, autoSaveFetcher]);
+
+  // Detect unsaved changes by comparing against the last saved snapshot.
+  useEffect(() => {
+    if (!initialTemplate?.id) { setSaveStatus(null); return; }
+    const snap = JSON.stringify({ c: config, t: saveTitle });
+    if (savedSnapshotRef.current == null) {
+      savedSnapshotRef.current = snap;
+      setSaveStatus('saved');
+      return;
+    }
+    if (snap === savedSnapshotRef.current) {
+      setSaveStatus((prev) => (prev === 'saving' ? 'saving' : 'saved'));
+    } else {
+      setSaveStatus((prev) => (prev === 'saving' ? 'saving' : 'unsaved'));
+    }
+  }, [config, saveTitle, initialTemplate]);
+
+  // Debounced trigger: autosave 1.4s after the last change.
+  useEffect(() => {
+    if (saveStatus !== 'unsaved') return;
+    if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
+    autoSaveTimer.current = setTimeout(() => { silentSave(); }, 1400);
+    return () => { if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current); };
+  }, [saveStatus, silentSave]);
+
+  // Reflect autosave result.
+  useEffect(() => {
+    if (autoSaveFetcher.state !== 'idle') return;
+    if (autoSaveFetcher.data?.success) {
+      savedSnapshotRef.current = JSON.stringify({ c: configRef.current, t: saveTitle });
+      setSaveStatus('saved');
+    } else if (autoSaveFetcher.data?.error) {
+      setSaveStatus('error');
+    }
+  }, [autoSaveFetcher.state, autoSaveFetcher.data, saveTitle]);
+
+  // Warn before leaving with unsaved changes.
+  useEffect(() => {
+    const beforeUnload = (e) => {
+      if (saveStatus === 'unsaved' || saveStatus === 'saving') {
+        e.preventDefault();
+        e.returnValue = '';
+      }
+    };
+    window.addEventListener('beforeunload', beforeUnload);
+    return () => window.removeEventListener('beforeunload', beforeUnload);
+  }, [saveStatus]);
 
   const generateAiSuggestion = useCallback(
     async (requestedTarget) => {
@@ -2352,8 +2539,9 @@ export default function Customize() {
   );
 
   const updateBoth = useCallback((keyA, keyB, value) => {
+    recordHistory(keyA);
     setConfig((prev) => ({ ...prev, [keyA]: value, [keyB]: value }));
-  }, []);
+  }, [recordHistory]);
 
   const confirmSaveTemplate = async () => {
     const templateTitle = (saveTitle || '').trim();
@@ -2397,7 +2585,7 @@ export default function Customize() {
       }
       if (Object.keys(newStepErrors).length > 0) {
         setStepErrors(newStepErrors);
-        setExpandedSections((prev) => ({ ...prev, general: true }));
+        setExpandedSections((prev) => onlyOpen(prev, 'general'));
         setSaveModalOpen(false);
         shopify.toast.show('Please select a collection for each step', {
           isError: true,
@@ -2499,6 +2687,208 @@ export default function Customize() {
       action: '/api/bundle-templates',
     });
   };
+
+  // Collect blocking validation issues for the current layout.
+  const validationIssues = useMemo(() => {
+    const issues = [];
+    if (!String(saveTitle || '').trim()) {
+      issues.push({ id: 'title', message: 'Template needs a name.', section: 'general' });
+    }
+    if (config.layout === 'layout1') {
+      const numSteps = Number(config.max_selections || 3);
+      for (let i = 1; i <= numSteps; i++) {
+        if (!config[`step_${i}_collection`]) {
+          issues.push({ id: `step_${i}`, message: `Step ${i} has no collection selected.`, section: 'general', selector: `[data-step="${i}"]` });
+        }
+      }
+      const maxProducts = Number(config.max_products || 5);
+      let sum = 0, all = true;
+      for (let i = 1; i <= numSteps; i++) {
+        const lim = config[`step_${i}_limit`];
+        if (lim === '' || lim == null) { all = false; break; }
+        sum += Number(lim);
+      }
+      if (all && maxProducts > sum) {
+        issues.push({ id: 'maxprod', message: `Max products (${maxProducts}) exceeds the total step limits (${sum}).`, section: 'general' });
+      }
+    }
+    if (config.layout === 'layout2') {
+      const tabs = Number(config.tab_count || 4);
+      let any = false;
+      for (let i = 1; i <= tabs; i++) if (config[`col_${i}`]) any = true;
+      if (!any) issues.push({ id: 'tabs', message: 'No collections selected for any tab.', section: 'general' });
+    }
+    if (config.layout === 'layout3' && !config.collection_handle) {
+      const cols = Number(config.col_count || 4);
+      let any = false;
+      for (let i = 1; i <= cols; i++) if (config[`col_${i}`]) any = true;
+      if (!any) issues.push({ id: 'cats', message: 'No category collections selected.', section: 'general' });
+    }
+    return issues;
+  }, [config, saveTitle]);
+
+  // Validate then open the Save modal (shared by title-bar + sticky bar).
+  const handleSaveClick = useCallback(() => {
+    if (config.layout === 'layout1') {
+      const numSteps = Number(config.max_selections || 3);
+      const newStepErrors = {};
+      for (let i = 1; i <= numSteps; i++) {
+        if (!config[`step_${i}_collection`]) {
+          newStepErrors[`step_${i}_collection`] = 'Please select a collection';
+        }
+      }
+      if (Object.keys(newStepErrors).length > 0) {
+        setStepErrors(newStepErrors);
+        setExpandedSections((prev) => onlyOpen(prev, 'general'));
+        shopify.toast.show('Please select a collection for each step', { isError: true });
+        return;
+      }
+      const maxProducts = Number(config.max_products || 5);
+      let stepLimitSum = 0, allStepsHaveLimits = true;
+      for (let i = 1; i <= numSteps; i++) {
+        const lim = config[`step_${i}_limit`];
+        if (lim === '' || lim == null) { allStepsHaveLimits = false; break; }
+        stepLimitSum += Number(lim);
+      }
+      if (allStepsHaveLimits && maxProducts > stepLimitSum) {
+        const errMsg = `Max products (${maxProducts}) exceeds total possible from step limits (${stepLimitSum}). Please adjust.`;
+        setMaxProductsError(errMsg);
+        setExpandedSections((prev) => onlyOpen(prev, 'general'));
+        shopify.toast.show(errMsg, { isError: true });
+        return;
+      }
+      setMaxProductsError('');
+    }
+    if (config.layout === 'layout3') {
+      const maxProducts = Number(config.max_products || 5);
+      let colLimitSum = 0, allColsHaveLimits = true;
+      for (let i = 1; i <= 4; i++) {
+        if (!config[`col_${i}`]) continue;
+        const lim = config[`col_${i}_limit`];
+        if (lim == null || lim === '') { allColsHaveLimits = false; break; }
+        colLimitSum += Number(lim);
+      }
+      if (allColsHaveLimits && colLimitSum > 0 && maxProducts > colLimitSum) {
+        const errMsg = `Max products (${maxProducts}) exceeds total possible from category limits (${colLimitSum}). Please adjust.`;
+        setMaxProductsError(errMsg);
+        setExpandedSections((prev) => onlyOpen(prev, 'general'));
+        shopify.toast.show(errMsg, { isError: true });
+        return;
+      }
+      setMaxProductsError('');
+    }
+    setSaveModalOpen(true);
+  }, [config, shopify]);
+
+  const handlePreview = useCallback(() => {
+    if (!initialTemplate?.id) {
+      shopify.toast.show('Save your template first to preview it.', { isError: true });
+      return;
+    }
+    window.open(`/preview/${initialTemplate.id}?shop=${encodeURIComponent(shop)}`, '_blank');
+  }, [initialTemplate, shop, shopify]);
+
+  const dupFetcher = useFetcher();
+  const handleDuplicate = useCallback(() => {
+    if (!initialTemplate?.id) {
+      shopify.toast.show('Save your template before duplicating.', { isError: true });
+      return;
+    }
+    const body = {
+      shop_domain: shop,
+      name: `${saveTitle} (Copy)`,
+      template_type: config.layout || 'grid',
+      status: 'active',
+      is_active: 0,
+      customization_data: JSON.stringify(config),
+      publishParams: null,
+    };
+    const fd = new FormData();
+    fd.append('body', JSON.stringify(body));
+    shopify.toast.show('Duplicating template…');
+    dupFetcher.submit(fd, { method: 'POST', action: '/api/bundle-templates' });
+  }, [initialTemplate, shop, saveTitle, config, dupFetcher, shopify]);
+
+  useEffect(() => {
+    if (dupFetcher.state === 'idle' && dupFetcher.data?.success && dupFetcher.data?.id) {
+      shopify.toast.show('Template duplicated');
+      navigate(`/app/bundles/customize?templateId=${dupFetcher.data.id}`);
+    } else if (dupFetcher.state === 'idle' && dupFetcher.data?.error) {
+      shopify.toast.show(`Duplicate failed: ${dupFetcher.data.error}`, { isError: true });
+    }
+  }, [dupFetcher.state, dupFetcher.data, navigate, shopify]);
+
+  // Guard the back arrow against losing unsaved work.
+  const handleBackNavigation = useCallback(() => {
+    const dirty =
+      saveStatus === 'unsaved' ||
+      saveStatus === 'saving' ||
+      (saveStatus == null && historyPast.current.length > 0);
+    if (dirty && !window.confirm('You have unsaved changes. Leave without saving?')) {
+      return;
+    }
+    navigate('/app/bundles', { replace: true });
+  }, [saveStatus, navigate]);
+
+  // AI: design a whole bundle from a one-line prompt.
+  const handleAiGenerate = useCallback(async () => {
+    const prompt = aiPrompt.trim();
+    if (!prompt) { setAiError('Please describe the bundle you want first.'); return; }
+    setAiError('');
+    setAiBundleLoading(true);
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
+    try {
+      const res = await fetch('/api/suggestions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
+        body: JSON.stringify({
+          target: 'full_bundle',
+          prompt,
+          availableCollections: (collections || []).map((c) => ({ title: c.title, handle: c.handle })),
+        }),
+      });
+      const payload = await res.json().catch(() => ({}));
+      if (!res.ok || !payload?.success) throw new Error(payload?.error || 'AI could not generate a bundle.');
+      const d = payload.data;
+
+      const patch = {
+        layout: d.layout,
+        collection_title: d.title || config.collection_title,
+        collection_description: d.description || config.collection_description,
+        ...paletteToPatch({
+          primary: d.primary, onPrimary: '#ffffff', accent: d.primary,
+          bg: '#ffffff', text: '#1a1a1a', muted: '#6b7280', radius: 10,
+        }),
+      };
+      const handles = d.collections || [];
+      if (d.layout === 'layout1') {
+        patch.max_selections = Math.max(1, handles.length || 3);
+        handles.forEach((h, i) => { patch[`step_${i + 1}_collection`] = h; });
+      } else if (d.layout === 'layout2') {
+        patch.tab_count = Math.max(1, handles.length || 4);
+        handles.forEach((h, i) => { patch[`col_${i + 1}`] = h; });
+      } else if (d.layout === 'layout3') {
+        if (handles[0]) patch.collection_handle = handles[0];
+        handles.forEach((h, i) => { patch[`col_${i + 1}`] = h; });
+      }
+
+      applyConfigPatch(patch);
+      setPickedLayout(d.layout);
+      setAiBundleOpen(false);
+      setAiPrompt('');
+      shopify.toast.show('AI designed your bundle ✨');
+    } catch (e) {
+      const msg = e.name === 'AbortError'
+        ? 'This took too long. Please try again.'
+        : (e.message || "Couldn't generate — try again or fill in the fields manually.");
+      setAiError(msg);
+    } finally {
+      clearTimeout(timeout);
+      setAiBundleLoading(false);
+    }
+  }, [aiPrompt, collections, config, applyConfigPatch, shopify]);
 
   const discountTypeOptions = [
     {
@@ -2704,7 +3094,7 @@ export default function Customize() {
         title="Customize Template"
         backAction={{
           content: 'Template Modules',
-          onAction: () => navigate('/app/bundles/templates', { replace: true }),
+          onAction: () => navigate('/app/bundles', { replace: true }),
         }}
       >
         {/* Header */}
@@ -2721,344 +3111,45 @@ export default function Customize() {
           </div>
         </div>
 
-        {/* Quick comparison strip */}
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(3, 1fr)',
-            gap: '12px',
-            marginBottom: '28px',
-            marginTop: '20px',
-            background: '#f6f8fa',
-            borderRadius: '12px',
-            padding: '16px 20px',
-            border: '1px solid #e8eaed',
-          }}
-        >
-          {[
-            {
-              label: 'The Guided Architect',
-              tag: 'Step-by-Step',
-              icon: '',
-              hint: 'Locked steps, one collection per step, progress bar discount',
-            },
-            {
-              label: 'The Velocity Stream',
-              tag: 'Tab Switcher',
-              icon: '',
-              hint: 'Free browsing across collection tabs, no step order enforced',
-            },
-            {
-              label: 'The Editorial Split',
-              tag: 'Simple Grid',
-              icon: '',
-              hint: 'One collection shown as a full grid, no tabs or steps',
-            },
-          ].map((row, i) => (
-            <div
-              key={i}
-              style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}
-            >
-              <div
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '8px',
-                  marginBottom: '4px',
-                }}
-              >
-                <span style={{ fontSize: '18px' }}>{row.icon}</span>
-                <span
-                  style={{
-                    fontWeight: '700',
-                    fontSize: '13px',
-                    color: '#111827',
-                  }}
-                >
-                  {row.label}
-                </span>
-              </div>
-              <span
-                style={{
-                  display: 'inline-block',
-                  background: '#e3f1df',
-                  color: '#1a7f45',
-                  padding: '2px 10px',
-                  borderRadius: '20px',
-                  fontSize: '11px',
-                  fontWeight: '600',
-                  marginBottom: '6px',
-                  width: 'fit-content',
-                }}
-              >
-                {row.tag}
-              </span>
-              <span
-                style={{ fontSize: '12px', color: '#555', lineHeight: '1.5' }}
-              >
-                {row.hint}
-              </span>
-            </div>
-          ))}
-        </div>
-
         <style>{`
-.template-picker-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px;margin-bottom:32px;max-width:1400px;align-items:stretch}
-.template-picker-grid>div{height:auto}
-@media(max-width:768px){.template-picker-grid{grid-template-columns:1fr;gap:12px}}
+.template-picker-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px;margin-bottom:32px;align-items:stretch}
+.tpl-pick-card{border:1px solid #ebeef0;border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:all .3s cubic-bezier(.25,.8,.25,1);box-shadow:0 4px 12px rgba(0,0,0,.03)}
+.tpl-pick-card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(0,0,0,.08);border-color:#d2d5d8}
+.tpl-pick-media{position:relative;border-bottom:1px solid #f0f2f4}
+.tpl-pick-badge{position:absolute;top:12px;right:12px;background:#e3f1df;color:#1a7f45;padding:4px 12px;border-radius:24px;font-size:12px;font-weight:600;letter-spacing:.3px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.tpl-pick-body{padding:16px;display:flex;flex-direction:column;gap:6px;flex-grow:1}
+.tpl-pick-desc{flex-grow:1}
+.tpl-pick-bestfor{font-size:12.5px;color:#666;font-weight:500;line-height:1.4}
+.tpl-pick-bestfor b{color:#111827;font-weight:700}
+@media(max-width:1024px){.template-picker-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.template-picker-grid{grid-template-columns:1fr;gap:14px}}
         `}</style>
         {/* Template cards */}
         <div className="template-picker-grid">
           {TEMPLATE_CATALOGUE.map((tpl) => (
-            <div
-              key={tpl.id}
-              style={{
-                border: '1px solid #ebeef0',
-                borderRadius: '16px',
-                overflow: 'hidden',
-                background: '#ffffff',
-                cursor: 'pointer',
-                display: 'flex',
-                flexDirection: 'column',
-                transition: 'all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1)',
-                boxShadow: '0 4px 12px rgba(0,0,0,0.03)',
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = 'translateY(-6px)';
-                e.currentTarget.style.boxShadow =
-                  '0 12px 28px rgba(0,0,0,0.08)';
-                e.currentTarget.style.borderColor = '#d2d5d8';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 4px 12px rgba(0,0,0,0.03)';
-                e.currentTarget.style.borderColor = '#ebeef0';
-              }}
-            >
-              {/* Preview image */}
-              <div
-                style={{
-                  position: 'relative',
-                  borderBottom: '1px solid #f0f2f4',
-                }}
-              >
-                <img
-                  src={tpl.img}
-                  alt={tpl.title}
-                  onError={(e) => {
-                    e.target.src = tpl.fallbackImg;
-                  }}
-                  style={{
-                    width: '100%',
-                    height: '280px',
-                    objectFit: 'contain',
-                    background: '#ffffff',
-                    display: 'block',
-                    transition: 'transform 0.5s ease',
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.transform = 'scale(1.02)';
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.transform = 'scale(1)';
-                  }}
-                />
-                <div
-                  style={{
-                    position: 'absolute',
-                    top: '16px',
-                    right: '16px',
-                    background: '#e3f1df',
-                    color: '#1a7f45',
-                    padding: '4px 12px',
-                    borderRadius: '24px',
-                    fontSize: '12px',
-                    fontWeight: '600',
-                    letterSpacing: '0.3px',
-                    boxShadow: '0 2px 8px rgba(0,0,0,0.05)',
-                  }}
-                >
-                  {tpl.badge}
-                </div>
+            <div key={tpl.id} className="tpl-pick-card">
+              {/* Preview */}
+              <div className="tpl-pick-media">
+                <TemplatePreviewThumb kind={tpl.previewKind} compact />
+                <div className="tpl-pick-badge">{tpl.badge}</div>
               </div>
 
-              {/* Card body */}
-              <div
-                style={{
-                  padding: '16px',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  flexGrow: 1,
-                }}
-              >
-                {/* Title */}
-                <div style={{ marginBottom: '8px' }}>
-                  <Text variant="headingLg" as="h3" fontWeight="bold">
-                    {tpl.title}
-                  </Text>
-                </div>
-
-                {/* Description */}
-                <div style={{ marginBottom: '10px' }}>
-                  <Text variant="bodyMd" tone="subdued">
+              {/* Info below */}
+              <div className="tpl-pick-body">
+                <Text variant="headingMd" as="h3" fontWeight="bold">
+                  {tpl.title}
+                </Text>
+                <div className="tpl-pick-desc">
+                  <Text variant="bodySm" tone="subdued">
                     {tpl.description}
                   </Text>
                 </div>
-
-                {/* How it works box */}
-                <div
-                  style={{
-                    background: '#f6f8fa',
-                    border: '1px solid #e8eaed',
-                    borderRadius: '8px',
-                    padding: '10px 12px',
-                    marginBottom: '12px',
-                  }}
-                >
-                  <div
-                    style={{
-                      fontSize: '11px',
-                      fontWeight: '700',
-                      textTransform: 'uppercase',
-                      letterSpacing: '0.6px',
-                      color: '#6c737a',
-                      marginBottom: '6px',
-                    }}
-                  >
-                    How it works
-                  </div>
-                  <div
-                    style={{
-                      fontSize: '13px',
-                      color: '#374151',
-                      lineHeight: '1.55',
-                    }}
-                  >
-                    {tpl.howItWorks}
-                  </div>
-                </div>
-
-                {/* Features list */}
-                <ul
-                  style={{
-                    margin: '0 0 12px',
-                    padding: '0',
-                    fontSize: '13px',
-                    color: '#333',
-                    lineHeight: '1.5',
-                    listStyle: 'none',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: '6px',
-                    flexGrow: 1,
-                  }}
-                >
-                  {tpl.features.map((f, i) => (
-                    <li
-                      key={i}
-                      style={{
-                        display: 'flex',
-                        alignItems: 'flex-start',
-                        gap: '8px',
-                      }}
-                    >
-                      <svg
-                        width="17"
-                        height="17"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="#008060"
-                        strokeWidth="2.5"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        style={{ flexShrink: 0, marginTop: '3px' }}
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span style={{ color: '#374151' }}>{f}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                {/* What makes it different */}
-                {tpl.differentiators && (
-                  <div
-                    style={{
-                      background: '#fffbeb',
-                      border: '1px solid #fde68a',
-                      borderRadius: '8px',
-                      padding: '8px 12px',
-                      marginBottom: '12px',
-                    }}
-                  >
-                    <div
-                      style={{
-                        fontSize: '11px',
-                        fontWeight: '700',
-                        textTransform: 'uppercase',
-                        letterSpacing: '0.6px',
-                        color: '#92400e',
-                        marginBottom: '6px',
-                      }}
-                    >
-                      What makes it different
-                    </div>
-                    <ul
-                      style={{
-                        margin: 0,
-                        padding: 0,
-                        listStyle: 'none',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: '4px',
-                      }}
-                    >
-                      {tpl.differentiators.map((d, i) => (
-                        <li
-                          key={i}
-                          style={{
-                            fontSize: '12.5px',
-                            color: '#78350f',
-                            display: 'flex',
-                            alignItems: 'flex-start',
-                            gap: '6px',
-                          }}
-                        >
-                          <span style={{ flexShrink: 0, marginTop: '2px' }}>
-                            →
-                          </span>
-                          <span>{d}</span>
-                        </li>
-                      ))}
-                    </ul>
+                {tpl.bestFor && (
+                  <div className="tpl-pick-bestfor">
+                    Best for: <b>{tpl.bestFor}</b>
                   </div>
                 )}
-
-                {/* Footer */}
-                <div
-                  style={{
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'stretch',
-                    gap: 8,
-                    paddingTop: '12px',
-                    borderTop: '1px solid #f0f2f4',
-                    marginTop: 'auto',
-                  }}
-                >
-                  <div
-                    style={{
-                      fontSize: '13px',
-                      color: '#666',
-                      fontWeight: '500',
-                      lineHeight: '1.4',
-                    }}
-                  >
-                    Best for:{' '}
-                    <span style={{ color: '#111827', fontWeight: '700' }}>
-                      {tpl.bestFor}
-                    </span>
-                  </div>
+                <div style={{ marginTop: 6 }}>
                   <Button
                     variant="primary"
                     fullWidth
@@ -3080,119 +3171,142 @@ export default function Customize() {
   // ── Full customisation editor ────────────────────────────────────────────
   return (
     <Page
+      fullWidth
       backAction={{
         content: 'Template Modules',
-        onAction: () => navigate('/app/bundles/templates', { replace: true }),
+        onAction: handleBackNavigation,
       }}
-      title="Customize Template"
+      title={saveTitle || 'Untitled Template'}
       titleMetadata={
         <div className="template-status-meta">
-          <div className="template-status-icon">
-            <Icon source={EditIcon} tone="base" />
-          </div>
-          <div
-            className="template-status-badge"
-            style={{
-              background: isActive ? '#eafff2' : '#f4f6f8',
-              color: isActive ? '#008060' : '#5c6ac4',
-              border: isActive ? '1px solid #008060' : '1px solid #5c6ac4',
-            }}
+          <Tooltip
+            content={
+              isActive
+                ? 'Live — this template is published to your store.'
+                : 'Saved but not live yet. Click Activate to publish it to your store.'
+            }
           >
-            {isActive ? 'Active' : 'Draft'}
-          </div>
+            <div
+              className="template-status-badge"
+              style={{
+                background: isActive ? '#eafff2' : '#f4f6f8',
+                color: isActive ? '#008060' : '#5c6ac4',
+                border: isActive ? '1px solid #008060' : '1px solid #5c6ac4',
+                cursor: 'help',
+              }}
+            >
+              {isActive ? 'Active' : 'Draft'}
+            </div>
+          </Tooltip>
+          <Popover
+            active={renameOpen}
+            onClose={() => setRenameOpen(false)}
+            preferredAlignment="left"
+            activator={
+              <Tooltip content="Rename template">
+                <Button
+                  variant="tertiary"
+                  size="slim"
+                  icon={EditIcon}
+                  accessibilityLabel="Rename template"
+                  onClick={() => setRenameOpen((o) => !o)}
+                />
+              </Tooltip>
+            }
+          >
+            <div style={{ padding: 12, width: 280 }}>
+              <TextField
+                label="Template title"
+                value={saveTitle}
+                onChange={handleTitleChange}
+                autoComplete="off"
+                error={titleError}
+                helpText="The name of your saved template."
+              />
+            </div>
+          </Popover>
         </div>
       }
-      primaryAction={{
-        content: 'Save Template',
-        onAction: () => {
-          if (config.layout === 'layout1') {
-            const numSteps = Number(config.max_selections || 3);
-            const newStepErrors = {};
-            for (let i = 1; i <= numSteps; i++) {
-              if (!config[`step_${i}_collection`]) {
-                newStepErrors[`step_${i}_collection`] =
-                  'Please select a collection';
-              }
-            }
-            if (Object.keys(newStepErrors).length > 0) {
-              setStepErrors(newStepErrors);
-              setExpandedSections((prev) => ({ ...prev, general: true }));
-              shopify.toast.show('Please select a collection for each step', {
-                isError: true,
-              });
-              return;
-            }
-            // Validate max_products vs sum of step limits
-            const maxProducts = Number(config.max_products || 5);
-            let stepLimitSum = 0;
-            let allStepsHaveLimits = true;
-            for (let i = 1; i <= numSteps; i++) {
-              const lim = config[`step_${i}_limit`];
-              if (lim === '' || lim == null) {
-                allStepsHaveLimits = false;
-                break;
-              }
-              stepLimitSum += Number(lim);
-            }
-            if (allStepsHaveLimits && maxProducts > stepLimitSum) {
-              const errMsg = `Max products (${maxProducts}) exceeds total possible from step limits (${stepLimitSum}). Please adjust.`;
-              setMaxProductsError(errMsg);
-              setExpandedSections((prev) => ({ ...prev, general: true }));
-              shopify.toast.show(errMsg, { isError: true });
-              return;
-            }
-            setMaxProductsError('');
-          }
-          if (config.layout === 'layout3') {
-            const maxProducts = Number(config.max_products || 5);
-            let colLimitSum = 0;
-            let allColsHaveLimits = true;
-            for (let i = 1; i <= 4; i++) {
-              if (!config[`col_${i}`]) continue; // skip unconfigured categories
-              const lim = config[`col_${i}_limit`];
-              if (lim == null || lim === '') {
-                allColsHaveLimits = false;
-                break;
-              }
-              colLimitSum += Number(lim);
-            }
-            if (
-              allColsHaveLimits &&
-              colLimitSum > 0 &&
-              maxProducts > colLimitSum
-            ) {
-              const errMsg = `Max products (${maxProducts}) exceeds total possible from category limits (${colLimitSum}). Please adjust.`;
-              setMaxProductsError(errMsg);
-              setExpandedSections((prev) => ({ ...prev, general: true }));
-              shopify.toast.show(errMsg, { isError: true });
-              return;
-            }
-            setMaxProductsError('');
-          }
-          setSaveModalOpen(true);
-        },
-      }}
-      secondaryActions={[
-        ...(initialTemplate?.id
-          ? [{
-            content: 'Preview',
-            onAction: () => window.open(`/preview/${initialTemplate.id}?shop=${encodeURIComponent(shop)}`, '_blank'),
-            outline: true,
-          }]
-          : []),
-        {
-          content: isActive ? 'Deactivate' : 'Activate',
-          onAction: handleToggleActive,
-          outline: true,
-          primary: !isActive,
-        },
-        {
-          content: 'Reset to Default',
-          onAction: () => setResetModalOpen(true),
-        },
-      ]}
     >
       <div className="customize-top-gap"></div>
+      <BuilderActionBar
+        saveStatus={saveStatus}
+        isActive={isActive}
+        canUndo={canUndo}
+        canRedo={canRedo}
+        onUndo={undo}
+        onRedo={redo}
+        onSave={handleSaveClick}
+        onPreview={handlePreview}
+        onDuplicate={handleDuplicate}
+        onToggleActive={handleToggleActive}
+        onReset={() => setResetModalOpen(true)}
+        onAiGenerate={() => setAiBundleOpen(true)}
+        canPreview={!!initialTemplate?.id}
+        issueCount={validationIssues.length}
+      />
+      <BrixBar size="md" floating placeholder="Ask Brix to help with your bundle — layout, copy, colours, products…" />
+      {validationIssues.length > 0 && (
+        <ValidationPanel
+          issues={validationIssues}
+          onFix={(issue) => {
+            setActiveCategory(issue.section === 'general' ? 'layout' : 'advanced');
+            setExpandedSections((prev) => onlyOpen(prev, issue.section));
+            // Scroll the offending field into view and flash it.
+            setTimeout(() => {
+              const content = document.querySelector('.cst-sidebar-content');
+              const el = issue.selector ? document.querySelector(issue.selector) : null;
+              if (el && content) {
+                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                el.classList.add('cst-flash');
+                setTimeout(() => el.classList.remove('cst-flash'), 1400);
+              } else if (content) {
+                content.scrollTo({ top: 0, behavior: 'smooth' });
+              }
+            }, 120);
+          }}
+        />
+      )}
+      <Modal
+        open={aiBundleOpen}
+        onClose={() => { if (!aiBundleLoading) { setAiBundleOpen(false); setAiError(''); } }}
+        title="✨ Generate a bundle with AI"
+        primaryAction={{
+          content: aiBundleLoading ? 'Generating…' : 'Generate',
+          onAction: handleAiGenerate,
+          loading: aiBundleLoading,
+        }}
+        secondaryActions={[{ content: 'Cancel', onAction: () => setAiBundleOpen(false), disabled: aiBundleLoading }]}
+      >
+        <Modal.Section>
+          <FormLayout>
+            <Text as="p" tone="subdued" variant="bodySm">
+              Describe the bundle you want. AI will pick a layout, choose matching collections,
+              write the copy, and set a colour theme — you can fine-tune everything afterwards.
+            </Text>
+            <TextField
+              label="What's this bundle for?"
+              value={aiPrompt}
+              onChange={(v) => { setAiPrompt(v); if (aiError) setAiError(''); }}
+              multiline={3}
+              autoComplete="off"
+              disabled={aiBundleLoading}
+              placeholder="e.g. A skincare routine kit — cleanser, toner, moisturizer, with a fresh minimal look"
+            />
+            {aiBundleLoading && (
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                <Spinner size="small" />
+                <Text as="span" tone="subdued" variant="bodySm">Designing your bundle… this can take a few seconds.</Text>
+              </div>
+            )}
+            {aiError && (
+              <div style={{ background: '#fff1f0', border: '1px solid #ffd2cd', borderRadius: 8, padding: '10px 12px' }}>
+                <Text as="span" tone="critical" variant="bodySm">{aiError}</Text>
+              </div>
+            )}
+          </FormLayout>
+        </Modal.Section>
+      </Modal>
       <Modal
         open={saveModalOpen}
         onClose={() => setSaveModalOpen(false)}
@@ -3338,10 +3452,22 @@ export default function Customize() {
       </Modal>
 
       <style>{`
-.customize-layout-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr);gap:12px;align-items:start}
+.customize-layout-grid{display:grid;grid-template-columns:400px minmax(0,1fr);gap:16px;align-items:start}
 .customize-left-sticky{position:sticky;top:16px;z-index:10}
-@media(max-width:1280px){.customize-layout-grid{grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr)}}
-@media(max-width:768px){.customize-layout-grid{grid-template-columns:1fr;gap:12px}.customize-left-sticky{position:static;top:auto}}
+.cz-panel-col{order:1}
+.cz-preview-col{order:2}
+@media(max-width:1280px){.customize-layout-grid{grid-template-columns:380px minmax(0,1fr);gap:12px}}
+@media(max-width:768px){.customize-layout-grid{grid-template-columns:1fr;gap:12px}.customize-left-sticky{position:static;top:auto}.cz-panel-col,.cz-preview-col{order:0}}
+
+/* ── Click-to-edit: hover outline + selected highlight on preview regions ── */
+.cz-edit{position:relative;cursor:pointer;transition:outline-color .12s ease}
+.cz-edit:hover{outline:2px solid #5b8def;outline-offset:-2px;border-radius:4px}
+.cz-edit::after{content:attr(data-edit-label);position:absolute;top:0;left:0;transform:translateY(-100%);background:#1f6feb;color:#fff;font-size:10px;font-weight:700;letter-spacing:.3px;padding:2px 7px;border-radius:5px 5px 5px 0;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s ease;z-index:30}
+.cz-edit:hover::after{opacity:1}
+.cz-edit-selected{outline:2px solid #1f6feb !important;outline-offset:-2px;border-radius:4px}
+.cz-inline-edit{outline:none;cursor:text}
+.cz-inline-edit:hover{box-shadow:0 0 0 2px rgba(91,141,239,.35);border-radius:3px}
+.cz-inline-edit:focus{box-shadow:0 0 0 2px #1f6feb;border-radius:3px;background:rgba(31,111,235,.05)}
 
 .preview-stage{background:linear-gradient(180deg,#f8f9fb 0%,#f2f4f7 100%);border:1px solid #e3e6eb;border-radius:12px;padding:12px}
 .preview-scale-panel{width:100%;overflow:hidden}
@@ -3359,21 +3485,8 @@ export default function Customize() {
 .preview-viewport--mobile-classic{width:375px;height:667px;border:1px solid #d7dce4;border-radius:12px;box-shadow:0 8px 18px rgba(16,24,40,.1)}
       `}</style>
       <div key={formKey} className="customize-layout-grid">
-        <div>
+        <div className="cz-preview-col">
           <div className="customize-left-sticky">
-            <Card sectioned>
-              <FormLayout>
-                <TextField
-                  label="Template Title"
-                  value={saveTitle}
-                  onChange={handleTitleChange}
-                  autoComplete="off"
-                  helpText="This is the name of your saved template."
-                  error={titleError}
-                />
-              </FormLayout>
-            </Card>
-            <div className="customize-section-gap"></div>
             <Card sectioned>
               <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', paddingBottom: '12px' }}>
                 <ButtonGroup segmented>
@@ -3398,7 +3511,7 @@ export default function Customize() {
               <div className={`preview-stage preview-stage--${previewDevice}`}>
                 {previewDevice === 'desktop' ? (
                   <div
-                    ref={containerRef}
+                    ref={setPreviewPanelRef}
                     className="preview-scale-panel"
                     style={scaledPanelStyle}
                   >
@@ -3434,6 +3547,8 @@ export default function Customize() {
                           setSelectedVariants={setSelectedVariants}
                           allStepProducts={allStepProducts}
                           setAllStepProducts={setAllStepProducts}
+                          onEdit={handlePreviewEdit}
+                          onInlineEdit={handleInlineEdit}
                         />
                         {config.custom_css && (
                           <style
@@ -3465,6 +3580,8 @@ export default function Customize() {
                       setSelectedVariants={setSelectedVariants}
                       allStepProducts={allStepProducts}
                       setAllStepProducts={setAllStepProducts}
+                      onEdit={handlePreviewEdit}
+                      onInlineEdit={handleInlineEdit}
                     />
                     {config.custom_css && (
                       <style
@@ -3480,6 +3597,7 @@ export default function Customize() {
           </div>
         </div>
 
+        <div className="cz-panel-col customize-left-sticky">
         <BuilderSidebar
           config={config}
           activeCategory={activeCategory}
@@ -3502,7 +3620,15 @@ export default function Customize() {
           ColorPickerField={ColorPickerField}
           setPreviewDevice={setPreviewDevice}
           localActiveDiscounts={localActiveDiscounts}
+          applyConfigPatch={applyConfigPatch}
+          openSection={(key) => setExpandedSections((prev) => onlyOpen(prev, key))}
+          setAllSections={(val) =>
+            setExpandedSections((prev) =>
+              Object.keys(prev).reduce((acc, k) => ((acc[k] = val), acc), {})
+            )
+          }
         />
+        </div>
       </div>
 
       {/* Discount Type Modal (Level 1) */}
@@ -4202,6 +4328,8 @@ function ComboPreview({
   allStepProducts = {},
   setAllStepProducts = () => { },
   stepProductsLoading = false,
+  onEdit = () => { },
+  onInlineEdit = () => { },
 }) {
   const isMobile = device === 'mobile';
   const sliderRef = useRef(null);
@@ -4512,17 +4640,29 @@ function ComboPreview({
             margin: '0 auto',
             height: finalBannerHeight,
             overflow: 'hidden',
+            background: bannerUrl ? 'none' : 'linear-gradient(135deg,#f1f2f3 0%,#e8e9eb 100%)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
           }}
         >
-          <img
-            src={bannerImage}
-            alt="Banner"
-            style={{
-              width: '100%',
-              height: config.banner_fit_mode === 'adapt' ? 'auto' : '100%',
-              objectFit: bannerObjectFit,
-            }}
-          />
+          {bannerUrl ? (
+            <img
+              src={bannerUrl}
+              alt="Banner"
+              style={{
+                width: '100%',
+                height: config.banner_fit_mode === 'adapt' ? 'auto' : '100%',
+                objectFit: bannerObjectFit,
+              }}
+            />
+          ) : (
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#b0b3b8" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <path d="M21 15l-5-5L5 21" />
+            </svg>
+          )}
         </div>
       );
     }
@@ -4534,7 +4674,7 @@ function ComboPreview({
             ? `calc(100% + ${paddingLeft + paddingRight}px)`
             : `${bannerWidth}%`,
           height: finalBannerHeight,
-          background: bannerUrl ? 'none' : '#e0e0e0',
+          background: bannerUrl ? 'none' : 'linear-gradient(135deg, #e8eaf6 0%, #ede7f6 100%)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
@@ -4542,6 +4682,8 @@ function ComboPreview({
           paddingBottom: config.banner_padding_bottom,
           margin: config.banner_full_width ? `0 -${paddingLeft}px` : '0 auto',
           overflow: 'hidden',
+          border: bannerUrl ? 'none' : '2px dashed #c5cae9',
+          borderRadius: bannerUrl ? 0 : 8,
         }}
       >
         {bannerUrl ? (
@@ -4556,7 +4698,11 @@ function ComboPreview({
             }}
           />
         ) : (
-          <span style={{ color: '#999' }}>Banner Image</span>
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#b0b3b8" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <circle cx="8.5" cy="8.5" r="1.5" />
+            <path d="M21 15l-5-5L5 21" />
+          </svg>
         )}
       </div>
     );
@@ -5180,6 +5326,7 @@ function ComboPreview({
       totalPrice={totalPrice}
       finalPrice={finalPrice}
       isMobile={isMobile}
+      onEdit={onEdit}
     />
   );
 
@@ -5962,6 +6109,15 @@ function ComboPreview({
         </div>
       </div>
     );
+  };
+
+  // Maps each shared render-function name → the edit panel it should open on click.
+  const SECTION_EDIT_MAP = {
+    renderBanner:           { tab: 'layout',   section: 'banner',      label: 'Edit banner' },
+    renderProgressBar:      { tab: 'advanced', section: 'progressBar', label: 'Edit progress bar' },
+    renderTitleDescription: { tab: 'style',    section: 'content',     label: 'Edit title & description' },
+    renderTabs:             { tab: 'layout',   section: 'general',     label: 'Edit tabs & collections' },
+    renderProductsGrid:     { tab: 'layout',   section: 'general',     label: 'Edit products' },
   };
 
   let sectionOrder;
@@ -6776,6 +6932,9 @@ function ComboPreview({
         {/* Top Progress Bar */}
         {config.show_progress_bar && (
           <div
+            className="cz-edit"
+            data-edit-label="Edit progress bar"
+            onClick={() => onEdit('advanced', 'progressBar')}
             style={{
               background: '#fff',
               padding: '20px',
@@ -6906,6 +7065,9 @@ function ComboPreview({
         {/* Banner Image */}
         {config.show_banner !== false && (
           <div
+            className="cz-edit"
+            data-edit-label="Edit banner"
+            onClick={() => onEdit('layout', 'banner')}
             style={{
               width: config.banner_full_width
                 ? 'calc(100% + 40px)'
@@ -6938,7 +7100,11 @@ function ComboPreview({
                 }}
               />
             ) : (
-              <span style={{ color: '#999' }}>Banner Image Placeholder</span>
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#b0b3b8" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
             )}
           </div>
         )}
@@ -6961,6 +7127,13 @@ function ComboPreview({
               }}
             >
               <h1
+                contentEditable
+                suppressContentEditableWarning
+                className="cz-inline-edit"
+                title="Click to edit text"
+                onFocus={() => onEdit('style', 'content')}
+                onBlur={(e) => onInlineEdit('collection_title', e.currentTarget.textContent)}
+                onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); e.currentTarget.blur(); } }}
                 style={{
                   margin: 0,
                   fontSize: `${headingSize}px`,
@@ -6987,6 +7160,13 @@ function ComboPreview({
               }}
             >
               <p
+                contentEditable
+                suppressContentEditableWarning
+                className="cz-inline-edit"
+                title="Click to edit text"
+                onFocus={() => onEdit('style', 'content')}
+                onBlur={(e) => onInlineEdit('collection_description', e.currentTarget.textContent)}
+                onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); e.currentTarget.blur(); } }}
                 style={{
                   margin: 0,
                   fontSize: `${descriptionSize}px`,
@@ -7003,7 +7183,12 @@ function ComboPreview({
         )}
 
         {/* Collections / Steps */}
-        <div style={{ padding: '20px', flex: 1 }}>
+        <div
+          className="cz-edit"
+          data-edit-label="Edit collections"
+          onClick={(e) => { if (e.target === e.currentTarget || !e.target.closest('button, input, [role=button]')) onEdit('layout', 'general'); }}
+          style={{ padding: '20px', flex: 1 }}
+        >
           {activeSteps.map((step, index) => {
             const stepTitle =
               config[`step_${step}_title`] || `Category ${step}`;
@@ -7301,7 +7486,21 @@ function ComboPreview({
         }}
       >
         <style>{previewStyles}</style>
-        {sectionOrder.map((Section, idx) => Section())}
+        {sectionOrder.map((SectionFn, idx) => {
+          const editInfo = SECTION_EDIT_MAP[SectionFn.name];
+          const content = SectionFn();
+          if (!editInfo) return <div key={idx}>{content}</div>;
+          return (
+            <div
+              key={idx}
+              className="cz-edit"
+              data-edit-label={editInfo.label}
+              onClick={() => onEdit(editInfo.tab, editInfo.section)}
+            >
+              {content}
+            </div>
+          );
+        })}
         {renderGlobalStickyBar()}
         {renderPreviewBar()}
       </div>

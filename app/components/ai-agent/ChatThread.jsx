@@ -196,7 +196,7 @@ export default function ChatThread({
           <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="#FF6B00" strokeWidth="1.5"><path d="M7 2l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z" /></svg>
         </div>
         <div>
-          <div style={{ fontSize: 15, fontWeight: 600, color: "#1A1A1A" }}>Cart Ninja AI</div>
+          <div style={{ fontSize: 15, fontWeight: 600, color: "#1A1A1A" }}>Brix AI</div>
           <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 12, color: "#059669" }}>
             <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#10B981", display: "inline-block" }} />
             Connected
@@ -213,7 +213,7 @@ export default function ChatThread({
                 <path d="M12 2l2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4z" />
               </svg>
             </div>
-            <h3 style={{ fontSize: 22, fontWeight: 700, color: "#1A1A1A", margin: "0 0 8px" }}>Hi, I'm Cart Ninja AI</h3>
+            <h3 style={{ fontSize: 22, fontWeight: 700, color: "#1A1A1A", margin: "0 0 8px" }}>Hi, I&apos;m Brix AI</h3>
             <p style={{ fontSize: 14, color: "#6B6B6B", lineHeight: 1.7, margin: "0 0 24px", maxWidth: 480 }}>
               I can help you configure your cart, increase sales, and optimize your store.
             </p>

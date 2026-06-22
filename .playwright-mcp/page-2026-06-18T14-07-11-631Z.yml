@@ -1,0 +1,141 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: HomeAnalyticsCart EditorFrequently Bought TogetherCoupon BannerCoupon CreatorBuild a Combo [Beta]PlansAccount
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - status:
+        - paragraph [ref=e6]: Home. This page is ready
+      - heading "Home" [level=1] [ref=e11]
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - heading "Store Performance" [level=2] [ref=e17]
+            - paragraph [ref=e19]: Cart drawer revenue over the last 7 days.
+          - button "View Details →" [ref=e20] [cursor=pointer]
+        - generic [ref=e21]:
+          - paragraph [ref=e24]: Loading revenue trend…
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - paragraph [ref=e27]: Avg. Order Value
+              - paragraph [ref=e29]: $0.00
+              - paragraph [ref=e30]: Last 7 days
+            - generic [ref=e31]:
+              - paragraph [ref=e32]: Revenue (7 days)
+              - paragraph [ref=e34]: $0.00
+              - paragraph [ref=e35]: Cart drawer
+            - generic [ref=e36]:
+              - paragraph [ref=e37]: Best Day
+              - paragraph [ref=e39]: —
+              - paragraph [ref=e40]: No revenue yet
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - heading "Build with Video Guide" [level=2] [ref=e44]
+            - paragraph [ref=e46]: Follow a quick walkthrough to set up Cart Ninja on your store
+          - generic [ref=e47] [cursor=pointer]:
+            - generic [ref=e48]:
+              - generic [ref=e49]: The
+              - generic [ref=e50]: CART NINJA
+            - generic [ref=e54]: Tutorial
+            - generic [ref=e55]: Click to play
+          - paragraph [ref=e57]: "Watch the setup flow: enable the embed, customize your cart, add upsells, and track revenue."
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - heading "App Status" [level=2] [ref=e61]
+            - generic [ref=e63]: Active
+            - paragraph [ref=e66]: App embed is live on your storefront. Manage activation from the Cart Editor.
+            - generic [ref=e67]:
+              - button "Manage in Cart Editor" [ref=e68] [cursor=pointer]
+              - button "Open Theme Editor" [ref=e69] [cursor=pointer]
+          - generic [ref=e70]:
+            - heading "Plan" [level=2] [ref=e72]
+            - generic [ref=e74]: Starter
+            - paragraph [ref=e76]: Upgrade to unlock unlimited upsells, advanced analytics, and priority support.
+            - generic [ref=e77]:
+              - generic [ref=e78]:
+                - generic [ref=e79]: ✓
+                - generic [ref=e80]: 3 active upsell rules
+              - generic [ref=e81]:
+                - generic [ref=e82]: ✓
+                - generic [ref=e83]: Basic analytics and reporting
+              - generic [ref=e84]:
+                - generic [ref=e85]: ✓
+                - generic [ref=e86]: Standard storefront support
+            - button "Upgrade Plan" [ref=e87] [cursor=pointer]
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - heading "Performance Overview (Today)" [level=2] [ref=e90]
+          - button "View Details →" [ref=e91] [cursor=pointer]
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - paragraph [ref=e94]: Total Cart Revenue
+            - paragraph [ref=e96]: $0.00
+            - paragraph [ref=e97]: Today
+          - generic [ref=e98]:
+            - paragraph [ref=e99]: Upsell Revenue
+            - paragraph [ref=e101]: $0.00
+            - paragraph [ref=e102]: Today
+          - generic [ref=e103]:
+            - paragraph [ref=e104]: Coupons Applied
+            - paragraph [ref=e106]: "0"
+            - paragraph [ref=e107]: Today
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - paragraph [ref=e110]: Checkout Clicks
+            - paragraph [ref=e112]: "0"
+            - paragraph [ref=e113]: Today
+          - generic [ref=e114]:
+            - paragraph [ref=e115]: Upsell Clicks
+            - paragraph [ref=e117]: "0"
+            - paragraph [ref=e118]: Today
+          - generic [ref=e119]:
+            - paragraph [ref=e120]: Coupon Clicks
+            - paragraph [ref=e122]: "0"
+            - paragraph [ref=e123]: Today
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - heading "Build It This Way" [level=2] [ref=e127]
+            - paragraph [ref=e129]: Follow these steps to launch your Cart Ninja setup.
+          - generic [ref=e130]:
+            - button "‹" [disabled] [ref=e131]
+            - button "›" [ref=e132] [cursor=pointer]
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e136]: "01"
+            - generic [ref=e137]:
+              - generic [ref=e138]: "1"
+              - paragraph [ref=e140]: Enable App Embed
+              - paragraph [ref=e141]: Activate the Cart Ninja embed in your Shopify theme editor.
+          - generic [ref=e142]:
+            - generic [ref=e144]: "02"
+            - generic [ref=e145]:
+              - generic [ref=e146]: "2"
+              - paragraph [ref=e148]: Customize Cart Drawer
+              - paragraph [ref=e149]: Design your cart with colors, fonts, and layout options.
+          - generic [ref=e150]:
+            - generic [ref=e152]: "03"
+            - generic [ref=e153]:
+              - generic [ref=e154]: "3"
+              - paragraph [ref=e156]: Set Up Upsells
+              - paragraph [ref=e157]: Add upsell products to increase average order value.
+          - generic [ref=e158]:
+            - generic [ref=e160]: "04"
+            - generic [ref=e161]:
+              - generic [ref=e162]: "4"
+              - paragraph [ref=e164]: Create Coupons
+              - paragraph [ref=e165]: Build discount coupons and coupon banners for your store.
+          - generic [ref=e166]:
+            - generic [ref=e168]: "05"
+            - generic [ref=e169]:
+              - generic [ref=e170]: "5"
+              - paragraph [ref=e172]: Configure FBT
+              - paragraph [ref=e173]: Set up Frequently Bought Together widgets on product pages.
+        - generic [ref=e174]:
+          - button [ref=e175] [cursor=pointer]
+          - button [ref=e176] [cursor=pointer]
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - heading "Ready to boost your cart revenue?" [level=2] [ref=e180]
+          - paragraph [ref=e181]: Customize your cart drawer, add upsells, and track performance — all in one place.
+        - button "Open Cart Editor →" [ref=e182] [cursor=pointer]

@@ -1,0 +1,69 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e14]:
+    - generic [ref=e17]:
+      - generic [ref=e18]: Cart Ninja Pro
+      - generic [ref=e19]:
+        - img [ref=e22]
+        - generic [ref=e25]:
+          - heading "Unlock everything with Pro" [level=1] [ref=e26]
+          - generic [ref=e27]: Unlimited templates, AI recommendations, advanced analytics and priority support — free for 14 days.
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Cart Ninja Pro
+        - generic [ref=e35]:
+          - generic [ref=e36]: Success
+          - generic [ref=e37]: 14-day free trial
+      - generic [ref=e39]:
+        - button "Monthly" [pressed] [ref=e41] [cursor=pointer]:
+          - generic [ref=e42]: Monthly
+        - button "Yearly — save 2 months" [ref=e44] [cursor=pointer]:
+          - generic [ref=e45]: Yearly — save 2 months
+      - generic [ref=e46]:
+        - paragraph [ref=e47]: $29
+        - paragraph [ref=e48]: /month
+      - paragraph [ref=e50]: 14 days free — no charge until trial ends
+      - separator [ref=e51]
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - paragraph [ref=e54]: ✓
+          - paragraph [ref=e55]: Cart drawer customization
+        - generic [ref=e56]:
+          - paragraph [ref=e57]: ✓
+          - paragraph [ref=e58]: Coupon slider
+        - generic [ref=e59]:
+          - paragraph [ref=e60]: ✓
+          - paragraph [ref=e61]: Product recommendations (FBT, Grid, Carousel)
+        - generic [ref=e62]:
+          - paragraph [ref=e63]: ✓
+          - paragraph [ref=e64]: Free shipping progress bar
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: ✓
+          - paragraph [ref=e67]: Star ratings on cart items
+        - generic [ref=e68]:
+          - paragraph [ref=e69]: ✓
+          - paragraph [ref=e70]: Advanced analytics dashboard
+        - generic [ref=e71]:
+          - paragraph [ref=e72]: ✓
+          - paragraph [ref=e73]: 50 orders/day included
+        - generic [ref=e74]:
+          - paragraph [ref=e75]: ✓
+          - paragraph [ref=e76]: "Overage: $0.10/order above 50/day (max $500/mo)"
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: ✓
+          - paragraph [ref=e79]: Priority support
+      - button "Start 14-Day Free Trial" [ref=e80] [cursor=pointer]:
+        - generic [ref=e81]: Start 14-Day Free Trial
+      - paragraph [ref=e82]: Billed monthly, cancel anytime. Usage fees apply above 50 orders/day.
+  - button "Open AI" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]

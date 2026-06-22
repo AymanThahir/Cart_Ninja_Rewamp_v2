@@ -14,6 +14,37 @@ function StylingSectionComponent({
 
   return (
     <>
+      <SectionCard title="Product Card Style" expanded={expandedSections.productCard} onToggle={() => toggleSection('productCard')}>
+        <FormLayout>
+          <Select
+            label="Variants Display"
+            options={[
+              { label: 'Static', value: 'static' },
+              { label: 'On Hover', value: 'hover' },
+              { label: 'Popup', value: 'popup' },
+            ]}
+            value={config.product_card_variants_display || 'static'}
+            onChange={(v) => updateConfig('product_card_variants_display', v)}
+          />
+          <div className="cst-grid-2">
+            {PxField && <PxField label="Card Padding (px)" value={config.product_card_padding || 10} onChange={(v) => updateConfig('product_card_padding', v)} />}
+            {PxField && <PxField label="Gap (px)" value={config.products_gap || 12} onChange={(v) => updateConfig('products_gap', v)} />}
+          </div>
+          <Checkbox label="Enable product hover effect" checked={!!config.enable_product_hover} onChange={(v) => updateConfig('enable_product_hover', v)} />
+          {config.enable_product_hover && (
+            <Select
+              label="Hover Mode"
+              options={[
+                { label: 'Show Second Image', value: 'second_image' },
+                { label: 'Show Description', value: 'description' },
+              ]}
+              value={config.product_hover_mode || 'second_image'}
+              onChange={(v) => updateConfig('product_hover_mode', v)}
+            />
+          )}
+        </FormLayout>
+      </SectionCard>
+
       {layout === 'layout2' && (
         <SectionCard
           title="Collection Tabs Premium Styles"
@@ -69,37 +100,6 @@ function StylingSectionComponent({
           </FormLayout>
         </SectionCard>
       )}
-
-      <SectionCard title="Product Card Style" expanded={expandedSections.productCard} onToggle={() => toggleSection('productCard')}>
-        <FormLayout>
-          <Select
-            label="Variants Display"
-            options={[
-              { label: 'Static', value: 'static' },
-              { label: 'On Hover', value: 'hover' },
-              { label: 'Popup', value: 'popup' },
-            ]}
-            value={config.product_card_variants_display || 'static'}
-            onChange={(v) => updateConfig('product_card_variants_display', v)}
-          />
-          <div className="cst-grid-2">
-            {PxField && <PxField label="Card Padding (px)" value={config.product_card_padding || 10} onChange={(v) => updateConfig('product_card_padding', v)} />}
-            {PxField && <PxField label="Gap (px)" value={config.products_gap || 12} onChange={(v) => updateConfig('products_gap', v)} />}
-          </div>
-          <Checkbox label="Enable product hover effect" checked={!!config.enable_product_hover} onChange={(v) => updateConfig('enable_product_hover', v)} />
-          {config.enable_product_hover && (
-            <Select
-              label="Hover Mode"
-              options={[
-                { label: 'Show Second Image', value: 'second_image' },
-                { label: 'Show Description', value: 'description' },
-              ]}
-              value={config.product_hover_mode || 'second_image'}
-              onChange={(v) => updateConfig('product_hover_mode', v)}
-            />
-          )}
-        </FormLayout>
-      </SectionCard>
     </>
   );
 }

@@ -1,0 +1,75 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - img [ref=e17]
+      - generic [ref=e19]:
+        - generic [ref=e20]: Build A Combo
+        - generic [ref=e21]: Bundle Builder
+    - tablist [ref=e22]:
+      - tab "Dashboard" [ref=e23] [cursor=pointer]:
+        - img [ref=e26]
+        - generic [ref=e28]: Dashboard
+      - tab "Templates" [ref=e29] [cursor=pointer]:
+        - img [ref=e32]
+        - generic [ref=e34]: Templates
+      - tab "Builder" [selected] [ref=e35] [cursor=pointer]:
+        - img [ref=e38]
+        - generic [ref=e42]: Builder
+      - tab "Discounts" [ref=e43] [cursor=pointer]:
+        - img [ref=e46]
+        - generic [ref=e51]: Discounts
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - status:
+        - paragraph [ref=e54]: Customize Template. This page is ready
+      - generic [ref=e56]:
+        - button "Template Modules" [ref=e59] [cursor=pointer]:
+          - img [ref=e62]
+        - heading "Customize Template" [level=1] [ref=e66]
+    - generic [ref=e67]:
+      - generic [ref=e68]:
+        - heading "Choose a Template to Get Started" [level=2] [ref=e69]
+        - paragraph [ref=e71]: Each layout is a completely different shopping experience. Read the descriptions carefully — they behave differently, not just look different.
+      - generic [ref=e72]:
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - generic [ref=e78]:
+              - generic [ref=e79]: "1"
+              - generic [ref=e81]: "2"
+              - generic [ref=e83]: "3"
+            - generic [ref=e92]: Step-by-Step
+          - generic [ref=e93]:
+            - heading "The Guided Architect" [level=3] [ref=e94]
+            - paragraph [ref=e96]: Customers build their combo step by step — each step locked to one collection.
+            - generic [ref=e97]: "Best for: FMCG kits, meal bundles, multi-category sets"
+            - button "Use This Template" [ref=e99] [cursor=pointer]:
+              - generic [ref=e100]: Use This Template
+        - generic [ref=e101]:
+          - generic [ref=e121]: Tab Switcher
+          - generic [ref=e122]:
+            - heading "The Velocity Stream" [level=3] [ref=e123]
+            - paragraph [ref=e125]: Products from multiple collections under switchable tabs — no fixed step order.
+            - generic [ref=e126]: "Best for: Fashion, accessories, multi-category catalogues"
+            - button "Use This Template" [ref=e128] [cursor=pointer]:
+              - generic [ref=e129]: Use This Template
+        - generic [ref=e130]:
+          - generic [ref=e144]: Simple Grid
+          - generic [ref=e145]:
+            - heading "The Editorial Split" [level=3] [ref=e146]
+            - paragraph [ref=e148]: One collection, one hero banner, one grid — no tabs, no steps.
+            - generic [ref=e149]: "Best for: Gift sets, capsule collections, single-category bundles"
+            - button "Use This Template" [ref=e151] [cursor=pointer]:
+              - generic [ref=e152]: Use This Template
+  - button "Open AI" [ref=e154] [cursor=pointer]:
+    - img [ref=e155]

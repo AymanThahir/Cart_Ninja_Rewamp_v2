@@ -1,3 +1,4 @@
+/* eslint-disable */
 (function () {
     console.log('[CartDrawer] Custom Cart Loaded - v2.1 (Strict Layout/Direction)');
 

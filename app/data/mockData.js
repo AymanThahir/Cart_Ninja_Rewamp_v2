@@ -1,6 +1,5 @@
 export const upsellProducts = [
-  { id: '1', title: "Beginner's Training Bra", image: '', price: '₹242', compareAtPrice: '₹399' },
-  { id: '2', title: 'Essential Everyday Bra', image: '', price: '₹272', compareAtPrice: '₹450' },
-  { id: '3', title: 'Active Sports Bra', image: '', price: '₹372', compareAtPrice: '₹599' },
-  { id: '4', title: 'Comfort Wireless Bra', image: '', price: '₹320', compareAtPrice: '₹520' },
+  { id: '1', title: 'Product A', image: '', price: '$29.99', compareAtPrice: '$49.99' },
+  { id: '2', title: 'Product B', image: '', price: '$34.99', compareAtPrice: '$59.99' },
+  { id: '3', title: 'Product C', image: '', price: '$24.99', compareAtPrice: '$39.99' },
 ];

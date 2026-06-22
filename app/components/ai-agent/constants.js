@@ -73,7 +73,7 @@ export const PAGE_AWARE_PROMPTS = {
   ],
 };
 
-export const WELCOME_MESSAGE = `Cart Ninja AI Agent connected to store. Awaiting your instructions.`;
+export const WELCOME_MESSAGE = `Brix connected to store. Awaiting your instructions.`;
 
 export const PREDICTIVE_SUGGESTIONS = [
   { prefix: "enable free", suggestions: ["Enable Free Shipping Bar", "Enable Free Gift Offer", "Enable Free Shipping Goal"] },
@@ -110,6 +110,6 @@ export const BEST_PRACTICES = [
   { title: "Mention mobile optimization", body: "If most of your traffic is mobile say so the AI will prioritize layout and tap-target changes." },
 ];
 
-export const ONBOARDING_STORAGE_KEY = "cartNinja_aiAgent_onboarding_seen";
+export const ONBOARDING_STORAGE_KEY = "brix_aiAgent_onboarding_seen";
 
-export const UNRELATED_RESPONSE = "Sorry, I can only assist with Cart Ninja features, cart optimization, store analytics, offers, upsells, revenue growth, and related ecommerce workflows.";
+export const UNRELATED_RESPONSE = "Sorry, I can only assist with Brix features, cart optimization, store analytics, offers, upsells, revenue growth, and related ecommerce workflows.";

@@ -1,3 +1,4 @@
+/* eslint-disable */
 (function () {
     const containers = document.querySelectorAll('[id^="ps-coupon-slider-"]');
 

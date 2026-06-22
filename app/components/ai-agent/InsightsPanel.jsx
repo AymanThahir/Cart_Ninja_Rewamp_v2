@@ -11,7 +11,7 @@ const MODULES = [
   { key: "fbt", label: "Frequently Bought Together" },
   { key: "coupon_banner", label: "Coupon Banner" },
   { key: "coupon_creator", label: "Coupon Creator" },
-  { key: "combo_forge", label: "Combo Forge" },
+  { key: "combo_forge", label: "Build A Combo" },
 ];
 
 function getModuleState(key) {

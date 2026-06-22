@@ -97,7 +97,7 @@ export default function BillingDashboard() {
           <Card padding="600">
             <BlockStack gap="500">
               <InlineStack align="space-between" blockAlign="center">
-                <Text variant="headingMd" fontWeight="bold">Today's Usage</Text>
+                <Text variant="headingMd" fontWeight="bold">Today&apos;s Usage</Text>
                 <Badge tone="info">{new Date().toLocaleDateString()}</Badge>
               </InlineStack>
 

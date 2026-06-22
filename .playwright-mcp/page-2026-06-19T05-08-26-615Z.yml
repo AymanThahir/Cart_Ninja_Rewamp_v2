@@ -1,0 +1,180 @@
+- generic [ref=e277]:
+  - generic [ref=e278]:
+    - generic [ref=e279]:
+      - text: Brix
+      - generic [ref=e280] [cursor=pointer]: Home
+      - generic [ref=e281] [cursor=pointer]: Analytics
+      - generic [ref=e282] [cursor=pointer]: Cart Editor
+      - generic [ref=e283] [cursor=pointer]: Frequently Bought Together
+      - generic [ref=e284] [cursor=pointer]: Coupon Banner
+      - generic [ref=e285] [cursor=pointer]: Coupon Creator
+      - generic [ref=e286] [cursor=pointer]: Build a Combo [Beta]
+      - generic [ref=e287] [cursor=pointer]: Plans
+      - generic [ref=e288] [cursor=pointer]: Account
+    - generic [ref=e289]:
+      - generic [ref=e293]:
+        - generic [ref=e297]:
+          - button "Export Report" [disabled]:
+            - generic: Export Report
+        - button "Today" [ref=e301] [cursor=pointer]:
+          - img [ref=e304]
+          - generic [ref=e306]: Today
+      - generic [ref=e308]:
+        - generic [ref=e310]:
+          - img [ref=e313]
+          - generic [ref=e317]:
+            - heading "Analytics" [level=1] [ref=e318]
+            - generic [ref=e319]: Revenue and clicks from your cart drawer, upsells and coupons over the selected range
+        - tablist [ref=e320]:
+          - tab "Analytics" [ref=e321] [cursor=pointer]
+          - tab "FBT" [ref=e322] [cursor=pointer]
+          - tab "Coupon Banner" [ref=e323] [cursor=pointer]
+          - tab "Build A Combo" [active] [selected] [ref=e324] [cursor=pointer]
+          - tab "✨ AI Insights" [ref=e325] [cursor=pointer]
+        - generic [ref=e326]:
+          - img [ref=e329]
+          - generic [ref=e333]:
+            - strong [ref=e334]: Showing sample data.
+            - text: Your real numbers will appear here automatically once your cart drawer, upsells and coupons start recording activity.
+        - generic [ref=e878]:
+          - generic [ref=e879]:
+            - generic [ref=e880]:
+              - generic [ref=e882]:
+                - img [ref=e886]
+                - paragraph [ref=e889]: Bundle Views
+              - paragraph [ref=e891]: 4,856
+              - application [ref=e895]
+            - generic [ref=e903]:
+              - generic [ref=e905]:
+                - img [ref=e909]
+                - paragraph [ref=e913]: Bundle Clicks
+              - paragraph [ref=e915]: 1,497
+              - application [ref=e919]
+            - generic [ref=e927]:
+              - generic [ref=e929]:
+                - img [ref=e933]
+                - paragraph [ref=e936]: Conversions
+              - paragraph [ref=e938]: "297"
+              - application [ref=e942]
+            - generic [ref=e950]:
+              - generic [ref=e952]:
+                - img [ref=e956]
+                - paragraph [ref=e959]: Bundle Revenue
+              - paragraph [ref=e961]: $19,700.00
+              - application [ref=e965]
+          - generic [ref=e973]:
+            - generic [ref=e976]:
+              - generic [ref=e977]:
+                - heading "Bundle Performance" [level=3] [ref=e978]
+                - paragraph [ref=e979]: Bundle views vs clicks by day
+              - application [ref=e984]:
+                - generic [ref=e1001]:
+                  - generic [ref=e1002]:
+                    - generic [ref=e1004]: Mon
+                    - generic [ref=e1006]: Tue
+                    - generic [ref=e1008]: Wed
+                    - generic [ref=e1010]: Thu
+                    - generic [ref=e1012]: Fri
+                    - generic [ref=e1014]: Sat
+                    - generic [ref=e1016]: Sun
+                  - generic [ref=e1017]:
+                    - generic [ref=e1019]: "0"
+                    - generic [ref=e1021]: "250"
+                    - generic [ref=e1023]: "500"
+                    - generic [ref=e1025]: "750"
+                    - generic [ref=e1027]: "1000"
+            - generic [ref=e1030]:
+              - generic [ref=e1031]:
+                - heading "Top Coupons" [level=3] [ref=e1032]
+                - paragraph [ref=e1033]: Most used combo discount codes
+              - generic [ref=e1034]:
+                - generic [ref=e1035]:
+                  - generic [ref=e1036]:
+                    - generic [ref=e1037]: "1"
+                    - generic [ref=e1038]:
+                      - paragraph [ref=e1039]: BUNDLE15
+                      - paragraph [ref=e1040]: 142 uses
+                  - paragraph [ref=e1041]: $2,180.00
+                - generic [ref=e1042]:
+                  - generic [ref=e1043]:
+                    - generic [ref=e1044]: "2"
+                    - generic [ref=e1045]:
+                      - paragraph [ref=e1046]: COMBO10
+                      - paragraph [ref=e1047]: 98 uses
+                  - paragraph [ref=e1048]: $1,340.00
+                - generic [ref=e1049]:
+                  - generic [ref=e1050]:
+                    - generic [ref=e1051]: "3"
+                    - generic [ref=e1052]:
+                      - paragraph [ref=e1053]: SAVE20
+                      - paragraph [ref=e1054]: 64 uses
+                  - paragraph [ref=e1055]: $1,110.00
+                - generic [ref=e1056]:
+                  - generic [ref=e1057]:
+                    - generic [ref=e1058]: "4"
+                    - generic [ref=e1059]:
+                      - paragraph [ref=e1060]: WELCOME5
+                      - paragraph [ref=e1061]: 39 uses
+                  - paragraph [ref=e1062]: $420.00
+          - generic [ref=e1063]:
+            - generic [ref=e1066]:
+              - generic [ref=e1067]:
+                - heading "Top Templates" [level=3] [ref=e1068]
+                - paragraph [ref=e1069]: Best performing bundle layouts
+              - generic [ref=e1070]:
+                - generic [ref=e1071]:
+                  - generic [ref=e1072]: TEMPLATE
+                  - generic [ref=e1073]: VIEWS
+                  - generic [ref=e1074]: CLICKS
+                  - generic [ref=e1075]: REVENUE
+                - generic [ref=e1076]:
+                  - generic [ref=e1077]:
+                    - generic [ref=e1078]: "1"
+                    - paragraph [ref=e1079]: Summer Bundle Grid
+                  - paragraph [ref=e1080]: 1,240
+                  - paragraph [ref=e1081]: "387"
+                  - paragraph [ref=e1082]: $4,820.00
+                - generic [ref=e1083]:
+                  - generic [ref=e1084]:
+                    - generic [ref=e1085]: "2"
+                    - paragraph [ref=e1086]: Velocity Carousel
+                  - paragraph [ref=e1087]: "890"
+                  - paragraph [ref=e1088]: "201"
+                  - paragraph [ref=e1089]: $2,910.00
+                - generic [ref=e1090]:
+                  - generic [ref=e1091]:
+                    - generic [ref=e1092]: "3"
+                    - paragraph [ref=e1093]: Editorial Split
+                  - paragraph [ref=e1094]: "530"
+                  - paragraph [ref=e1095]: "142"
+                  - paragraph [ref=e1096]: $1,650.00
+                - generic [ref=e1097]:
+                  - generic [ref=e1098]:
+                    - generic [ref=e1099]: "4"
+                    - paragraph [ref=e1100]: Premium Storefront
+                  - paragraph [ref=e1101]: "320"
+                  - paragraph [ref=e1102]: "88"
+                  - paragraph [ref=e1103]: $980.00
+            - generic [ref=e1106]:
+              - heading "Conversion Funnel" [level=3] [ref=e1107]
+              - generic [ref=e1109]:
+                - generic [ref=e1110]: Impressions
+                - generic [ref=e1111]: 4,856 (100%)
+              - generic [ref=e1115]:
+                - generic [ref=e1116]: Clicks
+                - generic [ref=e1117]: 1,497 (31%)
+              - generic [ref=e1121]:
+                - generic [ref=e1122]: Add to cart
+                - generic [ref=e1123]: 898 (18%)
+              - generic [ref=e1127]:
+                - generic [ref=e1128]: Orders
+                - generic [ref=e1129]: 297 (6%)
+              - separator [ref=e1132]
+              - paragraph [ref=e1134]:
+                - text: Conversion rate
+                - strong [ref=e1135]: 6.1%
+                - text: · Avg order
+                - strong [ref=e1136]: $66.33
+    - button "Open Brix" [ref=e871] [cursor=pointer]:
+      - img [ref=e872]
+  - generic [ref=e877]: "250"

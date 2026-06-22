@@ -1,0 +1,140 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - img [ref=e17]
+      - generic [ref=e19]:
+        - generic [ref=e20]: Build A Combo
+        - generic [ref=e21]: Bundle Builder
+    - tablist [ref=e22]:
+      - tab "Dashboard" [selected] [ref=e23] [cursor=pointer]:
+        - img [ref=e26]
+        - generic [ref=e28]: Dashboard
+      - tab "Templates" [ref=e29] [cursor=pointer]:
+        - img [ref=e32]
+        - generic [ref=e34]: Templates
+      - tab "Builder" [ref=e35] [cursor=pointer]:
+        - img [ref=e38]
+        - generic [ref=e42]: Builder
+  - generic [ref=e43]:
+    - generic [ref=e44]:
+      - status:
+        - paragraph [ref=e45]: Dashboard. This page is ready
+      - heading "Dashboard" [level=1] [ref=e50]
+    - generic [ref=e52]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]: Bundle Builder
+          - generic [ref=e57]: Build bundle pages that lift order value
+          - generic [ref=e58]: Create guided, tabbed, or grid bundle pages — no theme code required.
+          - generic [ref=e59]:
+            - button "Create a bundle" [ref=e60] [cursor=pointer]
+            - button "Browse templates" [ref=e61] [cursor=pointer]
+        - generic [ref=e63]:
+          - generic [ref=e68]: +
+          - generic [ref=e73]: =
+          - generic [ref=e74]:
+            - generic [ref=e75]: Bundle
+            - generic [ref=e76]: $64
+            - generic [ref=e77]: $80
+      - generic [ref=e78]:
+        - generic [ref=e81]:
+          - img [ref=e84]
+          - generic [ref=e86]:
+            - paragraph [ref=e87]: Active Templates
+            - paragraph [ref=e88]: "0"
+        - generic [ref=e91]:
+          - img [ref=e94]
+          - generic [ref=e96]:
+            - paragraph [ref=e97]: Published Pages
+            - paragraph [ref=e98]: "0"
+        - generic [ref=e101]:
+          - img [ref=e104]
+          - generic [ref=e108]:
+            - paragraph [ref=e109]: Conversions
+            - paragraph [ref=e110]: "0"
+        - generic [ref=e113]:
+          - img [ref=e116]
+          - generic [ref=e119]:
+            - paragraph [ref=e120]: Bundle Revenue
+            - paragraph [ref=e121]: $0.00
+      - generic [ref=e122]:
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - heading "Published Bundle Pages" [level=2] [ref=e128]
+              - paragraph [ref=e129]: Build A Combo creates standalone Shopify pages — no embed needed.
+            - generic [ref=e130]:
+              - generic [ref=e131]: Success
+              - generic [ref=e132]: Active via Cart Ninja
+          - generic [ref=e133]:
+            - generic [ref=e134]: 🛍️
+            - paragraph [ref=e135]:
+              - text: No bundle pages yet. Pick a template and click
+              - strong [ref=e136]: Save & Publish
+              - text: to go live.
+            - button "Create Your First Bundle" [ref=e138] [cursor=pointer]:
+              - generic [ref=e139]: Create Your First Bundle
+          - separator [ref=e140]
+          - generic [ref=e141]:
+            - button "Manage Templates" [ref=e142] [cursor=pointer]:
+              - generic [ref=e143]: Manage Templates
+            - button "+ New Bundle" [ref=e144] [cursor=pointer]:
+              - generic [ref=e145]: + New Bundle
+        - generic [ref=e146]:
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - heading "Getting Started" [level=2] [ref=e151]
+              - generic [ref=e152]: 0 of 3
+            - generic [ref=e154]:
+              - generic [ref=e155] [cursor=pointer]:
+                - generic [ref=e156]: "1"
+                - generic [ref=e157]:
+                  - paragraph [ref=e158]: Pick a template
+                  - paragraph [ref=e159]: Choose a guided, tabbed, or grid layout
+              - generic [ref=e160] [cursor=pointer]:
+                - generic [ref=e161]: "2"
+                - generic [ref=e162]:
+                  - paragraph [ref=e163]: Customize your combo
+                  - paragraph [ref=e164]: Set collections, content, and styling
+              - generic [ref=e165] [cursor=pointer]:
+                - generic [ref=e166]: "3"
+                - generic [ref=e167]:
+                  - paragraph [ref=e168]: Publish a page
+                  - paragraph [ref=e169]: Save & publish to go live on your store
+          - generic [ref=e172]:
+            - heading "Quick Actions" [level=2] [ref=e173]
+            - generic [ref=e174]:
+              - generic [ref=e175] [cursor=pointer]:
+                - generic [ref=e176]:
+                  - img [ref=e179]
+                  - generic [ref=e181]:
+                    - paragraph [ref=e182]: Template Library
+                    - paragraph [ref=e183]: Browse preset layouts
+                - generic [ref=e184]: ›
+              - generic [ref=e185] [cursor=pointer]:
+                - generic [ref=e186]:
+                  - img [ref=e189]
+                  - generic [ref=e193]:
+                    - paragraph [ref=e194]: Customize Builder
+                    - paragraph [ref=e195]: Design your bundle page
+                - generic [ref=e196]: ›
+              - generic [ref=e197] [cursor=pointer]:
+                - generic [ref=e198]:
+                  - img [ref=e201]
+                  - generic [ref=e205]:
+                    - paragraph [ref=e206]: Analytics
+                    - paragraph [ref=e207]: View impressions & revenue
+                - generic [ref=e208]: ›
+  - button "Open AI" [ref=e210] [cursor=pointer]:
+    - img [ref=e211]

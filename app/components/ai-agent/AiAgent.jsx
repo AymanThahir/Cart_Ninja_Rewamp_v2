@@ -362,7 +362,7 @@ function mockApi(text) {
   const setDisabled = (key) => { featureStore.set(key, false); };
 
   const PREREQ_MAP = { progress_bar: "cart_drawer", trust_badges: "cart_drawer", coupon_slider: "cart_drawer", upsells: "cart_drawer", fbt: "cart_drawer", coupon_banner: "cart_drawer" };
-  const MODULE_LABELS = { cart_drawer: "Cart Drawer", progress_bar: "Progress Bar", trust_badges: "Trust Badges", upsells: "Upsells", fbt: "FBT", coupon_slider: "Coupon Slider", coupon_banner: "Coupon Banner", coupon_creator: "Coupon Creator", combo_forge: "Combo Forge" };
+  const MODULE_LABELS = { cart_drawer: "Cart Drawer", progress_bar: "Progress Bar", trust_badges: "Trust Badges", upsells: "Upsells", fbt: "FBT", coupon_slider: "Coupon Slider", coupon_banner: "Coupon Banner", coupon_creator: "Coupon Creator", combo_forge: "Build A Combo" };
   const MAP_NAME = (storeKey) => Object.entries(MODULE_MAP).find(([, v]) => v.store === storeKey)?.[1]?.name || storeKey;
 
   const ensurePrereq = (storeKey) => {
@@ -502,13 +502,13 @@ function mockApi(text) {
   if (/combo.?forge|bundle|bundles|landing.?page/i.test(lower)) {
     const wantDisable = /disable|turn off|deactiv|remove|stop|hide|close/.test(lower);
     if (wantDisable) {
-      if (!featureStore.get("combo_forge")) return makeActions([], "Task: Disable Combo Forge\nStatus: Completed\n\nCombo Forge is already inactive.");
+      if (!featureStore.get("combo_forge")) return makeActions([], "Task: Disable Build A Combo\nStatus: Completed\n\nBuild A Combo is already inactive.");
       setDisabled("combo_forge");
-      return makeActions([{ module: "comboForge", action: "disable", settings: { enabled: false } }], "Task: Disable Combo Forge\nStatus: Completed\n\nCombo Forge deactivated");
+      return makeActions([{ module: "comboForge", action: "disable", settings: { enabled: false } }], "Task: Disable Build A Combo\nStatus: Completed\n\nBuild A Combo deactivated");
     }
     const a = []; const s = [];
-    const fe = ensureFeature("combo_forge", "Combo Forge"); a.push(...fe.actions); s.push(...fe.steps);
-    return makeActions(a, "Task: Enable Combo Forge\nStatus: Completed\n\nChanges Applied:\n" + s.map(x => "  \u2022 " + x).join("\n"));
+    const fe = ensureFeature("combo_forge", "Build A Combo"); a.push(...fe.actions); s.push(...fe.steps);
+    return makeActions(a, "Task: Enable Build A Combo\nStatus: Completed\n\nChanges Applied:\n" + s.map(x => "  \u2022 " + x).join("\n"));
   }
 
   if (/match.?theme|sync.?theme|detect.?theme|auto.?theme|copy.?theme/i.test(lower)) {
@@ -594,7 +594,7 @@ function mockApi(text) {
 
   const unrelated = /weather|news|sport|movie|music|recipe|cook|game|play|stock|price|bitcoin|crypto|travel|hotel|flight|book|author|poem|joke|funny|dance|sing/i;
   if (unrelated.test(lower)) {
-    return makeMsg("I'm a Cart Ninja configuration agent. I can help with module setup, theme presets, campaigns, and store optimization.");
+    return makeMsg("I'm Brix, your store configuration agent. I can help with module setup, theme presets, campaigns, and store optimization.");
   }
 
   return makeMsg("Ready for instructions.\n\nYou can ask me to:\n• Enable or configure cart modules\n• Apply theme presets\n• Run store audits\n• Create campaigns\n• Optimize conversions");
@@ -617,7 +617,7 @@ const MODULES_LIST = [
   { k: "fbt", label: "Frequently Bought Together" },
   { k: "coupon_banner", label: "Coupon Banner" },
   { k: "coupon_creator", label: "Coupon Creator" },
-  { k: "combo_forge", label: "Combo Forge" },
+  { k: "combo_forge", label: "Build A Combo" },
 ];
 
 function ModuleToggle({ storeKey, label }) {
@@ -632,7 +632,7 @@ function ModuleToggle({ storeKey, label }) {
   );
 }
 
-export default function AiAgent({ appName = "Cart Operations Agent", initialQuery = "" }) {
+export default function AiAgent({ appName = "Brix", initialQuery = "" }) {
   const [input, setInput] = useState(initialQuery || "");
   const [messages, setMessages] = useState(() => {
     try {

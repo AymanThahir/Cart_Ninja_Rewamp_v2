@@ -1,0 +1,141 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: HomeAnalyticsCart EditorFrequently Bought TogetherCoupon BannerDiscount CreatorBuild a Combo [Beta]PlansAccount
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - status:
+        - paragraph [ref=e6]: Dashboard. This page is ready
+      - heading "Dashboard" [level=1] [ref=e11]
+    - generic [ref=e13]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Bundle Builder
+          - generic [ref=e18]: Build bundle pages that lift order value
+          - generic [ref=e19]: Create guided, tabbed, or grid bundle pages — no theme code required.
+          - generic [ref=e20]:
+            - button "Create a bundle" [ref=e21] [cursor=pointer]
+            - button "Browse templates" [ref=e22] [cursor=pointer]
+        - generic [ref=e24]:
+          - generic [ref=e29]: +
+          - generic [ref=e34]: +
+          - generic [ref=e39]: =
+          - generic [ref=e40]:
+            - generic [ref=e41]: Bundle
+            - generic [ref=e42]: $64
+            - generic [ref=e43]: $96
+      - generic [ref=e45]:
+        - img [ref=e46]
+        - textbox "Ask Brix anything about your cart, upsells, or analytics…" [ref=e49]
+        - button "Ask Brix" [disabled] [ref=e50]:
+          - text: Ask Brix
+          - img [ref=e51]
+      - generic [ref=e53]:
+        - generic [ref=e56]:
+          - img [ref=e59]
+          - generic [ref=e61]:
+            - paragraph [ref=e62]: Active Templates
+            - paragraph [ref=e63]: "0"
+        - generic [ref=e66]:
+          - img [ref=e69]
+          - generic [ref=e71]:
+            - paragraph [ref=e72]: Published Pages
+            - paragraph [ref=e73]: "0"
+        - generic [ref=e76]:
+          - img [ref=e79]
+          - generic [ref=e83]:
+            - paragraph [ref=e84]: Conversions
+            - paragraph [ref=e85]: "0"
+        - generic [ref=e88]:
+          - img [ref=e91]
+          - generic [ref=e94]:
+            - paragraph [ref=e95]: Bundle Revenue
+            - paragraph [ref=e96]: $0.00
+      - generic [ref=e98]:
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - paragraph [ref=e102]: BUNDLES
+            - heading "Template page" [level=1] [ref=e103]
+            - generic [ref=e104]:
+              - generic [ref=e105]: 0 total
+              - generic [ref=e106]: 0 active
+              - generic [ref=e107]: 0 inactive
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - img [ref=e110]
+              - textbox "Search templates..." [ref=e113]
+            - button "Create Template" [ref=e114] [cursor=pointer]:
+              - img [ref=e115]
+              - text: Create Template
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - heading "Full Library" [level=2] [ref=e119]
+            - generic [ref=e120]:
+              - img [ref=e121]
+              - generic [ref=e123]: Recent
+          - table [ref=e124]:
+            - rowgroup [ref=e125]:
+              - row "TEMPLATE NAME CREATED AT DISCOUNT STATUS ACTIONS" [ref=e126]:
+                - columnheader "TEMPLATE NAME" [ref=e127]
+                - columnheader "CREATED AT" [ref=e128]
+                - columnheader "DISCOUNT" [ref=e129]
+                - columnheader "STATUS" [ref=e130]
+                - columnheader "ACTIONS" [ref=e131]
+            - rowgroup [ref=e132]:
+              - row "No templates yet Create your first bundle template to get started. Create Template" [ref=e133]:
+                - cell "No templates yet Create your first bundle template to get started. Create Template" [ref=e134]:
+                  - generic [ref=e135]:
+                    - img [ref=e136]
+                    - paragraph [ref=e140]: No templates yet
+                    - paragraph [ref=e141]: Create your first bundle template to get started.
+                    - button "Create Template" [ref=e142] [cursor=pointer]:
+                      - img [ref=e143]
+                      - text: Create Template
+          - generic [ref=e145]:
+            - generic [ref=e146]: Showing 0-0 of 0 templates
+            - generic [ref=e147]:
+              - button "Previous" [disabled] [ref=e148]
+              - button "Next" [disabled] [ref=e149]
+      - generic [ref=e150]:
+        - generic [ref=e153]:
+          - generic [ref=e154]:
+            - heading "Getting Started" [level=2] [ref=e155]
+            - generic [ref=e156]: 0 of 3
+          - generic [ref=e158]:
+            - generic [ref=e159] [cursor=pointer]:
+              - generic [ref=e160]: "1"
+              - generic [ref=e161]:
+                - paragraph [ref=e162]: Pick a template
+                - paragraph [ref=e163]: Choose a guided, tabbed, or grid layout
+            - generic [ref=e164] [cursor=pointer]:
+              - generic [ref=e165]: "2"
+              - generic [ref=e166]:
+                - paragraph [ref=e167]: Customize your combo
+                - paragraph [ref=e168]: Set collections, content, and styling
+            - generic [ref=e169] [cursor=pointer]:
+              - generic [ref=e170]: "3"
+              - generic [ref=e171]:
+                - paragraph [ref=e172]: Publish a page
+                - paragraph [ref=e173]: Save & publish to go live on your store
+        - generic [ref=e176]:
+          - heading "Quick Actions" [level=2] [ref=e177]
+          - generic [ref=e178]:
+            - generic [ref=e179] [cursor=pointer]:
+              - generic [ref=e180]:
+                - img [ref=e183]
+                - generic [ref=e185]:
+                  - paragraph [ref=e186]: Template Library
+                  - paragraph [ref=e187]: Browse preset layouts
+              - generic [ref=e188]: ›
+            - generic [ref=e189] [cursor=pointer]:
+              - generic [ref=e190]:
+                - img [ref=e193]
+                - generic [ref=e197]:
+                  - paragraph [ref=e198]: Customize Builder
+                  - paragraph [ref=e199]: Design your bundle page
+              - generic [ref=e200]: ›
+            - generic [ref=e201] [cursor=pointer]:
+              - generic [ref=e202]:
+                - img [ref=e205]
+                - generic [ref=e209]:
+                  - paragraph [ref=e210]: Analytics
+                  - paragraph [ref=e211]: View impressions & revenue
+              - generic [ref=e212]: ›

@@ -1,0 +1,170 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Cart Ninja
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build A Combo
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - img [ref=e17]
+      - generic [ref=e19]:
+        - generic [ref=e20]: Build A Combo
+        - generic [ref=e21]: Bundle Builder
+    - tablist [ref=e22]:
+      - tab "Dashboard" [ref=e23] [cursor=pointer]:
+        - img [ref=e26]
+        - generic [ref=e28]: Dashboard
+      - tab "Templates" [ref=e29] [cursor=pointer]:
+        - img [ref=e32]
+        - generic [ref=e34]: Templates
+      - tab "Builder" [selected] [ref=e35] [cursor=pointer]:
+        - img [ref=e38]
+        - generic [ref=e42]: Builder
+      - tab "Analytics" [ref=e43] [cursor=pointer]:
+        - img [ref=e46]
+        - generic [ref=e50]: Analytics
+      - tab "Plans" [ref=e51] [cursor=pointer]:
+        - img [ref=e54]
+        - generic [ref=e57]: Plans
+  - generic [ref=e58]:
+    - generic [ref=e59]:
+      - status:
+        - paragraph [ref=e60]: Customize Template. This page is ready
+      - generic [ref=e62]:
+        - button "Template Modules" [ref=e65] [cursor=pointer]:
+          - img [ref=e68]
+        - heading "Customize Template" [level=1] [ref=e72]
+    - generic [ref=e73]:
+      - generic [ref=e74]:
+        - heading "Choose a Template to Get Started" [level=2] [ref=e75]
+        - paragraph [ref=e77]: Each layout is a completely different shopping experience. Read the descriptions carefully — they behave differently, not just look different.
+      - generic [ref=e78]:
+        - generic [ref=e79]:
+          - generic [ref=e81]: The Guided Architect
+          - generic [ref=e82]: Step-by-Step
+          - generic [ref=e83]: Locked steps, one collection per step, progress bar discount
+        - generic [ref=e84]:
+          - generic [ref=e86]: The Velocity Stream
+          - generic [ref=e87]: Tab Switcher
+          - generic [ref=e88]: Free browsing across collection tabs, no step order enforced
+        - generic [ref=e89]:
+          - generic [ref=e91]: The Editorial Split
+          - generic [ref=e92]: Simple Grid
+          - generic [ref=e93]: One collection shown as a full grid, no tabs or steps
+      - generic [ref=e94]:
+        - generic [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]:
+            - img "The Guided Architect" [ref=e97]
+            - generic [ref=e98]: Step-by-Step
+          - generic [ref=e99]:
+            - heading "The Guided Architect" [level=3] [ref=e101]
+            - paragraph [ref=e103]: Customers build their combo step by step — each step locked to one collection.
+            - generic [ref=e104]:
+              - generic [ref=e105]: How it works
+              - generic [ref=e106]: Step 1 → Step 2 → Step 3. Each step shows one collection. A progress bar tracks picks and auto-unlocks your discount at the set threshold.
+            - list [ref=e107]:
+              - listitem [ref=e108]:
+                - img [ref=e109]
+                - generic [ref=e111]: Locked steps — one collection per step
+              - listitem [ref=e112]:
+                - img [ref=e113]
+                - generic [ref=e115]: Live progress bar with discount trigger
+              - listitem [ref=e116]:
+                - img [ref=e117]
+                - generic [ref=e119]: Tiered discount auto-unlocks as cart fills
+              - listitem [ref=e120]:
+                - img [ref=e121]
+                - generic [ref=e123]: Sticky checkout summary at the bottom
+            - generic [ref=e124]:
+              - generic [ref=e125]: What makes it different
+              - list [ref=e126]:
+                - listitem [ref=e127]:
+                  - generic [ref=e128]: →
+                  - generic [ref=e129]: Only layout with enforced step order
+                - listitem [ref=e130]:
+                  - generic [ref=e131]: →
+                  - generic [ref=e132]: Built-in progress-bar discount engine
+            - generic [ref=e133]:
+              - generic [ref=e134]: "Best for: FMCG kits, meal bundles, multi-category sets"
+              - button "Use This Template" [ref=e135]:
+                - generic [ref=e136]: Use This Template
+        - generic [ref=e137] [cursor=pointer]:
+          - generic [ref=e138]:
+            - img "The Velocity Stream" [ref=e139]
+            - generic [ref=e140]: Tab Switcher
+          - generic [ref=e141]:
+            - heading "The Velocity Stream" [level=3] [ref=e143]
+            - paragraph [ref=e145]: Products from multiple collections under switchable tabs — no fixed step order.
+            - generic [ref=e146]:
+              - generic [ref=e147]: How it works
+              - generic [ref=e148]: Collections appear as tabs at the top. Click a tab to load its products below. Customers browse freely across tabs in any order.
+            - list [ref=e149]:
+              - listitem [ref=e150]:
+                - img [ref=e151]
+                - generic [ref=e153]: Up to 8 switchable collection tabs
+              - listitem [ref=e154]:
+                - img [ref=e155]
+                - generic [ref=e157]: No enforced order — free selection
+              - listitem [ref=e158]:
+                - img [ref=e159]
+                - generic [ref=e161]: Swipeable tab strip on mobile
+              - listitem [ref=e162]:
+                - img [ref=e163]
+                - generic [ref=e165]: Shared cart counter across all tabs
+            - generic [ref=e166]:
+              - generic [ref=e167]: What makes it different
+              - list [ref=e168]:
+                - listitem [ref=e169]:
+                  - generic [ref=e170]: →
+                  - generic [ref=e171]: Tab-based — no locked sequence
+                - listitem [ref=e172]:
+                  - generic [ref=e173]: →
+                  - generic [ref=e174]: No progress bar — full browsing freedom
+            - generic [ref=e175]:
+              - generic [ref=e176]: "Best for: Fashion, accessories, multi-category catalogues"
+              - button "Use This Template" [ref=e177]:
+                - generic [ref=e178]: Use This Template
+        - generic [ref=e179] [cursor=pointer]:
+          - generic [ref=e180]:
+            - img "The Editorial Split" [ref=e181]
+            - generic [ref=e182]: Simple Grid
+          - generic [ref=e183]:
+            - heading "The Editorial Split" [level=3] [ref=e185]
+            - paragraph [ref=e187]: One collection, one hero banner, one grid — no tabs, no steps.
+            - generic [ref=e188]:
+              - generic [ref=e189]: How it works
+              - generic [ref=e190]: Assign one collection. All products appear in a grid below a hero banner. Customers add directly — nothing else to configure.
+            - list [ref=e191]:
+              - listitem [ref=e192]:
+                - img [ref=e193]
+                - generic [ref=e195]: Hero banner with image & text overlay
+              - listitem [ref=e196]:
+                - img [ref=e197]
+                - generic [ref=e199]: Full collection in one clean grid
+              - listitem [ref=e200]:
+                - img [ref=e201]
+                - generic [ref=e203]: Simplest flow — no steps or tabs
+              - listitem [ref=e204]:
+                - img [ref=e205]
+                - generic [ref=e207]: Dark-mode ready colour scheme
+            - generic [ref=e208]:
+              - generic [ref=e209]: What makes it different
+              - list [ref=e210]:
+                - listitem [ref=e211]:
+                  - generic [ref=e212]: →
+                  - generic [ref=e213]: No steps or tabs — one collection only
+                - listitem [ref=e214]:
+                  - generic [ref=e215]: →
+                  - generic [ref=e216]: Hero image is the centrepiece
+            - generic [ref=e217]:
+              - generic [ref=e218]: "Best for: Gift sets, capsule collections, single-category bundles"
+              - button "Use This Template" [ref=e219]:
+                - generic [ref=e220]: Use This Template
+  - button "Open AI" [ref=e222] [cursor=pointer]:
+    - img [ref=e223]

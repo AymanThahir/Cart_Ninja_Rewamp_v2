@@ -1,6 +1,7 @@
 import { memo } from 'react';
 import { FormLayout, TextField, Select, Checkbox, Text, RangeSlider } from '@shopify/polaris';
 import { SectionCard } from './SectionCard';
+import { ImageUploadField } from './ImageUploadField';
 
 function BannerSectionComponent({ config, expanded, onToggle, updateConfig, PxField }) {
   return (
@@ -13,8 +14,8 @@ function BannerSectionComponent({ config, expanded, onToggle, updateConfig, PxFi
         />
         {config.show_banner && (
           <>
-            <TextField label="Desktop Banner Image URL" value={config.banner_image_url} onChange={(v) => updateConfig('banner_image_url', v)} autoComplete="off" placeholder="https://example.com/desktop-banner.jpg" />
-            <TextField label="Mobile Banner Image URL" value={config.banner_image_mobile_url} onChange={(v) => updateConfig('banner_image_mobile_url', v)} autoComplete="off" placeholder="https://example.com/mobile-banner.jpg" helpText="Leave empty to use desktop banner on mobile" />
+            <ImageUploadField label="Desktop Banner Image" value={config.banner_image_url} onChange={(v) => updateConfig('banner_image_url', v)} placeholder="https://example.com/desktop-banner.jpg" />
+            <ImageUploadField label="Mobile Banner Image" value={config.banner_image_mobile_url} onChange={(v) => updateConfig('banner_image_mobile_url', v)} placeholder="https://example.com/mobile-banner.jpg" helpText="Leave empty to use desktop banner on mobile" />
             <Select
               label="Banner Fit Mode"
               options={[
@@ -37,7 +38,7 @@ function BannerSectionComponent({ config, expanded, onToggle, updateConfig, PxFi
                       {[1, 2, 3].map((i) => (
                         <div key={i} className="cst-slider-item">
                           <Text variant="headingSm" as="h6">Banner {i}</Text>
-                          <TextField label="Image URL" value={config[`banner_${i}_image`]} onChange={(v) => updateConfig(`banner_${i}_image`, v)} autoComplete="off" />
+                          <ImageUploadField label="Image" value={config[`banner_${i}_image`]} onChange={(v) => updateConfig(`banner_${i}_image`, v)} />
                           <TextField label="Title" value={config[`banner_${i}_title`]} onChange={(v) => updateConfig(`banner_${i}_title`, v)} autoComplete="off" />
                           <TextField label="Subtitle" value={config[`banner_${i}_subtitle`]} onChange={(v) => updateConfig(`banner_${i}_subtitle`, v)} autoComplete="off" />
                         </div>

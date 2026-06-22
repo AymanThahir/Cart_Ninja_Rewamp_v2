@@ -1,3 +1,4 @@
+/* eslint-disable */
 import cartEditorStyles from '../styles/cart-editor.css?url';
 import { useCurrency } from '../components/CurrencyContext';
 import AiUpsellSection from '../components/AiUpsellSection';

@@ -1,0 +1,52 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: HomeAnalyticsCart EditorFrequently Bought TogetherCoupon BannerCoupon CreatorCombo BuilderPlansAccount
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - status:
+        - paragraph [ref=e6]: Templates. This page is ready
+      - heading "Templates" [level=1] [ref=e11]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - paragraph [ref=e17]: BUNDLES
+          - heading "Template Manager" [level=1] [ref=e18]
+          - generic [ref=e19]:
+            - generic [ref=e20]: 0 total
+            - generic [ref=e21]: 0 active
+            - generic [ref=e22]: 0 inactive
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - img [ref=e25]
+            - textbox "Search templates..." [ref=e28]
+          - button "Create Template" [ref=e29] [cursor=pointer]:
+            - img [ref=e30]
+            - text: Create Template
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - heading "Full Library" [level=2] [ref=e34]
+          - generic [ref=e35]:
+            - img [ref=e36]
+            - generic [ref=e38]: Recent
+        - table [ref=e39]:
+          - rowgroup [ref=e40]:
+            - row "TEMPLATE NAME CREATED AT DISCOUNT STATUS ACTIONS" [ref=e41]:
+              - columnheader "TEMPLATE NAME" [ref=e42]
+              - columnheader "CREATED AT" [ref=e43]
+              - columnheader "DISCOUNT" [ref=e44]
+              - columnheader "STATUS" [ref=e45]
+              - columnheader "ACTIONS" [ref=e46]
+          - rowgroup [ref=e47]:
+            - row "No templates yet Create your first bundle template to get started. Create Template" [ref=e48]:
+              - cell "No templates yet Create your first bundle template to get started. Create Template" [ref=e49]:
+                - generic [ref=e50]:
+                  - img [ref=e51]
+                  - paragraph [ref=e55]: No templates yet
+                  - paragraph [ref=e56]: Create your first bundle template to get started.
+                  - button "Create Template" [ref=e57] [cursor=pointer]:
+                    - img [ref=e58]
+                    - text: Create Template
+        - generic [ref=e60]:
+          - generic [ref=e61]: Showing 0-0 of 0 templates
+          - generic [ref=e62]:
+            - button "Previous" [disabled] [ref=e63]
+            - button "Next" [disabled] [ref=e64]

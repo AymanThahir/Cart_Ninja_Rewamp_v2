@@ -1,0 +1,43 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: Brix
+    - generic [ref=e4] [cursor=pointer]: Home
+    - generic [ref=e5] [cursor=pointer]: Analytics
+    - generic [ref=e6] [cursor=pointer]: Cart Editor
+    - generic [ref=e7] [cursor=pointer]: Frequently Bought Together
+    - generic [ref=e8] [cursor=pointer]: Coupon Banner
+    - generic [ref=e9] [cursor=pointer]: Coupon Creator
+    - generic [ref=e10] [cursor=pointer]: Build a Combo [Beta]
+    - generic [ref=e11] [cursor=pointer]: Plans
+    - generic [ref=e12] [cursor=pointer]: Account
+  - generic [ref=e13]:
+    - button "Create Coupon" [ref=e20] [cursor=pointer]:
+      - img [ref=e23]
+      - generic [ref=e25]: Create Coupon
+    - generic [ref=e27]:
+      - generic [ref=e29]:
+        - img [ref=e32]
+        - generic [ref=e37]:
+          - heading "Coupon Creator" [level=1] [ref=e38]
+          - generic [ref=e39]: Create and manage discount codes for your store
+      - generic [ref=e41]:
+        - img [ref=e42]
+        - textbox "Ask Brix anything about your cart, upsells, or analytics…" [ref=e45]
+        - button "Ask Brix" [disabled] [ref=e46]:
+          - text: Ask Brix
+          - img [ref=e47]
+      - tablist [ref=e49]:
+        - tab "All (0)" [selected] [ref=e50] [cursor=pointer]
+        - tab "Active (0)" [ref=e51] [cursor=pointer]
+        - tab "Scheduled (0)" [ref=e52] [cursor=pointer]
+        - tab "Expired (0)" [ref=e53] [cursor=pointer]
+      - generic [ref=e56]:
+        - textbox "Search by title or code…" [ref=e62]
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - paragraph [ref=e70]: No coupons yet
+            - paragraph [ref=e72]: Create your first coupon to start driving more conversions.
+          - button "Create Coupon" [ref=e74] [cursor=pointer]:
+            - generic [ref=e75]: Create Coupon
+  - button "Open Brix" [ref=e77] [cursor=pointer]:
+    - img [ref=e78]
